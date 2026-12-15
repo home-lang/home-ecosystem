@@ -20,7 +20,7 @@ import urllib.request
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-REPOS = ("zig-utils/zig-js", "zig-utils/zig-js-ecosystem")
+REPOS = ("home-lang/home", "home-lang/home-ecosystem")
 NAME = re.compile(r"^[\w.-]+/[\w.-]+$")
 SHA = re.compile(r"^[a-f0-9]{40}$")
 MAX_ARCHIVE = 128 * 1024 * 1024
@@ -41,7 +41,7 @@ def outcome(checks):
         return "unsupported"
     if "not-run" in states:
         return "not-run"
-    if candidate and states == {"passed"} and any(c.get("engine_invocations", 0) for c in candidate):
+    if candidate and states == {"passed"} and any(c.get("home_invocations", c.get("engine_invocations", 0)) for c in candidate):
         return "passed"
     if any(c.get("lane") == "setup" and c.get("status") != "passed" for c in checks):
         return "blocked"
@@ -64,20 +64,23 @@ def compact_record(record, source, expected):
     name = record.get("repository", "")
     if not NAME.fullmatch(name) or name not in expected:
         raise ValueError("Unexpected consumer in report")
-    if record.get("sha") != expected[name] or not SHA.fullmatch(record.get("engine_sha", "")):
+    runtime_sha = record.get("home_sha") or record.get("engine_sha") or ""
+    if record.get("sha") != expected[name] or not SHA.fullmatch(runtime_sha):
         raise ValueError("Consumer identity/revision mismatch")
     checks = record.get("checks", [])
     if not checks:
         raise ValueError("Empty consumer checks")
     provenance = record.get("runtime_provenance", {})
-    if provenance and provenance.get("engine_sha") != record["engine_sha"]:
-        raise ValueError("Runtime provenance engine mismatch")
+    if provenance:
+        prov_sha = provenance.get("home_sha") or provenance.get("engine_sha")
+        if prov_sha and prov_sha != runtime_sha:
+            raise ValueError("Runtime provenance revision mismatch")
     return {
-        "name": name, "sha": record["sha"], "engine_sha": record["engine_sha"],
+        "name": name, "sha": record["sha"], "home_sha": runtime_sha, "engine_sha": runtime_sha,
         "provenance": provenance, "source": source, "status": outcome(checks),
         "scopes": len(record.get("scopes", [])),
         "lanes": {lane: lane_counts(checks, lane) for lane in sorted({c.get("lane", "unknown") for c in checks})},
-        "checks": [{k: c[k] for k in ("label", "lane", "status", "reason", "log", "seconds", "engine_invocations") if k in c}
+        "checks": [{k: c[k] for k in ("label", "lane", "status", "reason", "log", "seconds", "engine_invocations", "home_invocations") if k in c}
                    for c in checks],
     }
 
@@ -116,7 +119,8 @@ def read_consumer_artifact(raw, artifact):
         if not isinstance(record, dict) or name != record.get("repository", "").replace("/", "--") + ".json":
             raise ValueError("Consumer filename mismatch")
     results = list(members.values())
-    return {"engine_sha": results[0].get("engine_sha"), "results": results}
+    runtime_sha = results[0].get("home_sha") or results[0].get("engine_sha")
+    return {"home_sha": runtime_sha, "engine_sha": runtime_sha, "results": results}
 
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -133,7 +137,7 @@ def api(path, binary=False):
         req = urllib.request.Request("https://api.github.com/" + path,
                                      headers={"Authorization": "Bearer " + token,
                                               "Accept": "application/vnd.github+json",
-                                              "User-Agent": "zig-js-ecosystem-dashboard"})
+                                              "User-Agent": "home-ecosystem-dashboard"})
         try:
             response = urllib.request.build_opener(NoRedirect).open(req, timeout=60)
         except urllib.error.HTTPError as error:
@@ -174,10 +178,12 @@ def measurement_order(source):
 
 def merge_report(records, report, inventory, source):
     expected = {r["full_name"]: r["sha"] for r in inventory["selected"]}
+    report_sha = report.get("home_sha") or report.get("engine_sha")
     incoming = {}
     for record in report.get("results", []):
-        if record.get("engine_sha") != report.get("engine_sha"):
-            raise ValueError("Report engine mismatch")
+        record_sha = record.get("home_sha") or record.get("engine_sha")
+        if record_sha != report_sha:
+            raise ValueError("Report revision mismatch")
         compact = compact_record(record, source, expected)
         if compact["name"] in incoming:
             raise ValueError("Duplicate consumer result")
@@ -261,6 +267,8 @@ def collect(bootstrap):
                                   "artifact_id": measured["id"], "digest": measured["digest"],
                                   "focused": bool(inventory.get("focus")),
                                   "artifact_url": f"{run['html_url']}/artifacts/{measured['id']}"}
+                        if report.get("release_tag"):
+                            source["release_tag"] = report["release_tag"]
                         if not artifact:
                             source.update({"partial": True, "inventory_artifact_id": inventory_artifact["id"],
                                            "inventory_digest": inventory_artifact["digest"]})

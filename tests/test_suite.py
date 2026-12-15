@@ -235,7 +235,7 @@ class RuntimeRoutingTests(unittest.TestCase):
             result = subprocess.run([str(root / "shims/bun"), "run", "build"], cwd=root, env=env, capture_output=True, text=True)
             self.assertEqual(result.returncode, 19, result.stderr)
             events = [json.loads(line) for line in (root / "events").read_text().splitlines()]
-            self.assertEqual(events[0]["kind"], "zig-js")
+            self.assertEqual(events[0]["kind"], "home")
             self.assertIn("src.js", result.stdout)
 
     def test_installed_package_binary_routes_to_home(self):
@@ -597,11 +597,15 @@ class ResultTests(unittest.TestCase):
     def test_workflow_and_checked_inventory_are_consistent(self):
         root = Path(__file__).resolve().parents[1]
         config = json.loads((root / "config.json").read_text())
-        self.assertRegex(config["home_ref"], r"^[a-f0-9]{40}$")
+        self.assertRegex(config["zig_js_ref"], r"^[a-f0-9]{40}$")
+        self.assertEqual(config["home_repository"], "home-lang/home")
+        self.assertIn("home-lang/home", config["exclude_repositories"])
+        self.assertIn("home-lang/home-ecosystem", config["exclude_repositories"])
         inventory = json.loads((root / "inventory.json").read_text())
         self.assertGreater(len(inventory["selected"]), 0)
         self.assertTrue(any(r["full_name"] == "stacksjs/stacks" for r in inventory["selected"]))
-        self.assertTrue(any(r["full_name"] == "home-lang/home" for r in inventory["selected"]))
+        self.assertFalse(any(r["full_name"] == "home-lang/home" for r in inventory["selected"]))
+        self.assertFalse(any(r["full_name"] == "home-lang/home-ecosystem" for r in inventory["selected"]))
         self.assertTrue(any(r["full_name"] == "pantry-pm/pantry" for r in inventory["selected"]))
         self.assertTrue(any(r["full_name"] == "den-shell/den" for r in inventory["selected"]))
         self.assertTrue(any(r["full_name"] == "craft-native/craft" for r in inventory["selected"]))
@@ -611,51 +615,64 @@ class ResultTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         workflow = (root / ".github/workflows/ecosystem.yml").read_text()
         for line in workflow.splitlines():
-            if "zig build home-tool" in line:
+            if "zig build home" in line:
                 self.assertIn("-Dcpu=baseline", line)
         self.assertIn("--disassemble=memcpy", workflow)
-        self.assertIn('scripts/provenance.py runtime "$ENGINE_SHA" "$SUITE_REF"', workflow)
-        self.assertIn("zig build home-tool-smoke home-tool-rejections-smoke home-tool-async-context-smoke", workflow)
-        self.assertIn('"home-tool-rejections-smoke"', (root / "scripts/run.py").read_text())
-        self.assertIn('"home-tool-async-context-smoke"', (root / "scripts/run.py").read_text())
+        self.assertIn('scripts/provenance.py runtime "$HOME_SHA" "$SUITE_REF"', workflow)
+        self.assertIn("zig build home-runtime-smoke home-tool-rejections-smoke home-tool-async-context-smoke", workflow)
 
 
 class ProvenanceTests(unittest.TestCase):
     def test_real_artifact_hashes_and_source_cpu_profile_mismatches(self):
-        # These file bytes test orchestration only, never engine compatibility.
+        # These file bytes test orchestration only, never Home runtime compatibility.
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             archive = root / "engine/zig-out/lib/libzig-js.a"
             archive.parent.mkdir(parents=True)
             archive.write_bytes(b"archive fixture")
-            (root / "home-tool").write_bytes(b"host fixture")
-            config = {"home_repository": "home-lang/home", "home_ref": SHA,
-                      "zig_version": "0.18.0-dev.fixture", "runtime_optimize": "ReleaseSafe"}
-            data = {"engine_sha": SHA, "suite_ref": OTHER_SHA,
-                    "home_repository": config["home_repository"], "home_ref": SHA,
-                    "zig_version": config["zig_version"], "build_cpu": "baseline",
-                    "build_optimize": "ReleaseSafe", "sha256": {
-                        name: hashlib.sha256((root / name).read_bytes()).hexdigest()
-                        for name in ("home-tool", "engine/zig-out/lib/libzig-js.a")}}
+            (root / "home").write_bytes(b"host fixture")
+            config = {
+                "home_repository": "home-lang/home",
+                "zig_js_repository": "zig-utils/zig-js",
+                "zig_js_ref": SHA,
+                "zig_version": "0.17.0-dev.fixture",
+                "zig_js_zig_version": "0.18.0-dev.fixture",
+                "runtime_optimize": "ReleaseSafe",
+            }
+            data = {
+                "home_sha": SHA,
+                "suite_ref": OTHER_SHA,
+                "home_repository": config["home_repository"],
+                "zig_js_repository": config["zig_js_repository"],
+                "zig_js_ref": SHA,
+                "zig_version": config["zig_version"],
+                "zig_js_zig_version": config["zig_js_zig_version"],
+                "build_cpu": "baseline",
+                "build_optimize": "ReleaseSafe",
+                "sha256": {
+                    name: hashlib.sha256((root / name).read_bytes()).hexdigest()
+                    for name in ("home", "engine/zig-out/lib/libzig-js.a")
+                },
+            }
 
             def verify():
                 (root / "provenance.json").write_text(json.dumps(data))
                 provenance.verify_runtime(root, SHA, OTHER_SHA, config)
 
             verify()
-            for key, wrong in (("engine_sha", OTHER_SHA), ("suite_ref", SHA),
-                               ("home_ref", OTHER_SHA), ("home_repository", "stacksjs/stacks"),
-                               ("zig_version", "wrong"), ("build_cpu", "native"),
-                               ("build_optimize", "Debug")):
+            for key, wrong in (("home_sha", OTHER_SHA), ("suite_ref", SHA),
+                               ("zig_js_ref", OTHER_SHA), ("home_repository", "stacksjs/stacks"),
+                               ("zig_version", "wrong"), ("zig_js_zig_version", "wrong"),
+                               ("build_cpu", "native"), ("build_optimize", "Debug")):
                 original = data[key]
                 data[key] = wrong
                 with self.subTest(key=key), self.assertRaises(ValueError):
                     verify()
                 data[key] = original
-            digest = data["sha256"].pop("home-tool")
+            digest = data["sha256"].pop("home")
             with self.assertRaises(ValueError):
                 verify()
-            data["sha256"]["home-tool"] = digest
+            data["sha256"]["home"] = digest
             archive.write_bytes(b"corrupted archive")
             with self.assertRaises(ValueError):
                 verify()

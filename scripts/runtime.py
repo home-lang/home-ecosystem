@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Route package JS commands to Home+zig-js; unsupported host commands fail closed.
+"""Route package JS/TS commands to Home; unsupported host commands fail closed.
 
 Installed as bun/node/npm/pnpm/yarn/npx/bunx in a private PATH directory.
 Dependency installation uses a separately captured Bun path before these shims.
@@ -8,12 +8,15 @@ import json
 import os
 import re
 from pathlib import Path
-import shutil
 import subprocess
 import sys
 
 UNSUPPORTED = 78
 JS_EXTENSIONS = {".js", ".cjs", ".mjs", ".ts", ".tsx", ".jsx", ".mts", ".cts"}
+
+
+def home_executable():
+    return os.environ.get("HOME_BIN") or os.environ["HOME_TOOL"]
 
 
 def event(kind, **details):
@@ -70,10 +73,11 @@ def run_file(path, arguments, conditions=()):
     if path.suffix not in JS_EXTENSIONS:
         first = path.open(errors="replace").readline()
         if "node" not in first and "bun" not in first:
-            return blocked(f"Cannot execute non-JS package binary through zig-js: {path}")
-    event("zig-js", file=str(path), arguments=arguments, conditions=list(conditions))
+            return blocked(f"Cannot execute non-JS package binary through Home: {path}")
+    event("home", file=str(path), arguments=arguments, conditions=list(conditions))
     flags = ["--conditions=" + condition for condition in conditions]
-    os.execv(os.environ["HOME_TOOL"], [os.environ["HOME_TOOL"], *flags, "run", str(path), *arguments])
+    exe = home_executable()
+    os.execv(exe, [exe, *flags, "run", str(path), *arguments])
 
 
 def run_script(name, arguments, cwd, conditions=()):
@@ -141,15 +145,16 @@ def main(argv=None, program=None):
         binary = find_binary(args[0], cwd)
         return run_file(binary, args[1:], conditions) if binary else blocked(f"Package binary not installed: {args[0]}")
     if command in ("-e", "--eval") and rest:
-        event("zig-js", eval=True)
+        event("home", eval=True)
         flags = ["--conditions=" + condition for condition in conditions]
-        os.execv(os.environ["HOME_TOOL"], [os.environ["HOME_TOOL"], *flags, "eval", rest[0]])
+        exe = home_executable()
+        os.execv(exe, [exe, *flags, "eval", rest[0]])
     if command == "run" and rest:
         return run_script(rest[0], rest[1:], cwd, conditions)
     if command in ("test", "--test"):
-        return blocked("Home's repository-tool runtime has no Bun/Node test scheduler; upstream tests were not executed")
+        return blocked("Home's ecosystem harness does not yet route full Bun/Node test-scheduler invocations; upstream tests were not executed")
     if command in ("build", "install", "i", "add", "update", "exec", "create"):
-        return blocked(f"{program} {command} requires a host API absent from Home's repository-tool runtime")
+        return blocked(f"{program} {command} requires a host API absent from Home's runtime shim")
     if command.startswith("-"):
         return blocked(f"Unsupported runtime flag: {program} {command}")
     binary = find_binary(command, cwd)

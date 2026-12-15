@@ -20,8 +20,8 @@ function resetFilters() {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>zig-js ecosystem · Integration status</title>
-  <meta name="description" content="Measured compatibility across the zig-js ecosystem. Explore real candidate, reference and native CI outcomes, with immutable runtime evidence.">
+  <title>home-ecosystem · Integration status</title>
+  <meta name="description" content="Measured compatibility across the Home ecosystem. Explore real candidate, reference and native CI outcomes, with immutable runtime evidence.">
   <meta name="theme-color" content="#111411">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./assets/site.css">
@@ -29,7 +29,7 @@ function resetFilters() {
 <body>
   <a class="skip-link" href="#repositories">Skip to repositories</a>
   <aside class="sidebar">
-    <a class="brand" href="./" aria-label="zig-js ecosystem home"><span class="brand-mark">z</span><span>zig-js<span class="brand-sub">ecosystem</span></span></a>
+    <a class="brand" href="./" aria-label="home-ecosystem home"><span class="brand-mark">H</span><span>home<span class="brand-sub">ecosystem</span></span></a>
     <div class="sidebar-label">WORKSPACE</div>
     <nav aria-label="Main navigation">
       <a class="nav-item active" href="#overview"><span class="nav-icon">◫</span>Overview<span class="nav-dot"></span></a>
@@ -38,15 +38,15 @@ function resetFilters() {
     </nav>
     <div class="sidebar-bottom">
       <div class="sidebar-label">OPEN SOURCE, OBSERVABLE</div>
-      <a href="https://github.com/zig-utils/zig-js-ecosystem">Suite source <span>↗</span></a>
-      <a href="https://github.com/zig-utils/zig-js">Engine source <span>↗</span></a>
+      <a href="https://github.com/home-lang/home-ecosystem">Suite source <span>↗</span></a>
+      <a href="https://github.com/home-lang/home">Home source <span>↗</span></a>
       <div class="built-with">Built with <a href="https://github.com/stacksjs/stx">STX</a><br>Evidence over assumptions.</div>
     </div>
   </aside>
   <main class="main" id="overview">
-    <header class="topbar"><div><span class="breadcrumb">zig-utils</span><span class="slash">/</span>Ecosystem</div><a href="https://github.com/zig-utils/zig-js/actions/workflows/ecosystem.yml">View CI ↗</a></header>
+    <header class="topbar"><div><span class="breadcrumb">home-lang</span><span class="slash">/</span>home-ecosystem</div><a href="https://github.com/home-lang/home/actions/workflows/ecosystem.yml">View CI ↗</a></header>
     <section class="page-heading">
-      <div><div class="eyebrow"><span class="orange-dot"></span> INTEGRATION OBSERVATORY</div><h1>Ecosystem health<span class="accent">.</span></h1><p>One engine. Every consumer. The evidence behind what works.</p></div>
+      <div><div class="eyebrow"><span class="orange-dot"></span> INTEGRATION OBSERVATORY</div><h1>Home ecosystem health<span class="accent">.</span></h1><p>One compiler and runtime. Every downstream repo. The evidence behind what works.</p></div>
       <div class="refresh"><span class="refresh-symbol">↻</span><div>Snapshot refreshed<time>{{ generated }}</time></div></div>
     </section>
     @if(warnings.length)
@@ -57,7 +57,7 @@ function resetFilters() {
     <div class="summary-grid">
       <div class="stat"><span class="stat-label">Selected repositories</span><strong>{{ total }}</strong><span class="stat-note">Across owned organizations</span></div>
       <div class="stat"><span class="stat-label">Repository reports</span><strong>{{ measured }}<small> / {{ total }}</small></strong><span class="stat-note">Includes native and coverage-only results</span></div>
-      <div class="stat"><span class="stat-label">Candidate checks recorded</span><strong>{{ candidateChecks.toLocaleString('en-US') }}</strong><span class="stat-note">Includes failures and unexecuted checks</span></div>
+      <div class="stat"><span class="stat-label">Candidate pass rate</span><strong>{{ overallPassRate }}%</strong><span class="stat-note">{{ candidatePassed.toLocaleString('en-US') }} / {{ candidateChecks.toLocaleString('en-US') }} checks passing</span></div>
       <div class="stat"><span class="stat-label">Candidate passed</span><strong class="success-text">{{ counts.passed }}<small> repos</small></strong><span class="stat-note">All recorded candidate checks executed</span></div>
     </div>
     <section class="distribution" aria-label="Repository outcome distribution">
@@ -65,13 +65,13 @@ function resetFilters() {
       <div class="legend">@foreach(statuses as group)@if(group.count)<span><i class="dot {{ group.status }}"></i>{{ group.label }} <b>{{ group.count }}</b></span>@endif@endforeach</div>
     </section>
     <section class="section" aria-labelledby="priority-heading">
-      <div class="section-heading"><h2 id="priority-heading">Priority integrations</h2><span class="small muted">Stacks & Home first</span></div>
+      <div class="section-heading"><h2 id="priority-heading">Priority integrations</h2><span class="small muted">Stacks, STX & Pantry first</span></div>
       <div class="priority-grid">
         @foreach(priorities as repo)
         <a class="priority-card" href="{{ repo.href }}">
-          <div class="card-top"><span class="repo-symbol {{ repo.owner }}">{{ repo.shortName === 'stacks' ? 'S' : 'H' }}</span><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span><span class="card-arrow">↗</span></div>
-          <h3>{{ repo.name }}</h3><p class="priority-summary">{{ repo.candidate }}</p>
-          <div class="card-footer"><span>{{ repo.scopes }} scopes inspected</span><span>engine <code>{{ repo.engine }}</code></span></div>
+          <div class="card-top"><span class="repo-symbol {{ repo.owner }}">{{ repo.shortName.slice(0, 1).toUpperCase() }}</span><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span><span class="card-arrow">↗</span></div>
+          <h3>{{ repo.name }}</h3><p class="priority-summary">{{ repo.passRateLabel }} · {{ repo.candidate }}</p>
+          <div class="card-footer"><span>{{ repo.scopes }} scopes inspected</span><span>home <code>{{ repo.homeSha }}</code></span></div>
         </a>
         @endforeach
       </div>
@@ -87,7 +87,7 @@ function resetFilters() {
     </section>
     <section class="section repositories" id="repositories" aria-labelledby="repos-heading">
       <div class="section-heading"><h2 id="repos-heading">Repository integrations <span class="count">{{ total }}</span></h2><a class="small subtle-link" href="./snapshot.json">Download snapshot ↓</a></div>
-      <p class="section-description">Candidate results use zig-js through Home. Native-only and unsupported checks remain distinct.</p>
+      <p class="section-description">Candidate results execute through Home's unified binary (embedded zig-js runtime). Native-only and unsupported checks remain distinct.</p>
       <noscript><p class="notice">All repositories are shown. Enable JavaScript to search and filter.</p></noscript>
       <div class="toolbar">
         <label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search repositories</span><input type="search" x-model="query" placeholder="Search repositories…" autocomplete="off"></label>
@@ -95,13 +95,14 @@ function resetFilters() {
         <label><span class="sr-only">Candidate outcome</span><select x-model="outcome"><option value="">All outcomes</option>@foreach(statuses as group)<option value="{{ group.status }}">{{ group.label }} ({{ group.count }})</option>@endforeach</select></label>
         <button type="button" class="reset" @click="resetFilters()">Reset</button>
       </div>
-      <div class="table-scroll"><table class="repo-table"><thead><tr><th scope="col">Repository</th><th scope="col">zig-js outcome</th><th scope="col">Candidate checks</th><th scope="col">Reference Bun</th><th scope="col">Measured engine</th><th scope="col"><span class="sr-only">Details</span></th></tr></thead><tbody>
+      <div class="table-scroll"><table class="repo-table"><thead><tr><th scope="col">Repository</th><th scope="col">Home outcome</th><th scope="col">Pass %</th><th scope="col">Candidate checks</th><th scope="col">Reference Bun</th><th scope="col">Measured Home</th><th scope="col"><span class="sr-only">Details</span></th></tr></thead><tbody>
       @foreach(rows as repo)
         <tr :if="matches('{{ repo.name }}', '{{ repo.owner }}', '{{ repo.status }}')">
           <td><a class="repo-name" href="{{ repo.href }}">{{ repo.shortName }}</a><span class="repo-owner">{{ repo.owner }} <span>· {{ repo.language }}</span></span></td>
           <td><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span></td>
+          <td class="mono small">{{ repo.passRateLabel }}</td>
           <td class="check-cell">{{ repo.candidate }}@if(repo.hasNative)<span class="native-summary">Native Zig: {{ repo.native }}</span>@endif</td><td class="check-cell reference-cell">{{ repo.reference }}</td>
-          <td><code>{{ repo.engine }}</code><span class="evidence-age">@if(repo.priorEngine)Prior engine snapshot@else{{ repo.measured }}@endif</span></td>
+          <td><code>{{ repo.homeSha }}</code><span class="evidence-age">@if(repo.isLegacyBaseline)Pre-transfer baseline@elseif(repo.priorHome)Prior Home snapshot@else{{ repo.measured }}@endif</span></td>
           <td><a class="row-link" href="{{ repo.href }}" aria-label="Inspect {{ repo.name }}">↗</a></td>
         </tr>
       @endforeach
@@ -110,10 +111,10 @@ function resetFilters() {
       <div class="table-footer"><span><span :text="visibleCount()">{{ total }}</span> of {{ total }} repositories</span><span>Open a repository for every check & its provenance ↗</span></div>
     </section>
     <section class="methodology" id="methodology">
-      <div><div class="eyebrow">READING THE SIGNAL</div><h2>A pass has to mean something.</h2><p>Results describe the recorded consumer revision and engine, not a blanket compatibility promise. New runs may still be queued while earlier evidence is displayed.</p></div>
-      <div class="method-items"><div><span class="method-number">01</span><p><strong>Execution is explicit.</strong> “Passed” requires real zig-js invocations and every recorded candidate check passing. Module initialization is a smoke check, not an upstream test-suite pass.</p></div><div><span class="method-number">02</span><p><strong>Gaps stay visible.</strong> Unsupported host APIs, unexecuted tests, timeouts and setup failures never count as passes. Native Zig and reference Bun checks have their own lanes.</p></div><div><span class="method-number">03</span><p><strong>Trace it to the source.</strong> Every measured repository links to its original run, checks and immutable engine, suite and Home revisions.</p></div></div>
+      <div><div class="eyebrow">READING THE SIGNAL</div><h2>A pass has to mean something.</h2><p>Results describe the recorded consumer revision and Home build, not a blanket compatibility promise. New runs may still be queued while earlier evidence is displayed.</p></div>
+      <div class="method-items"><div><span class="method-number">01</span><p><strong>Execution is explicit.</strong> “Passed” requires real Home invocations and every recorded candidate check passing. Module initialization is a smoke check, not an upstream test-suite pass.</p></div><div><span class="method-number">02</span><p><strong>Gaps stay visible.</strong> Unsupported host APIs, unexecuted tests, timeouts and setup failures never count as passes. Native Zig and reference Bun checks have their own lanes.</p></div><div><span class="method-number">03</span><p><strong>Trace it to the source.</strong> Every measured repository links to its original run, checks and immutable Home, suite and zig-js revisions.</p></div></div>
     </section>
-    <footer class="footer"><span>zig-js ecosystem <span class="footer-separator">/</span> Built with STX</span><span>Activity since {{ cutoff }} · Excluded: {{ exclusions }}</span></footer>
+    <footer class="footer"><span>home-ecosystem <span class="footer-separator">/</span> Built with STX</span><span>Activity since {{ cutoff }} · Excluded: {{ exclusions }}</span></footer>
   </main>
 </body>
 </html>

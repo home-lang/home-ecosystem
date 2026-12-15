@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run each discovered consumer, retaining command logs and honest coverage."""
+"""Run each discovered consumer against Home, retaining command logs and honest coverage."""
 import argparse
 import datetime as dt
 import json
@@ -13,7 +13,6 @@ import sys
 import time
 
 from discover import REPOSITORY, ROOT, SHA
-from provenance import runtime_optimize
 
 SCRIPT_NAMES = ("build", "test", "smoke", "typecheck")
 EXCLUDED_PARTS = {"node_modules", ".git", "vendor", "vendored", "fixtures", "__fixtures__", "test-fixtures"}
@@ -265,18 +264,28 @@ def validate_repository(repo):
         raise ValueError("Only inventoried owner/repo names and immutable commit SHAs are accepted")
 
 
+def resolved_home_sha(args):
+    return getattr(args, "home_sha", None) or getattr(args, "engine_sha")
+
+
+def resolved_home_bin(args):
+    return getattr(args, "home_bin", None) or getattr(args, "home_tool")
+
+
 def run_repository(repo, args, config, result=None):
     name = repo["full_name"]
     validate_repository(repo)
+    home_sha = resolved_home_sha(args)
+    home_bin = resolved_home_bin(args)
     slug = name.replace("/", "--")
     out = args.output / slug
     out.mkdir(parents=True, exist_ok=True)
     work = args.work / slug
     work.mkdir(parents=True, exist_ok=True)
     if result is None:
-        result = {"repository": name, "sha": repo["sha"], "engine_sha": args.engine_sha,
+        result = {"repository": name, "sha": repo["sha"], "home_sha": home_sha, "engine_sha": home_sha,
                   "checks": [], "scopes": [], "omitted_manifests": []}
-    provenance = args.home_tool.parent / "provenance.json"
+    provenance = home_bin.parent / "provenance.json"
     result["runtime_provenance"] = json.loads(provenance.read_text()) if provenance.is_file() else None
     deadline = time.monotonic() + config["repository_timeout_seconds"]
     bun_cache = work / "bun-cache"
@@ -322,15 +331,16 @@ def run_repository(repo, args, config, result=None):
                 print(f"{name}: {lane}: {label}: failed (command interrupted)", flush=True)
                 raise
         events = [json.loads(line) for line in event_path.read_text().splitlines()] if event_path.exists() else []
+        invocations = sum(e["kind"] in ("home", "zig-js") for e in events)
         record.update({"label": label, "lane": lane, "command": argv, "cwd": str(cwd),
-                       "engine_invocations": sum(e["kind"] == "zig-js" for e in events)})
+                       "engine_invocations": invocations, "home_invocations": invocations})
         unsupported = [event["reason"] for event in events if event["kind"] == "unsupported"]
         if unsupported:
             record["unsupported_reasons"] = sorted(set(unsupported))
         if unsupported and not record.get("reason", "").startswith("sampled command tree RSS"):
             record.update(status="unsupported", reason="; ".join(sorted(set(unsupported))))
         elif requires_engine and record["status"] == "passed" and not record["engine_invocations"]:
-            record.update(status="unsupported", reason="Command exited zero without executing JavaScript on zig-js")
+            record.update(status="unsupported", reason="Command exited zero without executing JavaScript on Home")
         result["checks"].append(record)
         print(f"{name}: {lane}: {label}: {record['status']}", flush=True)
         return record["status"] == "passed"
@@ -350,14 +360,9 @@ def run_repository(repo, args, config, result=None):
     result.update(scopes=scopes, omitted_manifests=omitted,
                   native_build_files=[p for p in files if Path(p).name == "build.zig"])
     has_native_build = (candidate / "build.zig").is_file()
-    if name == config["home_repository"] and has_native_build:
-        for step in ("home-tool", "home-tool-smoke", "home-tool-rejections-smoke", "home-tool-async-context-smoke"):
-            check("Home integration: " + step, ["zig", "build", step, "-Dtool-js-engine=zig-js",
-                  "-Dcpu=baseline", "-Doptimize=" + runtime_optimize(config),
-                  "-Dzig-js-root=" + str(args.engine_root)], candidate, lane="direct-consumer")
 
     def native_checks():
-        if has_native_build and name != config["home_repository"]:
+        if has_native_build:
             check("native Zig build", ["zig", "build"], candidate, lane="native-zig")
             if check("discover native Zig test steps", ["zig", "build", "--help"], candidate, lane="native-zig"):
                 help_text = (out / result["checks"][-1]["log"]).read_text()
@@ -367,14 +372,15 @@ def run_repository(repo, args, config, result=None):
                 else:
                     result["checks"].append({"label": "native Zig tests", "lane": "native-zig",
                                               "status": "not-applicable", "reason": "No advertised test or test-parallel step"})
+
     shims = work / "shims"
     make_shims(shims)
     candidate_env = {**env, "PATH": str(shims) + os.pathsep + env["PATH"],
-                     "HOME_TOOL": str(args.home_tool), "BUN": str(shims / "bun"),
-                     "NODE": str(shims / "node")}
+                     "HOME_BIN": str(home_bin), "HOME_TOOL": str(home_bin),
+                     "BUN": str(shims / "bun"), "NODE": str(shims / "node")}
     if scopes:
-        if not check("verify Home.engine", [str(args.home_tool), "eval",
-                     'if (Home.engine !== "zig-js") throw new Error("wrong engine"); console.log("ECOSYSTEM ENGINE zig-js");'],
+        if not check("verify Home.engine", [str(home_bin), "eval",
+                     'if (Home.engine !== "zig-js") throw new Error("wrong engine"); console.log("ECOSYSTEM HOME ENGINE zig-js");'],
                      candidate, lane="engine"):
             return result
         # Frozen installs when a lockfile exists; no registry-driven lifecycle hooks.
@@ -402,7 +408,7 @@ def run_repository(repo, args, config, result=None):
 
         native_checks()
         if args.reference:
-            # Candidate artifacts are no longer needed. Avoid keeping two Home
+            # Candidate artifacts are no longer needed. Avoid keeping two
             # trees, build caches and dependency installations on a small runner.
             shutil.rmtree(candidate)
             shutil.rmtree(bun_cache, ignore_errors=True)
@@ -484,7 +490,8 @@ def retain_unfinished_checks(result, args, error):
 
 def run_and_save(repo, args, config):
     validate_repository(repo)
-    result = {"repository": repo["full_name"], "sha": repo["sha"], "engine_sha": args.engine_sha,
+    home_sha = resolved_home_sha(args)
+    result = {"repository": repo["full_name"], "sha": repo["sha"], "home_sha": home_sha, "engine_sha": home_sha,
               "checks": [], "scopes": [], "omitted_manifests": []}
     failure = None
     try:
@@ -508,18 +515,20 @@ def run_and_save(repo, args, config):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repositories", required=True, help="JSON array from the frozen inventory")
-    parser.add_argument("--engine-sha", required=True)
-    parser.add_argument("--home-tool", type=Path, required=True)
+    parser.add_argument("--home-sha", "--engine-sha", dest="home_sha", required=True)
+    parser.add_argument("--home-bin", "--home-tool", dest="home_bin", type=Path, required=True)
     parser.add_argument("--engine-root", type=Path, required=True)
     parser.add_argument("--bun", type=Path, default=Path(shutil.which("bun") or "/missing-bun"))
     parser.add_argument("--work", type=Path, default=ROOT / ".work")
     parser.add_argument("--output", type=Path, default=ROOT / "results")
     parser.add_argument("--reference", action="store_true")
     args = parser.parse_args()
-    if not SHA.fullmatch(args.engine_sha):
-        parser.error("--engine-sha must be an immutable 40-character commit SHA")
-    for key in ("work", "output", "home_tool", "engine_root", "bun"):
+    if not SHA.fullmatch(args.home_sha):
+        parser.error("--home-sha must be an immutable 40-character commit SHA")
+    for key in ("work", "output", "home_bin", "engine_root", "bun"):
         setattr(args, key, getattr(args, key).resolve())
+    args.engine_sha = args.home_sha
+    args.home_tool = args.home_bin
     config = json.loads((ROOT / "config.json").read_text())
     repositories = json.loads(args.repositories)
     if not repositories:

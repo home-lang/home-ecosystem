@@ -14,16 +14,16 @@ import site_data as site
 class DashboardEvidenceTests(unittest.TestCase):
     def test_finished_consumer_artifacts_overlay_a_running_matrix(self):
         inventory = {'selected': [{'full_name': 'stacksjs/stacks', 'sha': 'a' * 40},
-                                  {'full_name': 'home-lang/home', 'sha': 'c' * 40}]}
-        check = {'label': 'real build', 'lane': 'candidate', 'status': 'failed', 'engine_invocations': 1}
-        result = {'repository': 'stacksjs/stacks', 'sha': 'a' * 40, 'engine_sha': 'b' * 40,
-                  'checks': [check], 'runtime_provenance': {'engine_sha': 'b' * 40}}
+                                  {'full_name': 'pantry-pm/pantry', 'sha': 'c' * 40}]}
+        check = {'label': 'real build', 'lane': 'candidate', 'status': 'failed', 'home_invocations': 1, 'engine_invocations': 1}
+        result = {'repository': 'stacksjs/stacks', 'sha': 'a' * 40, 'home_sha': 'b' * 40, 'engine_sha': 'b' * 40,
+                  'checks': [check], 'runtime_provenance': {'home_sha': 'b' * 40}}
         bootstrap = {'inventory': inventory, 'records': [
-            site.compact_record({**result, 'engine_sha': 'd' * 40, 'runtime_provenance': {}},
-                                {'repository': 'zig-utils/zig-js', 'run_id': 3, 'measured_at': '2026-11-11'}, {'stacksjs/stacks': 'a' * 40}),
-            site.compact_record({'repository': 'home-lang/home', 'sha': 'c' * 40,
-                                 'engine_sha': 'd' * 40, 'checks': [check]},
-                                {'measured_at': '2026-11-08'}, {'home-lang/home': 'c' * 40})]}
+            site.compact_record({**result, 'home_sha': 'd' * 40, 'engine_sha': 'd' * 40, 'runtime_provenance': {}},
+                                {'repository': 'home-lang/home', 'run_id': 3, 'measured_at': '2026-12-11'}, {'stacksjs/stacks': 'a' * 40}),
+            site.compact_record({'repository': 'pantry-pm/pantry', 'sha': 'c' * 40,
+                                 'home_sha': 'd' * 40, 'engine_sha': 'd' * 40, 'checks': [check]},
+                                {'measured_at': '2026-12-08'}, {'pantry-pm/pantry': 'c' * 40})]}
         archives, artifacts = {}, []
         for artifact_id, name, members in [(10, 'ecosystem-inventory', {'inventory.json': inventory}),
                                           (11, 'ecosystem-results-0', {'stacksjs--stacks.json': result})]:
@@ -37,9 +37,9 @@ class DashboardEvidenceTests(unittest.TestCase):
                               'size_in_bytes': len(buf.getvalue()),
                               'digest': 'sha256:' + hashlib.sha256(buf.getvalue()).hexdigest(),
                               'created_at': '2026-11-10T12:00:00Z'})
-        run = {'id': 1, 'html_url': 'https://github.com/zig-utils/zig-js/actions/runs/1',
-               'status': 'in_progress', 'created_at': '2026-11-10T10:00:00Z',
-               'updated_at': '2026-11-10T10:00:00Z'}
+        run = {'id': 1, 'html_url': 'https://github.com/home-lang/home/actions/runs/1',
+               'status': 'in_progress', 'created_at': '2026-12-10T10:00:00Z',
+               'updated_at': '2026-12-10T10:00:00Z'}
 
         def api(path, binary=False):
             if path.endswith('/actions/runs/3'):
@@ -55,14 +55,14 @@ class DashboardEvidenceTests(unittest.TestCase):
                 return archives[int(path.split('/')[-2])]
             self.fail('Unexpected API path: ' + path)
 
-        with patch.object(site, 'REPOS', ('zig-utils/zig-js',)), patch.object(site, 'api', side_effect=api):
+        with patch.object(site, 'REPOS', ('home-lang/home',)), patch.object(site, 'api', side_effect=api):
             data = site.collect(bootstrap)
         records = {r['name']: r for r in data['records']}
-        self.assertEqual(records['stacksjs/stacks']['engine_sha'], 'b' * 40)
+        self.assertEqual(records['stacksjs/stacks']['home_sha'], 'b' * 40)
         self.assertEqual(records['stacksjs/stacks']['status'], 'failed')
         self.assertEqual(records['stacksjs/stacks']['source']['artifact_id'], 11)
-        self.assertEqual(records['home-lang/home']['engine_sha'], 'd' * 40)
-        self.assertEqual(data['live']['zig-utils/zig-js']['status'], 'in_progress')
+        self.assertEqual(records['pantry-pm/pantry']['home_sha'], 'd' * 40)
+        self.assertEqual(data['live']['home-lang/home']['status'], 'in_progress')
         self.assertEqual(data['warnings'], [])
 
         def unavailable_run(path, binary=False):
@@ -72,15 +72,15 @@ class DashboardEvidenceTests(unittest.TestCase):
                 return {'workflow_runs': [{**run, 'id': 2}, run]}
             return api(path, binary)
 
-        with patch.object(site, 'REPOS', ('zig-utils/zig-js',)), patch.object(site, 'api', side_effect=unavailable_run):
+        with patch.object(site, 'REPOS', ('home-lang/home',)), patch.object(site, 'api', side_effect=unavailable_run):
             recovered = site.collect(bootstrap)
-        self.assertEqual(next(r for r in recovered['records'] if r['name'] == 'stacksjs/stacks')['engine_sha'], 'b' * 40)
+        self.assertEqual(next(r for r in recovered['records'] if r['name'] == 'stacksjs/stacks')['home_sha'], 'b' * 40)
         self.assertIn('run 2: refresh unavailable', recovered['warnings'][0])
 
         archives[11] += b'tampered'
-        with patch.object(site, 'REPOS', ('zig-utils/zig-js',)), patch.object(site, 'api', side_effect=api):
+        with patch.object(site, 'REPOS', ('home-lang/home',)), patch.object(site, 'api', side_effect=api):
             rejected = site.collect(bootstrap)
-        self.assertEqual(next(r for r in rejected['records'] if r['name'] == 'stacksjs/stacks')['engine_sha'], 'd' * 40)
+        self.assertEqual(next(r for r in rejected['records'] if r['name'] == 'stacksjs/stacks')['home_sha'], 'd' * 40)
         self.assertIn('artifact 11: unavailable (ValueError)', rejected['warnings'][0])
 
     def test_late_older_aggregate_cannot_replace_newer_consumer_measurement(self):

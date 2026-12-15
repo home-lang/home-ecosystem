@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-07",
-  "activity_cutoff": "2024-11-07",
+  "generated_at": "2026-12-15",
+  "activity_cutoff": "2024-12-15",
   "profile": "chrisbbreuer",
   "public_organizations": [
     "ci-on",
@@ -9,11 +9,15 @@
     "ow3org",
     "stacksjs",
     "pickier",
-    "cwcss",
     "home-lang",
     "zig-utils",
     "mail-os",
-    "national-park-service"
+    "national-park-service",
+    "pantry-pm",
+    "den-shell",
+    "theopenfarm",
+    "ReviewOS",
+    "hqorgs"
   ],
   "queried_owners": [
     "ReportsHQ",
@@ -24,12 +28,12 @@
     "ci-on",
     "clappsh",
     "craft-native",
-    "cwcss",
     "den-shell",
     "dtsxorg",
     "fuuley",
     "ghostanalyticsorg",
     "home-lang",
+    "hqorgs",
     "loghqorg",
     "mail-os",
     "national-park-service",
@@ -46,58 +50,22 @@
   ],
   "selected": [
     {
-      "full_name": "bughq/bughq",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T21:07:38Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/bughq/bughq",
-      "sha": "3a09748b4b240e3b9dea50549fac14ae5ec341cc"
-    },
-    {
-      "full_name": "bughq/bughq-laravel",
-      "default_branch": "main",
-      "pushed_at": "2026-08-31T16:17:06Z",
-      "language": "PHP",
-      "fork": false,
-      "html_url": "https://github.com/bughq/bughq-laravel",
-      "sha": "3c7287bb6c3e3f9284d2afe5822483ee82330c67"
-    },
-    {
-      "full_name": "bughq/bughq-php",
-      "default_branch": "main",
-      "pushed_at": "2026-08-27T14:52:59Z",
-      "language": "PHP",
-      "fork": false,
-      "html_url": "https://github.com/bughq/bughq-php",
-      "sha": "82a99143e4c07a5f8def1bbcb8e79bc24d23cc48"
-    },
-    {
-      "full_name": "bughq/sdk",
-      "default_branch": "main",
-      "pushed_at": "2026-10-14T19:04:18Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/bughq/sdk",
-      "sha": "5a721289cb6ceb4671a5b9686c5f8a308eeaa21e"
-    },
-    {
-      "full_name": "bughq/statushq-laravel",
-      "default_branch": "main",
-      "pushed_at": "2026-08-20T13:21:14Z",
-      "language": "PHP",
-      "fork": false,
-      "html_url": "https://github.com/bughq/statushq-laravel",
-      "sha": "278f71b25bb606b7bfd3b482db9054186a11e473"
-    },
-    {
       "full_name": "chrisbbreuer/.github",
       "default_branch": "main",
-      "pushed_at": "2026-07-23T01:31:03Z",
+      "pushed_at": "2026-11-24T06:08:15Z",
       "language": null,
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/.github",
-      "sha": "8e87419d6adf98f3e267c62ac32147cbad24719a"
+      "sha": "05694ac5c67bee8faa85fe8f76f9537737b45ce6"
+    },
+    {
+      "full_name": "chrisbbreuer/bun",
+      "default_branch": "main",
+      "pushed_at": "2026-11-13T17:50:20Z",
+      "language": "Rust",
+      "fork": true,
+      "html_url": "https://github.com/chrisbbreuer/bun",
+      "sha": "0352c425ab39db6744c5f24513dc33c273bbc347"
     },
     {
       "full_name": "chrisbbreuer/dotfiles",
@@ -111,7 +79,7 @@
     {
       "full_name": "chrisbbreuer/erbamarkets",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:29:11Z",
+      "pushed_at": "2026-12-14T20:13:27Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/erbamarkets",
@@ -129,25 +97,25 @@
     {
       "full_name": "chrisbbreuer/marioadrion",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:27:21Z",
+      "pushed_at": "2026-12-14T20:07:08Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/marioadrion",
-      "sha": "fc25e5e45b91fdcb2586923a1835a22711ac19ef"
+      "sha": "450758bb8ddddc2bd4dcaba6faad4b002ef50dea"
     },
     {
       "full_name": "chrisbbreuer/predicthq",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:42:38Z",
+      "pushed_at": "2026-12-14T20:13:00Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/predicthq",
-      "sha": "dbbe746db2872a8f50dd131e5e80e72b958d8bd2"
+      "sha": "7b76e507c77a00cc010e0ad2406c5f8ee470756e"
     },
     {
       "full_name": "chrisbbreuer/rolldown-plugin-dts",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:31:14Z",
+      "pushed_at": "2026-11-10T05:54:37Z",
       "language": null,
       "fork": true,
       "html_url": "https://github.com/chrisbbreuer/rolldown-plugin-dts",
@@ -165,11 +133,11 @@
     {
       "full_name": "chrisbbreuer/site",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:32:16Z",
+      "pushed_at": "2026-12-14T22:14:02Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/site",
-      "sha": "ce4693bfd2c9efeb62e8de3bf753197e91e9eb0b"
+      "sha": "60e1880153abc5a55617fb2521205f620413bc31"
     },
     {
       "full_name": "chrisbbreuer/tsup",
@@ -183,7 +151,7 @@
     {
       "full_name": "chrisbbreuer/vcs",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:43:13Z",
+      "pushed_at": "2026-12-14T21:23:26Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/vcs",
@@ -192,11 +160,20 @@
     {
       "full_name": "chrisbbreuer/very-good-adblock",
       "default_branch": "main",
-      "pushed_at": "2026-11-02T16:02:54Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-11-29T02:30:43Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/chrisbbreuer/very-good-adblock",
-      "sha": "9f8fc91262c1bd0e92fa382b5c457b773b5fd5c0"
+      "sha": "a581b371b19216e466d440e5a590ab48c11895dd"
+    },
+    {
+      "full_name": "chrisbbreuer/votescape",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:19:21Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/chrisbbreuer/votescape",
+      "sha": "8617d87d80ade875fb6ba52a0d3ef3269d01efaf"
     },
     {
       "full_name": "chrisbbreuer/vue-bun-issue",
@@ -208,22 +185,31 @@
       "sha": "37f1b757902922c74c3f0da9937bb2dccdd15915"
     },
     {
+      "full_name": "chrisbbreuer/zstd",
+      "default_branch": "dev",
+      "pushed_at": "2026-11-13T15:54:36Z",
+      "language": "C",
+      "fork": true,
+      "html_url": "https://github.com/chrisbbreuer/zstd",
+      "sha": "722fb2736db0f263b2a0a1a298af3f90424a02a8"
+    },
+    {
       "full_name": "craft-native/craft",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:20:40Z",
+      "pushed_at": "2026-12-14T18:06:33Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/craft-native/craft",
-      "sha": "a697a2f3f11e106da326daad4a3baaa6a6167721"
+      "sha": "7c55bdc5a823d3ef1b18d4071375e379a86ca3ac"
     },
     {
       "full_name": "den-shell/den",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:01:19Z",
+      "pushed_at": "2026-12-14T16:39:50Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/den-shell/den",
-      "sha": "ca862f0d9ea3b0d5d52326175abddc0f7d65fe89"
+      "sha": "667915ff21f97bcee54e234049d620bc1414718a"
     },
     {
       "full_name": "home-lang/.github",
@@ -262,76 +248,202 @@
       "sha": "5aa7de8bee5a8f207e315db0a88cdeff673a51da"
     },
     {
-      "full_name": "home-lang/home",
-      "default_branch": "main",
-      "pushed_at": "2026-11-06T17:14:21Z",
-      "language": "Zig",
-      "fork": false,
-      "html_url": "https://github.com/home-lang/home",
-      "sha": "effd31db1bfb64a170587c26564aa31fe51c4b04"
-    },
-    {
       "full_name": "home-lang/home-os",
       "default_branch": "main",
-      "pushed_at": "2026-09-10T18:35:20Z",
+      "pushed_at": "2026-12-14T21:33:00Z",
       "language": "Shell",
       "fork": false,
       "html_url": "https://github.com/home-lang/home-os",
-      "sha": "151269666bc09aa15a271f1c1f4603f681132e65"
+      "sha": "c1031c7a0d52668f4450f90c7dd4e36af6743488"
     },
     {
-      "full_name": "loghqorg/loghq",
+      "full_name": "hqorgs/.github",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:33:20Z",
+      "pushed_at": "2026-12-06T23:08:24Z",
+      "language": null,
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/.github",
+      "sha": "7c1ddfe4a4d46ff486109a0db71166e8b01e71ee"
+    },
+    {
+      "full_name": "hqorgs/analyticshq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T18:04:34Z",
       "language": "TypeScript",
       "fork": false,
-      "html_url": "https://github.com/loghqorg/loghq",
-      "sha": "68c00c9d09ade0ea1632021e52aa156f67c6152a"
+      "html_url": "https://github.com/hqorgs/analyticshq",
+      "sha": "08a47d1e4d9a6ac513a63a921d210451b755687e"
     },
     {
-      "full_name": "loghqorg/loghq-laravel",
+      "full_name": "hqorgs/bughq",
       "default_branch": "main",
-      "pushed_at": "2026-08-18T14:56:46Z",
+      "pushed_at": "2026-12-14T23:03:24Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/bughq",
+      "sha": "11494fb3e4d2253bb47ac111925f5676adf248f2"
+    },
+    {
+      "full_name": "hqorgs/bughq-laravel",
+      "default_branch": "main",
+      "pushed_at": "2026-08-31T16:17:06Z",
       "language": "PHP",
       "fork": false,
-      "html_url": "https://github.com/loghqorg/loghq-laravel",
-      "sha": "32feec7c7f518548f02189e098d1ea435c6ef4d9"
+      "html_url": "https://github.com/hqorgs/bughq-laravel",
+      "sha": "3c7287bb6c3e3f9284d2afe5822483ee82330c67"
     },
     {
-      "full_name": "loghqorg/loghq-php",
+      "full_name": "hqorgs/bughq-php",
       "default_branch": "main",
-      "pushed_at": "2026-08-31T16:17:03Z",
+      "pushed_at": "2026-08-27T14:52:59Z",
       "language": "PHP",
       "fork": false,
-      "html_url": "https://github.com/loghqorg/loghq-php",
-      "sha": "24d06984d1f79c9417935fa3b8f2fd76d109a312"
+      "html_url": "https://github.com/hqorgs/bughq-php",
+      "sha": "82a99143e4c07a5f8def1bbcb8e79bc24d23cc48"
     },
     {
-      "full_name": "loghqorg/loghq-stacks",
+      "full_name": "hqorgs/commshq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:12:33Z",
+      "language": "HTML",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/commshq",
+      "sha": "fedf8c9774393cd2af8c2c74aa55ae75cc8752e8"
+    },
+    {
+      "full_name": "hqorgs/hq.support",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:34:33Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/hq.support",
+      "sha": "7429605f93f6929efdd0e7182164dabaf9e5d1b8"
+    },
+    {
+      "full_name": "hqorgs/hqorgs.com",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:15:34Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/hqorgs.com",
+      "sha": "9fa2c94987c264d2f85c22b8c542ef0f078d7d5d"
+    },
+    {
+      "full_name": "hqorgs/laravel-loghq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T14:07:38Z",
+      "language": "PHP",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/laravel-loghq",
+      "sha": "398de63f426b09657e2588ef76b933525daa45bf"
+    },
+    {
+      "full_name": "hqorgs/laravel-reportshq",
+      "default_branch": "main",
+      "pushed_at": "2026-08-17T01:08:28Z",
+      "language": "PHP",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/laravel-reportshq",
+      "sha": "272ff064fa3ee3a3c54f2b892e52c58b05cbfc81"
+    },
+    {
+      "full_name": "hqorgs/loghq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:13:15Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/loghq",
+      "sha": "27986298c6663d53d35947c549330ddc781498c4"
+    },
+    {
+      "full_name": "hqorgs/loghq-stacks",
       "default_branch": "main",
       "pushed_at": "2026-09-01T13:29:56Z",
       "language": "TypeScript",
       "fork": false,
-      "html_url": "https://github.com/loghqorg/loghq-stacks",
+      "html_url": "https://github.com/hqorgs/loghq-stacks",
       "sha": "59901aecc1cdeb22e8951804bd44842aa49a0f28"
+    },
+    {
+      "full_name": "hqorgs/mapshq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T17:43:36Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/mapshq",
+      "sha": "9f94dd4967797f2d84edf2aff1b1327812ae4612"
+    },
+    {
+      "full_name": "hqorgs/php-loghq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T14:06:17Z",
+      "language": "PHP",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/php-loghq",
+      "sha": "f54ce25abe94bb397320cd3c8910d178cfbe0037"
+    },
+    {
+      "full_name": "hqorgs/projectshq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T23:03:26Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/projectshq",
+      "sha": "65ccd6113f533851fe37e9e2ccdbe1f08ad02878"
+    },
+    {
+      "full_name": "hqorgs/statushq",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T22:19:55Z",
+      "language": "HTML",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/statushq",
+      "sha": "f00346af97f49604fef26a9304f335f905538cb0"
+    },
+    {
+      "full_name": "hqorgs/statushq-laravel",
+      "default_branch": "main",
+      "pushed_at": "2026-08-20T13:21:14Z",
+      "language": "PHP",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/statushq-laravel",
+      "sha": "278f71b25bb606b7bfd3b482db9054186a11e473"
+    },
+    {
+      "full_name": "hqorgs/ts-bughq",
+      "default_branch": "main",
+      "pushed_at": "2026-10-14T19:04:18Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/hqorgs/ts-bughq",
+      "sha": "5a721289cb6ceb4671a5b9686c5f8a308eeaa21e"
     },
     {
       "full_name": "mail-os/mail",
       "default_branch": "main",
-      "pushed_at": "2026-10-22T00:26:40Z",
+      "pushed_at": "2026-12-11T21:23:11Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/mail-os/mail",
-      "sha": "d6010f3c4ce162aee427c97e0c19b84e77252e42"
+      "sha": "af7752a1816f25d6f8c6025a9d9971f8dbd62b1a"
+    },
+    {
+      "full_name": "mail-os/mail-app",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:26:02Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/mail-os/mail-app",
+      "sha": "4f1a5fbc1e00459022cc026ee91ea1d1eada8115"
     },
     {
       "full_name": "national-park-service/fonts",
       "default_branch": "main",
-      "pushed_at": "2026-07-12T13:42:41Z",
+      "pushed_at": "2026-11-24T02:41:44Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/national-park-service/fonts",
-      "sha": "836a66cf22a1672eab15f43cb75a0e717062f889"
+      "sha": "f9bd508ee9c9d57b5344355bda06854ac9782125"
     },
     {
       "full_name": "ow3org/.github",
@@ -345,7 +457,7 @@
     {
       "full_name": "ow3org/composable-starter",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T07:52:20Z",
+      "pushed_at": "2026-12-12T20:28:29Z",
       "language": "JavaScript",
       "fork": false,
       "html_url": "https://github.com/ow3org/composable-starter",
@@ -354,7 +466,7 @@
     {
       "full_name": "ow3org/deep-unref-vue",
       "default_branch": "main",
-      "pushed_at": "2026-11-05T22:06:07Z",
+      "pushed_at": "2026-12-11T22:38:29Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/ow3org/deep-unref-vue",
@@ -363,7 +475,7 @@
     {
       "full_name": "ow3org/renovate-config",
       "default_branch": "main",
-      "pushed_at": "2026-10-31T01:48:38Z",
+      "pushed_at": "2026-12-14T19:34:26Z",
       "language": null,
       "fork": false,
       "html_url": "https://github.com/ow3org/renovate-config",
@@ -372,7 +484,7 @@
     {
       "full_name": "ow3org/ts-starter",
       "default_branch": "main",
-      "pushed_at": "2026-11-05T17:23:40Z",
+      "pushed_at": "2026-12-12T03:15:48Z",
       "language": "JavaScript",
       "fork": false,
       "html_url": "https://github.com/ow3org/ts-starter",
@@ -381,7 +493,7 @@
     {
       "full_name": "ow3org/vue-starter",
       "default_branch": "main",
-      "pushed_at": "2026-11-05T18:27:46Z",
+      "pushed_at": "2026-11-30T15:50:48Z",
       "language": "JavaScript",
       "fork": false,
       "html_url": "https://github.com/ow3org/vue-starter",
@@ -390,7 +502,7 @@
     {
       "full_name": "ow3org/web-components-starter",
       "default_branch": "main",
-      "pushed_at": "2026-11-05T10:37:37Z",
+      "pushed_at": "2026-12-12T01:56:20Z",
       "language": "JavaScript",
       "fork": false,
       "html_url": "https://github.com/ow3org/web-components-starter",
@@ -399,29 +511,20 @@
     {
       "full_name": "pantry-pm/pantry",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:57:25Z",
+      "pushed_at": "2026-12-14T23:20:48Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/pantry-pm/pantry",
-      "sha": "026cf439c23cd44ec8f2b3862713be39bb51328a"
+      "sha": "a7210d926b9728be3e33b22aa09b7b34b68dc519"
     },
     {
       "full_name": "pickier/pickier",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T08:42:17Z",
+      "pushed_at": "2026-12-14T16:14:05Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/pickier/pickier",
-      "sha": "bdfc699bd1a5b853d9ae21a3d47ad04251435fd7"
-    },
-    {
-      "full_name": "ReportsHQ/laravel",
-      "default_branch": "main",
-      "pushed_at": "2026-08-17T01:08:28Z",
-      "language": "PHP",
-      "fork": false,
-      "html_url": "https://github.com/ReportsHQ/laravel",
-      "sha": "272ff064fa3ee3a3c54f2b892e52c58b05cbfc81"
+      "sha": "d7384e456bfa911e2f52acb957f9e685cf6e6325"
     },
     {
       "full_name": "ReviewOS/app",
@@ -435,133 +538,133 @@
     {
       "full_name": "ReviewOS/reviewos.org",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:59:07Z",
+      "pushed_at": "2026-12-14T20:15:45Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/ReviewOS/reviewos.org",
-      "sha": "967b4b5f02ea0e6bc2bfc3410764a086fb364846"
+      "sha": "4d3407d061dc3a3babd965361523d43b5eb3b05b"
     },
     {
       "full_name": "stacksjs/.github",
       "default_branch": "main",
-      "pushed_at": "2026-10-27T01:44:11Z",
+      "pushed_at": "2026-12-06T19:29:15Z",
       "language": "TypeScript",
       "fork": true,
       "html_url": "https://github.com/stacksjs/.github",
-      "sha": "b066dbc6d03e25d80441762ef528815f3949a700"
+      "sha": "76c5b4dbe0c4ae059fc45e98cf1ee78fe60c7e86"
     },
     {
       "full_name": "stacksjs/action-releaser",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T09:02:16Z",
+      "pushed_at": "2026-12-11T11:03:15Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/action-releaser",
-      "sha": "f4e4f79cde987d1f0b71ba0dfbe03eb8a4d93c20"
-    },
-    {
-      "full_name": "stacksjs/analyticshq",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T19:58:33Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/analyticshq",
-      "sha": "9f035d6db444f422aebbcfea11276cfa6d3e9ba3"
-    },
-    {
-      "full_name": "stacksjs/awesome-stacks",
-      "default_branch": "main",
-      "pushed_at": "2024-12-12T21:34:27Z",
-      "language": null,
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/awesome-stacks",
-      "sha": "417ee83fe7578875d9d053b3f33205ceb2b7d1dc"
+      "sha": "b19a3dcf46aec137478b11489440436c5f5ba0b2"
     },
     {
       "full_name": "stacksjs/barista",
       "default_branch": "main",
-      "pushed_at": "2026-10-30T01:10:45Z",
+      "pushed_at": "2026-12-11T06:43:23Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/barista",
-      "sha": "dfe6cadcd20f236dde052ce6ae300520a6b54416"
+      "sha": "f6a3a707510c870d229958a72680a85b429f5b2d"
     },
     {
       "full_name": "stacksjs/bench-review",
       "default_branch": "main",
-      "pushed_at": "2026-10-27T14:27:10Z",
+      "pushed_at": "2026-12-14T18:07:55Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bench-review",
-      "sha": "2a8f93950b4bc69b291c04a701950f5ef4d75c79"
+      "sha": "874d9b7d1b0452c2479233e640ccb9b3ed800ca3"
     },
     {
       "full_name": "stacksjs/besting",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T02:33:55Z",
+      "pushed_at": "2026-12-14T05:26:04Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/besting",
-      "sha": "8753707759793c07179bc4e5b16826e2421bd6de"
+      "sha": "7f52fb37492738e669aaf786c86eacbb41cb57b5"
     },
     {
       "full_name": "stacksjs/better-dx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:47:48Z",
+      "pushed_at": "2026-12-14T23:47:26Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/better-dx",
-      "sha": "d23d80ecc85f4e701fdda88bf3fc49e30b66cd0c"
+      "sha": "036e08e86edb424cf437f94492e44d82efcc6876"
     },
     {
       "full_name": "stacksjs/browser",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:45:44Z",
+      "pushed_at": "2026-12-14T16:36:37Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/browser",
-      "sha": "61ee57e09171ebd2ce9cd649f73dba3c7e608589"
+      "sha": "1c9ba33ccc2f7cfdba3b27f1eace65502ae82b13"
     },
     {
       "full_name": "stacksjs/buddy",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:29:23Z",
+      "pushed_at": "2026-12-14T20:36:00Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/buddy",
-      "sha": "98b2c570bddba7a28da3fc23eada297557eff2b9"
+      "sha": "c7e36b3ba577399c257916d4a8c6f4c7caf9aa93"
+    },
+    {
+      "full_name": "stacksjs/buddy-wheels",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T06:08:21Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/buddy-wheels",
+      "sha": "5392695a7fbf22db75fc5763e390b522ae76fd4f"
     },
     {
       "full_name": "stacksjs/bumpx",
       "default_branch": "main",
-      "pushed_at": "2026-11-04T17:03:34Z",
+      "pushed_at": "2026-12-12T22:10:18Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bumpx",
-      "sha": "49ff3d6f98de29df95206f8851e63633d55ca0d0"
+      "sha": "f5cb615783c7129ea666254f8d82b713aeb085bd"
+    },
+    {
+      "full_name": "stacksjs/bun",
+      "default_branch": "stacks",
+      "pushed_at": "2026-11-22T03:46:18Z",
+      "language": "Rust",
+      "fork": true,
+      "html_url": "https://github.com/stacksjs/bun",
+      "sha": "85c3325d5a1484a16307303a7cbde308dbbf7138"
     },
     {
       "full_name": "stacksjs/bun-git-hooks",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:58:57Z",
+      "pushed_at": "2026-12-14T10:58:47Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-git-hooks",
-      "sha": "6904183be31279e9c7b8434335e9414381bbd294"
+      "sha": "ddc0700258c9bc7bb3b9d1d8f878cd030a854791"
     },
     {
       "full_name": "stacksjs/bun-plugin-auto-imports",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:20:36Z",
+      "pushed_at": "2026-12-14T16:35:37Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-plugin-auto-imports",
-      "sha": "44e816038020dd934bc2324971a91e275b936de9"
+      "sha": "0c5130daa372a78133edef8703747069fe432934"
     },
     {
       "full_name": "stacksjs/bun-plugin-dotenvx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:17:13Z",
+      "pushed_at": "2026-12-14T09:39:47Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-plugin-dotenvx",
@@ -570,7 +673,7 @@
     {
       "full_name": "stacksjs/bun-plugin-dtsx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:18:43Z",
+      "pushed_at": "2026-12-14T15:55:46Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-plugin-dtsx",
@@ -588,7 +691,7 @@
     {
       "full_name": "stacksjs/bun-plugin-unocss",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:21:55Z",
+      "pushed_at": "2026-12-14T14:34:03Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-plugin-unocss",
@@ -597,29 +700,29 @@
     {
       "full_name": "stacksjs/bun-query-builder",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:31:43Z",
+      "pushed_at": "2026-12-14T20:37:52Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-query-builder",
-      "sha": "06e9934dbf0cd886639cff75bf1b92cf6b64e088"
+      "sha": "b194a209c766ebd272d23359587228283dea6807"
     },
     {
       "full_name": "stacksjs/bun-queue",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:52:24Z",
+      "pushed_at": "2026-12-14T20:24:22Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-queue",
-      "sha": "0e5c737c4939775c278a7c4dabda54a98363f58a"
+      "sha": "403332ae8d667e4e45a88b76b29a8c27043cce94"
     },
     {
       "full_name": "stacksjs/bun-router",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:44:42Z",
+      "pushed_at": "2026-12-14T20:28:18Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bun-router",
-      "sha": "4414697b6a129c91e227a5f3bb99761291545172"
+      "sha": "67475839a481ff875671bb8b1e9583212a7f9d8c"
     },
     {
       "full_name": "stacksjs/bun-unocss",
@@ -642,25 +745,25 @@
     {
       "full_name": "stacksjs/bunfig",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:17:31Z",
+      "pushed_at": "2026-12-14T05:59:56Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bunfig",
-      "sha": "be1f738e97cf91f7709c1a09187cc9ab8c845dce"
+      "sha": "01a791c27da9d25ef8e8e5d275025451830ef0bb"
     },
     {
       "full_name": "stacksjs/bunpress",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:52:20Z",
+      "pushed_at": "2026-12-14T20:35:55Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/bunpress",
-      "sha": "e7b328e3fd3db76ff92ce52649e9f13c6f811fdc"
+      "sha": "c7b3814336381beff26be6e58d7b371e5e2899f5"
     },
     {
       "full_name": "stacksjs/calendar",
       "default_branch": "main",
-      "pushed_at": "2026-10-12T11:29:46Z",
+      "pushed_at": "2026-12-07T14:29:59Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/calendar",
@@ -678,7 +781,7 @@
     {
       "full_name": "stacksjs/car-rental",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:31:35Z",
+      "pushed_at": "2026-12-14T06:11:57Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/car-rental",
@@ -687,34 +790,25 @@
     {
       "full_name": "stacksjs/clapp",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:19:37Z",
+      "pushed_at": "2026-12-14T14:33:45Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/clapp",
-      "sha": "5314c9be68639ce3fae8c5e07fdc66a4c5e386e3"
+      "sha": "1c78ebc7a5cb4911352aa1786a8f2c240a5bbab4"
     },
     {
-      "full_name": "stacksjs/clarity",
+      "full_name": "stacksjs/cursio",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:52:03Z",
+      "pushed_at": "2026-12-14T06:15:15Z",
       "language": "TypeScript",
       "fork": false,
-      "html_url": "https://github.com/stacksjs/clarity",
-      "sha": "c43c19c834df19e9f0d6e1a181f4e95a86b6612f"
-    },
-    {
-      "full_name": "stacksjs/commshq",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T10:47:01Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/commshq",
-      "sha": "1e3aee432da0de84c5a1777f0d5b90916ff323e5"
+      "html_url": "https://github.com/stacksjs/cursio",
+      "sha": "ade49d197a5aafba1064468ec57cd61498404a7e"
     },
     {
       "full_name": "stacksjs/date-picker",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T02:14:39Z",
+      "pushed_at": "2026-12-14T23:49:17Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/date-picker",
@@ -723,7 +817,7 @@
     {
       "full_name": "stacksjs/devtools",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T11:17:36Z",
+      "pushed_at": "2026-12-07T22:00:14Z",
       "language": "Vue",
       "fork": false,
       "html_url": "https://github.com/stacksjs/devtools",
@@ -732,43 +826,52 @@
     {
       "full_name": "stacksjs/drone",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:32:03Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-12-15T00:20:14Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/drone",
-      "sha": "1829c629f34efdccf393cb39793f9192df110425"
+      "sha": "3348e4a1333c2c0e03078f44552acceb2660df60"
     },
     {
       "full_name": "stacksjs/dtsx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:59:37Z",
+      "pushed_at": "2026-12-14T20:29:10Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/dtsx",
-      "sha": "6bf90744cbeb4168efdd130269067747ff7d4b25"
+      "sha": "d211b001a2f28ccd3c25e18385aa621d27184ade"
+    },
+    {
+      "full_name": "stacksjs/dtsx.org",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T16:38:31Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/dtsx.org",
+      "sha": "2224236b07e8aa2905ff12923c734a90c1c8f273"
     },
     {
       "full_name": "stacksjs/dynamodb-client",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:58:30Z",
+      "pushed_at": "2026-12-14T21:30:10Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/dynamodb-client",
-      "sha": "eaa4f92879f233166740a6d0da11e90d7e0e6311"
+      "sha": "21999d8b194090906dc44c7ada616a1b9103d917"
     },
     {
       "full_name": "stacksjs/dynamodb-tooling",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:56:56Z",
+      "pushed_at": "2026-12-14T23:53:55Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/dynamodb-tooling",
-      "sha": "8fb4e0656080aa2cab413af1744f0b8751ea6b2b"
+      "sha": "97c56be94cafa4d3ac7a9e310d44052051c77218"
     },
     {
       "full_name": "stacksjs/everything",
       "default_branch": "main",
-      "pushed_at": "2026-11-01T10:36:19Z",
+      "pushed_at": "2026-12-07T00:05:04Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/everything",
@@ -777,7 +880,7 @@
     {
       "full_name": "stacksjs/fonts",
       "default_branch": "main",
-      "pushed_at": "2026-11-04T00:16:14Z",
+      "pushed_at": "2026-12-13T03:58:05Z",
       "language": "CSS",
       "fork": false,
       "html_url": "https://github.com/stacksjs/fonts",
@@ -786,7 +889,7 @@
     {
       "full_name": "stacksjs/food-market",
       "default_branch": "main",
-      "pushed_at": "2026-11-01T09:45:01Z",
+      "pushed_at": "2026-12-07T00:05:01Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/food-market",
@@ -804,38 +907,47 @@
     {
       "full_name": "stacksjs/gitit",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:34:57Z",
+      "pushed_at": "2026-12-14T22:56:16Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/gitit",
-      "sha": "70639e06c4131b2a4b289ec72dd2232331fd7535"
+      "sha": "9bd97e65669d3daae66bfdc88bbb522f27b37e5f"
     },
     {
       "full_name": "stacksjs/gitlint",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:20:35Z",
+      "pushed_at": "2026-12-14T16:38:36Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/gitlint",
-      "sha": "82d460717d12df92661b1313dc39b179a0ec28e1"
+      "sha": "98b36808c8030ba8286d467d5469cc21a1be9053"
+    },
+    {
+      "full_name": "stacksjs/guardian",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T06:06:05Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/guardian",
+      "sha": "52bafc80bbe3a730ebf7c0900a4dbf4fedfd1f31"
     },
     {
       "full_name": "stacksjs/harness",
       "default_branch": "main",
-      "pushed_at": "2026-08-25T17:17:43Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-12-10T05:53:52Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/harness",
-      "sha": "570e8a8707b5d3829d17a84bab676320034c4985"
+      "sha": "ff8bed3fbc50b41c13495596e68cc9a06b9dbda0"
     },
     {
       "full_name": "stacksjs/homebrew-tap",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:53:59Z",
+      "pushed_at": "2026-12-14T16:36:01Z",
       "language": "JavaScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/homebrew-tap",
-      "sha": "bb317c5c92f67b1ec9ea4adfc257a30f42c5c42f"
+      "sha": "8c89bc973f55e492846c720dd0e28c51be0e8d48"
     },
     {
       "full_name": "stacksjs/hoodies",
@@ -849,74 +961,65 @@
     {
       "full_name": "stacksjs/hush",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:50:10Z",
+      "pushed_at": "2026-12-14T23:49:00Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/hush",
-      "sha": "0d71ad9939210bd6325f9fae48cfdcf59f8362c4"
+      "sha": "c1e37228093d5d3527e994a56c3ae9c256fc8852"
     },
     {
       "full_name": "stacksjs/image-optimization",
       "default_branch": "main",
-      "pushed_at": "2026-10-26T01:29:55Z",
+      "pushed_at": "2026-11-18T12:59:00Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/image-optimization",
-      "sha": "96ab6d27b67c94a1750ae7acb7d35c85fbd1c4b3"
-    },
-    {
-      "full_name": "stacksjs/language-tools",
-      "default_branch": "master",
-      "pushed_at": "2024-11-26T06:29:12Z",
-      "language": null,
-      "fork": true,
-      "html_url": "https://github.com/stacksjs/language-tools",
-      "sha": "cf70eda2c40c33e2458b09d6dcac0c5f3615067d"
-    },
-    {
-      "full_name": "stacksjs/lastsoulultra",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T22:45:55Z",
-      "language": "HTML",
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/lastsoulultra",
-      "sha": "f0141fab09b4d7e703fd012b355cf4fe150724a4"
+      "sha": "f98c2d6d707c277247398406585cb426db0a0908"
     },
     {
       "full_name": "stacksjs/launchpad",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:28:24Z",
+      "pushed_at": "2026-12-14T20:28:38Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/launchpad",
-      "sha": "f49476074e8883bb005709a420a0ae80db5798ec"
+      "sha": "742adfdbf7883842757b5a65402ffcd02ce22c71"
+    },
+    {
+      "full_name": "stacksjs/lessonstack",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T16:39:47Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/lessonstack",
+      "sha": "a28e58c1ea167e18aa48dec09ef0441baeb32656"
     },
     {
       "full_name": "stacksjs/library",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:10:30Z",
+      "pushed_at": "2026-12-14T16:32:04Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/library",
-      "sha": "6c26f3a2e72fd39cc9e5cfc496bccfe0e9312878"
+      "sha": "1455ac57c37871b442b6e70abadc2f2c280cacd0"
     },
     {
       "full_name": "stacksjs/localtunnels",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:44:57Z",
+      "pushed_at": "2026-12-14T18:44:53Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/localtunnels",
-      "sha": "87ade51118dc7c17f488dbe4c5877ace3b2bc9d8"
+      "sha": "756190c57ad38eaf7c4d74f7b0fe6cc784c7be4b"
     },
     {
       "full_name": "stacksjs/logsmith",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:40:51Z",
+      "pushed_at": "2026-12-14T15:56:48Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/logsmith",
-      "sha": "279ccac3b7b36b4fa27a9e9e8172a26d2a92d26f"
+      "sha": "5a2d530a37da4e52d52a40eba76ce072b2c31dc4"
     },
     {
       "full_name": "stacksjs/mediax",
@@ -930,16 +1033,16 @@
     {
       "full_name": "stacksjs/paweldregan",
       "default_branch": "main",
-      "pushed_at": "2026-11-05T08:06:41Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-12-12T22:09:13Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/paweldregan",
-      "sha": "4c97a90cb2144fdf0ffe4622f9e128dbe9d804f5"
+      "sha": "82b6c2f543fc05dcf02512f6bae577917afb096f"
     },
     {
       "full_name": "stacksjs/pet-store",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:31:06Z",
+      "pushed_at": "2026-12-14T20:36:35Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/pet-store",
@@ -957,16 +1060,16 @@
     {
       "full_name": "stacksjs/pomodoro",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T23:58:27Z",
-      "language": "Swift",
+      "pushed_at": "2026-12-13T04:30:19Z",
+      "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/pomodoro",
-      "sha": "bcd2c22604d560c93342075735407bac0aa58e2e"
+      "sha": "58fa82401e47e585da42d218ae2be76c6ab9ed78"
     },
     {
       "full_name": "stacksjs/post",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:43:33Z",
+      "pushed_at": "2026-12-14T06:46:58Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/post",
@@ -975,16 +1078,16 @@
     {
       "full_name": "stacksjs/postline",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:01:52Z",
+      "pushed_at": "2026-12-14T13:20:10Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/postline",
-      "sha": "cbcc3a0178fe125a3d1e08d2d65ab4502fc5f5b3"
+      "sha": "5eb2dcc0d853268337ed6597c9ae722cca11beca"
     },
     {
       "full_name": "stacksjs/projects",
       "default_branch": "main",
-      "pushed_at": "2026-11-01T09:37:01Z",
+      "pushed_at": "2026-12-07T00:04:50Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/projects",
@@ -1002,16 +1105,16 @@
     {
       "full_name": "stacksjs/rappid",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:52:58Z",
+      "pushed_at": "2026-12-12T22:10:51Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/rappid",
-      "sha": "c1f08c384fea0ade253418a6f4b36b3861be1edc"
+      "sha": "0aace1c31a20f2da85566a6325a45ed718087348"
     },
     {
       "full_name": "stacksjs/raycast",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T03:42:05Z",
+      "pushed_at": "2026-12-12T21:44:47Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/raycast",
@@ -1027,6 +1130,15 @@
       "sha": "95f8bcff2d5a62467f4a3c70e5d2ca2fb4be6f7d"
     },
     {
+      "full_name": "stacksjs/remote-desk",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T06:00:53Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/remote-desk",
+      "sha": "d62a5efe8abdbade56c66ba74aef8f6127dc798c"
+    },
+    {
       "full_name": "stacksjs/repo-dashboard",
       "default_branch": "main",
       "pushed_at": "2026-07-07T14:18:38Z",
@@ -1038,11 +1150,11 @@
     {
       "full_name": "stacksjs/reportshq",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T03:46:32Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-12-14T15:14:23Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/reportshq",
-      "sha": "cbd8c628669988232fedf2af310f462f142d7d50"
+      "sha": "9d7d58a243d776228c43aa41bdf427548bb65859"
     },
     {
       "full_name": "stacksjs/rfcs",
@@ -1056,20 +1168,11 @@
     {
       "full_name": "stacksjs/rpx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:22:13Z",
+      "pushed_at": "2026-12-14T16:40:25Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/rpx",
-      "sha": "375a27b7aab6dc71a2be367709fcea9cd9dbc058"
-    },
-    {
-      "full_name": "stacksjs/smakelo",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T03:38:19Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/smakelo",
-      "sha": "cde6a013a1075e541567a05792e104d16045c244"
+      "sha": "7b7e244b46e57295d6d59a47ac529412d25e2603"
     },
     {
       "full_name": "stacksjs/sponsors",
@@ -1092,16 +1195,16 @@
     {
       "full_name": "stacksjs/stacks",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:59:03Z",
+      "pushed_at": "2026-12-14T19:01:48Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/stacks",
-      "sha": "5e38b09ed3a655f56c916e9352cb89d4c632ac8f"
+      "sha": "bad18fafe279f0e201531244d90b99415dfb4f6f"
     },
     {
       "full_name": "stacksjs/stamped",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T17:08:26Z",
+      "pushed_at": "2026-12-14T16:33:33Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/stamped",
@@ -1110,47 +1213,83 @@
     {
       "full_name": "stacksjs/stx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:19:12Z",
+      "pushed_at": "2026-12-15T00:48:14Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/stx",
-      "sha": "2aaee1840fdca8ad074313384545b061525bb40d"
+      "sha": "dbc8b4334692d41be878aaa1e6140e8bec07fef4"
     },
     {
       "full_name": "stacksjs/system-cleaner",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:23:05Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-12-14T10:11:54Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/system-cleaner",
-      "sha": "f0caf2098b120dc727a008aad0ddaca37a6de4c9"
+      "sha": "740463c7998930ba571a4ad2799f962df5efe6fe"
     },
     {
       "full_name": "stacksjs/table",
       "default_branch": "main",
-      "pushed_at": "2026-10-12T11:40:15Z",
+      "pushed_at": "2026-12-07T14:42:16Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/table",
       "sha": "4083816ebf2966cd138d13d79361a1e2b490e525"
     },
     {
+      "full_name": "stacksjs/texts",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T20:40:12Z",
+      "language": "HTML",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/texts",
+      "sha": "e902a2da4d28da1ac1bc71fd09966216cb740b34"
+    },
+    {
+      "full_name": "stacksjs/texts-downloads",
+      "default_branch": "main",
+      "pushed_at": "2026-11-22T22:52:26Z",
+      "language": null,
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/texts-downloads",
+      "sha": "3af3a08d1c1974ec5a98709976362b8e36ed2bab"
+    },
+    {
       "full_name": "stacksjs/the-settlers-iii-remake",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:40:33Z",
+      "pushed_at": "2026-12-14T06:15:11Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/the-settlers-iii-remake",
-      "sha": "df21ab373c5d8808d92cd5f94e651802386966db"
+      "sha": "4dca11d5fbbf48ebab874081cd00164c176e8ed1"
+    },
+    {
+      "full_name": "stacksjs/tinkerbelle",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T16:34:49Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/tinkerbelle",
+      "sha": "500d0ec3194ce28fa1cd784b4a8f04da67dd4d68"
+    },
+    {
+      "full_name": "stacksjs/tipami",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T22:53:39Z",
+      "language": "HTML",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/tipami",
+      "sha": "186fc4f9e72ffc8f98a384a87f56d6336fc60e8b"
     },
     {
       "full_name": "stacksjs/tlsx",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:49:06Z",
+      "pushed_at": "2026-12-14T23:13:09Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/tlsx",
-      "sha": "55fa540fce55e84033b054fc3bf5706c35c49ef8"
+      "sha": "feff6e74fd8f029608ece008952f67a3df7cb25f"
     },
     {
       "full_name": "stacksjs/token-marketplace",
@@ -1162,162 +1301,153 @@
       "sha": "06abec3f26e46ddb353eca0c35b21abb282ea7f0"
     },
     {
-      "full_name": "stacksjs/tpc-license",
-      "default_branch": "main",
-      "pushed_at": "2024-11-30T10:21:51Z",
-      "language": null,
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/tpc-license",
-      "sha": "030063b04faa700850207a9e03d30405cf014257"
-    },
-    {
       "full_name": "stacksjs/trifitla",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:52:54Z",
+      "pushed_at": "2026-12-12T22:07:38Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/trifitla",
-      "sha": "61407fa1d8ee4d33c31c308fa82ada9e03d73350"
+      "sha": "7a8097d102f0b6ec6b506c2abd8b27f44afcf1a2"
     },
     {
       "full_name": "stacksjs/ts-aax",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:55:36Z",
+      "pushed_at": "2026-12-14T10:50:06Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-aax",
-      "sha": "2431d8eb640bc4c4edda70145c2b6143c58ef19f"
+      "sha": "68fb143c35389299bc2c2676719635345d90ddc3"
     },
     {
       "full_name": "stacksjs/ts-analytics",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T12:44:40Z",
+      "pushed_at": "2026-12-14T06:13:21Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-analytics",
-      "sha": "188618c2879c906174604fc1b50011a6b5df3ee3"
+      "sha": "4f90ca4bda77a37bd5958f326b35b3d40cc44def"
     },
     {
       "full_name": "stacksjs/ts-audio",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:44:34Z",
+      "pushed_at": "2026-12-14T16:34:20Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-audio",
-      "sha": "1644d7e90fd74e570f31ef7bf6dcc8f8f3331759"
+      "sha": "cc4e670c6e92cda56ab2df078d1e304781f6f59d"
     },
     {
       "full_name": "stacksjs/ts-auth",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:52:15Z",
+      "pushed_at": "2026-12-11T17:47:22Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-auth",
-      "sha": "ad9f88ee29640b17e38ff06cd36ef3473e4307ce"
+      "sha": "c1a6e7fcc7f55b846ca14cb5303ddeae79a56da1"
     },
     {
       "full_name": "stacksjs/ts-avif",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:27:31Z",
+      "pushed_at": "2026-12-14T06:02:16Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-avif",
-      "sha": "aa8f45644ffa22b1da4ea24d9bae399818a85dad"
+      "sha": "0351be3c4a5877110b04eda76371d90fa0d0b874"
     },
     {
       "full_name": "stacksjs/ts-backups",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:22:23Z",
+      "pushed_at": "2026-12-14T23:29:41Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-backups",
-      "sha": "bd964adc43ae2a29c307d80275185880f7063118"
+      "sha": "581f2686dd81ea928e5753a9b0042b15d0b7c1b9"
     },
     {
       "full_name": "stacksjs/ts-bmp",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:40:42Z",
+      "pushed_at": "2026-12-14T06:06:35Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-bmp",
-      "sha": "d09e47b1bc3d4e8acfafd782333c3f8bc73de87d"
+      "sha": "fe90a74cba13e98ce6d071628b7ba9f2cbfb5092"
     },
     {
       "full_name": "stacksjs/ts-broadcasting",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:55:42Z",
+      "pushed_at": "2026-12-14T20:05:58Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-broadcasting",
-      "sha": "13a7ea9e7c734139d95ef4071518d06176f40a5d"
+      "sha": "8400733d712a3065d15c5b3735a804381e4f46e9"
     },
     {
       "full_name": "stacksjs/ts-cache",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:21:59Z",
+      "pushed_at": "2026-12-14T23:53:50Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-cache",
-      "sha": "5456c0ff23ff142521b724542c6b300beb4af72d"
+      "sha": "d52030080baa21500eab0526d95474e7a3677223"
     },
     {
       "full_name": "stacksjs/ts-charts",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:39:40Z",
+      "pushed_at": "2026-12-14T06:14:55Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-charts",
-      "sha": "a2dc53489183a42cac212f10a3dc1209952383ff"
+      "sha": "d0b8009e6944e1540d97683887a45974c58ab9b1"
     },
     {
       "full_name": "stacksjs/ts-clone",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:03:28Z",
+      "pushed_at": "2026-12-14T16:37:59Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-clone",
-      "sha": "27140c871e5875f661f200c945b5c29828a1d7e9"
+      "sha": "0b434dde72b438e3e79703aca7ab362c47b16044"
     },
     {
       "full_name": "stacksjs/ts-cloud",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:55:56Z",
+      "pushed_at": "2026-12-14T20:06:50Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-cloud",
-      "sha": "564d1d98412f16082e0d5b0cdfe6494349f21a97"
+      "sha": "d21aa5768fdceebaf6105327e09e93f3c3586c03"
     },
     {
       "full_name": "stacksjs/ts-collect",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T01:59:34Z",
+      "pushed_at": "2026-12-11T11:03:09Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-collect",
-      "sha": "8ce978630fe4b5736e08b54bda1b1a791a1b50cd"
+      "sha": "15c17a119bb8aba405aba0e63818e5fd6aeda760"
     },
     {
       "full_name": "stacksjs/ts-countries",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:51:08Z",
+      "pushed_at": "2026-12-14T07:32:08Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-countries",
-      "sha": "3099df739b2983df46651f813c4f569acfd12120"
+      "sha": "3dccda922db67ef5d4490fe4eb07e68d6a473879"
     },
     {
       "full_name": "stacksjs/ts-css",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:42:20Z",
+      "pushed_at": "2026-12-14T13:45:03Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-css",
-      "sha": "a5e9cd64ae9a4f12aea9c3e4af98ef7aca991cfe"
+      "sha": "8a6e73e762ea2eb7c2b9f43157142a74f8a18c1f"
     },
     {
       "full_name": "stacksjs/ts-css-legacy",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:01:48Z",
+      "pushed_at": "2026-12-14T22:58:28Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-css-legacy",
@@ -1326,88 +1456,88 @@
     {
       "full_name": "stacksjs/ts-datetime",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:43:30Z",
+      "pushed_at": "2026-12-14T22:56:20Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-datetime",
-      "sha": "26e8c829f145358d077b59e9645da834249624a4"
+      "sha": "05658043979328920179ad61970f89ad3baaf211"
     },
     {
       "full_name": "stacksjs/ts-dns",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:03:28Z",
+      "pushed_at": "2026-12-14T09:59:47Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-dns",
-      "sha": "31dc517cdd5506efc88903a84c0221d7e67529dd"
+      "sha": "f773c6e600eef561399a54465c96f99833bf7503"
     },
     {
       "full_name": "stacksjs/ts-error-handling",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:00:21Z",
+      "pushed_at": "2026-12-14T21:40:56Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-error-handling",
-      "sha": "0c753517d0c800b577dcffec36633082a20238b1"
+      "sha": "49f49614ac22a52857814bcf821d17781ee85d5f"
     },
     {
       "full_name": "stacksjs/ts-faker",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T23:58:30Z",
+      "pushed_at": "2026-12-12T21:46:58Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-faker",
-      "sha": "ea64859392f6e942078d5323419cccb2e16be95d"
+      "sha": "b6e7f84db76fc4cccbb43a3f1912733e029d1471"
     },
     {
       "full_name": "stacksjs/ts-fonts",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:20:34Z",
+      "pushed_at": "2026-12-14T06:00:50Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-fonts",
-      "sha": "ec8f3fcab0eef1a26edd1e6769eb5b7f5fcac17b"
+      "sha": "7a5a9c3426c139f31661ee1fc31377f852c76699"
     },
     {
       "full_name": "stacksjs/ts-gif",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:10:08Z",
+      "pushed_at": "2026-12-14T16:30:14Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-gif",
-      "sha": "e11b81b38b91ed2299811b4b041818dc750a2e59"
+      "sha": "1b7a3eadb2f2d5e37250903265c80ed9a297c6bf"
     },
     {
       "full_name": "stacksjs/ts-git-lfs",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T03:13:05Z",
+      "pushed_at": "2026-12-14T22:58:09Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-git-lfs",
-      "sha": "dd6e1f0a5f2fc92697a4684a0154a79be06d6410"
+      "sha": "c1c4e10f3df745244122c5843fe0e5d1ae4d88ef"
     },
     {
       "full_name": "stacksjs/ts-health",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:21:09Z",
+      "pushed_at": "2026-12-14T09:35:12Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-health",
-      "sha": "c82f085e434226292f9feae0a61572799e16dd24"
+      "sha": "42a32e8efe3be558d5e8ad06438d0d3370d8c46d"
     },
     {
       "full_name": "stacksjs/ts-heic",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:01:05Z",
+      "pushed_at": "2026-12-14T16:33:13Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-heic",
-      "sha": "35efa13e108ef81a73c0237df1ec28fa20a2cfa1"
+      "sha": "8955bdd4882ab8b6e156243a0dc20451c1608768"
     },
     {
       "full_name": "stacksjs/ts-http",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T12:07:50Z",
+      "pushed_at": "2026-12-12T22:11:57Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-http",
@@ -1416,88 +1546,88 @@
     {
       "full_name": "stacksjs/ts-i18n",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:40:42Z",
+      "pushed_at": "2026-12-14T10:39:27Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-i18n",
-      "sha": "e78ec53fb26d17f3a4a6f10f3646ae6acf18d003"
+      "sha": "b4acab758971987fa64fed219162f6cd1d55cc7d"
     },
     {
       "full_name": "stacksjs/ts-images",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:19:39Z",
+      "pushed_at": "2026-12-14T14:33:31Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-images",
-      "sha": "bb9cd1bc588eb7f51bc9ee3eb6f64667c4d9f144"
+      "sha": "3acfe75ff3db1d48ed366db16f7e7ed0fcc744f6"
     },
     {
       "full_name": "stacksjs/ts-inputs",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:05:01Z",
+      "pushed_at": "2026-12-14T14:56:49Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-inputs",
-      "sha": "297de0df5cd5a9e5dec30bbb6a71822f4badc3ad"
+      "sha": "116691ad99b6bbc755ba437507f2744667c6f756"
     },
     {
       "full_name": "stacksjs/ts-jpeg",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:17:08Z",
+      "pushed_at": "2026-12-14T10:00:09Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-jpeg",
-      "sha": "26f221e7ad31db230f2118f7385c3dc81c301d57"
+      "sha": "2fc57c3c589f14d590e4bd9cf8febde34759424b"
+    },
+    {
+      "full_name": "stacksjs/ts-logs",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T22:56:51Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/ts-logs",
+      "sha": "ea65f34a235ecc330db6d402337ba81445251c51"
     },
     {
       "full_name": "stacksjs/ts-maps",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:21:38Z",
+      "pushed_at": "2026-12-14T23:50:58Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-maps",
-      "sha": "0d8bce694a46edd0298c2c918771011c498ae76f"
+      "sha": "d3c19b0faa7917d24c84f40e9542cea298cc6018"
     },
     {
       "full_name": "stacksjs/ts-md",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:51:05Z",
+      "pushed_at": "2026-12-14T16:29:54Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-md",
-      "sha": "6e1de169f5a39423b868c458c6748fff8843140a"
-    },
-    {
-      "full_name": "stacksjs/ts-medium-editor",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T21:11:15Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/ts-medium-editor",
-      "sha": "de5208470202b36c3f6c3023704ffeeb3156ca78"
+      "sha": "5fd02c94fb04d097f4f0bd68bbb4e2b4fa1fbaa7"
     },
     {
       "full_name": "stacksjs/ts-ndarray",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:59:50Z",
+      "pushed_at": "2026-12-14T21:40:50Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-ndarray",
-      "sha": "0a715bf0d87b96f06fe082c56a3f61ab027a109e"
+      "sha": "ea1f2c9dac8fd8055da897ea47b74f29d786853d"
     },
     {
       "full_name": "stacksjs/ts-numbers",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:19:29Z",
+      "pushed_at": "2026-12-14T10:50:33Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-numbers",
-      "sha": "e5f38ad2ebe237494afb3557dcdbabb6f2e8a957"
+      "sha": "5015fc58884f9210fd42a8c4b596e9ff67b38756"
     },
     {
       "full_name": "stacksjs/ts-open-api",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T10:44:14Z",
+      "pushed_at": "2026-12-14T16:27:54Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-open-api",
@@ -1506,25 +1636,34 @@
     {
       "full_name": "stacksjs/ts-png",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:44:02Z",
+      "pushed_at": "2026-12-14T21:15:40Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-png",
-      "sha": "ea287d4f56be610578a9e0be9a8ba23f4bfd81be"
+      "sha": "b0b022c69d7248526634990252f398fc798a5156"
+    },
+    {
+      "full_name": "stacksjs/ts-presentation",
+      "default_branch": "main",
+      "pushed_at": "2026-11-24T02:43:55Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/ts-presentation",
+      "sha": "8e64c8eaec84d348c14726527714c85155b78e19"
     },
     {
       "full_name": "stacksjs/ts-printers",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:00:51Z",
+      "pushed_at": "2026-12-14T16:39:52Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-printers",
-      "sha": "bd864cffea6b47ff7502d984c6126fa5cbd842ac"
+      "sha": "e79c05a69d38b3a7f13606dd5e2e7275e8b81a3e"
     },
     {
       "full_name": "stacksjs/ts-punycode",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T01:57:57Z",
+      "pushed_at": "2026-12-10T01:53:42Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-punycode",
@@ -1533,200 +1672,227 @@
     {
       "full_name": "stacksjs/ts-qr-codes",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:39:21Z",
+      "pushed_at": "2026-12-14T21:32:40Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-qr-codes",
-      "sha": "edca9460d376abfbb8fc788cab3029ac3bb96c38"
+      "sha": "f92aafc333f88466442a4867df9cb52da0e36584"
     },
     {
       "full_name": "stacksjs/ts-rate-limiter",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:58:57Z",
+      "pushed_at": "2026-12-14T16:36:29Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-rate-limiter",
-      "sha": "57a36fcb55a51d268e0118740e346e949ad7e8ad"
+      "sha": "d73f6f3ea7a75971a4079a41362fb90de9fd30c6"
+    },
+    {
+      "full_name": "stacksjs/ts-remote-desk",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T07:14:03Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/ts-remote-desk",
+      "sha": "99dc83c7f41c274fae252508881ac3e676cc3fe6"
     },
     {
       "full_name": "stacksjs/ts-security",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:30:18Z",
+      "pushed_at": "2026-12-14T16:22:10Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-security",
-      "sha": "4bbd6c6c13de896b0940ddcc4464f3f7c9bd6a7a"
+      "sha": "fc8eedac89f319a0bb3c3dc3122c650b9aaecabc"
     },
     {
       "full_name": "stacksjs/ts-sftp",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:59:55Z",
+      "pushed_at": "2026-12-14T16:36:06Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-sftp",
-      "sha": "cf25b3d01105e0c1bfbe09213280e6f5b0967a2d"
+      "sha": "d1db846d353e60f652e56ec47b33733fbddb3437"
     },
     {
       "full_name": "stacksjs/ts-slug",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:04:46Z",
+      "pushed_at": "2026-12-14T16:36:34Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-slug",
-      "sha": "8d9af5d8346eb4dc7194ec9ef56df6b7619285c6"
+      "sha": "9eac516fc3a77113cf8c05344efd52546936bf96"
     },
     {
       "full_name": "stacksjs/ts-spell-check",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:20:36Z",
+      "pushed_at": "2026-12-14T06:00:39Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-spell-check",
-      "sha": "31d75a28bc2f0e206c34d55a7f04ce0f7aeb1b83"
+      "sha": "480ba5fbf1d0477741054b24e8a00cc8868b1480"
     },
     {
       "full_name": "stacksjs/ts-spreadsheets",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:19:28Z",
+      "pushed_at": "2026-12-14T09:59:57Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-spreadsheets",
-      "sha": "84aea69850fd6534de4e7a83e7e81b7be5a4dc3a"
+      "sha": "2174ae801b307319ab4e83b24a1fa32307119549"
     },
     {
       "full_name": "stacksjs/ts-ssh",
       "default_branch": "main",
-      "pushed_at": "2026-09-29T16:52:51Z",
+      "pushed_at": "2026-12-14T06:03:42Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-ssh",
-      "sha": "033241db3a08d0325ccbb334c5ea931dc8e9ce9f"
+      "sha": "7cf04d46f0d14216612e7d771edc3b9db3dd425a"
     },
     {
       "full_name": "stacksjs/ts-starter",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:43:39Z",
+      "pushed_at": "2026-12-14T16:39:45Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-starter",
-      "sha": "87f7a9c37e9be9a188b9ded98c37eb6bcbb620aa"
+      "sha": "a591a5f780566253fbaa847682e7ae934d47c7fa"
     },
     {
       "full_name": "stacksjs/ts-starter-monorepo",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:28:32Z",
+      "pushed_at": "2026-12-14T15:51:55Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-starter-monorepo",
-      "sha": "e3254920a7a3ce1f5355e65307abf495883c9aa9"
+      "sha": "a3a320aa706a92aff31b4cd68d19b3c05a03e185"
     },
     {
       "full_name": "stacksjs/ts-svg",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T03:41:00Z",
+      "pushed_at": "2026-12-12T21:41:46Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-svg",
-      "sha": "a13a765c7c9d194459cd9eb77f2ee655644b0428"
+      "sha": "102d65fac78987b49dee7d33492ce2006fdceeb7"
     },
     {
       "full_name": "stacksjs/ts-syntax-highlighter",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T14:43:54Z",
+      "pushed_at": "2026-12-13T05:08:31Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-syntax-highlighter",
-      "sha": "3322ea4ef3971271342917fb853e69f8d4470112"
+      "sha": "3ef913e73279462a74227229bffc9c54d7d4c54d"
     },
     {
       "full_name": "stacksjs/ts-tokens",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:18:54Z",
+      "pushed_at": "2026-12-14T23:54:26Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-tokens",
-      "sha": "ea39ec376cf38c80eb3e0def819dc4740350d88e"
+      "sha": "f630389bfd4e8e1caf9fe0b2b4464f0e68dfdd4d"
     },
     {
       "full_name": "stacksjs/ts-validation",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:17:31Z",
+      "pushed_at": "2026-12-14T20:30:30Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-validation",
-      "sha": "bfc318be906ff67ec0287a03bba11b2a4c749a3a"
+      "sha": "75fc1d7aa504a01982768027bd6caf493eceedb7"
     },
     {
       "full_name": "stacksjs/ts-vat",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:30:56Z",
+      "pushed_at": "2026-12-14T16:25:16Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-vat",
-      "sha": "b82ab8d2c5df47de81af4afa6a2ed579148e2f5c"
+      "sha": "4372f8a5eb45de1e6e58d5681c60184d0c2fbcd7"
     },
     {
       "full_name": "stacksjs/ts-video-player",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T21:41:38Z",
+      "pushed_at": "2026-12-14T13:41:14Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-video-player",
-      "sha": "99de3f5bfdf9898333622897401f123804fd78fa"
+      "sha": "d28c9a4bfcb7abcbb11dde3ca7b7eef17cefbdba"
     },
     {
       "full_name": "stacksjs/ts-videos",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:01:33Z",
+      "pushed_at": "2026-12-14T16:34:24Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-videos",
-      "sha": "73f1a186d2e777b2fd382a2490b66851129f20a0"
+      "sha": "b346b1d9054f51462eef7c02d3444e101fbb80d1"
+    },
+    {
+      "full_name": "stacksjs/ts-vpn",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T22:59:29Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/ts-vpn",
+      "sha": "a39302908d2a104d384b47b9d30e54c66f753d68"
     },
     {
       "full_name": "stacksjs/ts-watches",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:51:32Z",
+      "pushed_at": "2026-12-14T23:47:48Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-watches",
-      "sha": "8a6d22e62641a26d3b61a0734372abf8630793f3"
+      "sha": "a54554ac13aeadbf1a29250e666e1d6dffb83850"
     },
     {
       "full_name": "stacksjs/ts-web-scraper",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:18:41Z",
+      "pushed_at": "2026-12-14T15:30:33Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-web-scraper",
-      "sha": "2246c712c875d5c5890a1f44fd462f97e8cc95c1"
+      "sha": "4b1e3b7d89921d1b05db7fa8ccd5ffe27478d7ab"
     },
     {
       "full_name": "stacksjs/ts-webp",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:56:22Z",
+      "pushed_at": "2026-12-14T16:37:59Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-webp",
-      "sha": "c93a343ecf8515d25a6441b523059933f9c3f60a"
+      "sha": "60799776f3f2c0a6463fbc9e06e62217598600bd"
     },
     {
       "full_name": "stacksjs/ts-whatsapp",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T22:31:50Z",
+      "pushed_at": "2026-12-14T10:32:53Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-whatsapp",
-      "sha": "8081a06f16ff30365e783c24744f6723b9502a66"
+      "sha": "184365ad11e96d6af406fc6565f5f76a663f8107"
+    },
+    {
+      "full_name": "stacksjs/ts-wysiwyg",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T21:29:53Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/ts-wysiwyg",
+      "sha": "d0d7575798bf756e0d378457cfc79992decf149a"
     },
     {
       "full_name": "stacksjs/ts-xml",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T20:19:32Z",
+      "pushed_at": "2026-12-14T06:10:31Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-xml",
-      "sha": "b5b1b39449880ffede1a1378964bb1f24974fbbe"
+      "sha": "2fa1303bc7b798a301ddfbe49b6ba564956c9c72"
     },
     {
       "full_name": "stacksjs/tuf-js",
@@ -1740,25 +1906,25 @@
     {
       "full_name": "stacksjs/uplink",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:29:18Z",
+      "pushed_at": "2026-12-14T20:38:25Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/uplink",
-      "sha": "3f523671f874d5da09d92192d9493931fa3c8510"
+      "sha": "48acd933c83bb6c8cb768b770d1ac76180a26826"
     },
     {
       "full_name": "stacksjs/very-happy-dom",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T19:23:11Z",
+      "pushed_at": "2026-12-14T16:53:14Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/very-happy-dom",
-      "sha": "7d323f3e20c785304e819cb1ab8acc3677f50585"
+      "sha": "8a06c9ad5337fa92b8d67395dcc711b357ba000d"
     },
     {
       "full_name": "stacksjs/vite-plugin-dotenvx",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T01:29:28Z",
+      "pushed_at": "2026-12-07T22:00:10Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/vite-plugin-dotenvx",
@@ -1767,7 +1933,7 @@
     {
       "full_name": "stacksjs/vite-plugin-layouts",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T01:54:18Z",
+      "pushed_at": "2026-12-14T23:52:40Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/vite-plugin-layouts",
@@ -1776,7 +1942,7 @@
     {
       "full_name": "stacksjs/vite-plugin-local",
       "default_branch": "main",
-      "pushed_at": "2026-11-06T01:56:14Z",
+      "pushed_at": "2026-12-07T21:59:51Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/vite-plugin-local",
@@ -1785,7 +1951,7 @@
     {
       "full_name": "stacksjs/vite-plugin-routes",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:58:43Z",
+      "pushed_at": "2026-12-14T23:44:35Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/vite-plugin-routes",
@@ -1794,7 +1960,7 @@
     {
       "full_name": "stacksjs/vite-plugin-tauri",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:55:08Z",
+      "pushed_at": "2026-12-14T23:49:30Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/vite-plugin-tauri",
@@ -1810,13 +1976,13 @@
       "sha": "c9140f82f60dbd4489709fc1c4064cb13685a9ac"
     },
     {
-      "full_name": "stacksjs/volar.js",
-      "default_branch": "master",
-      "pushed_at": "2024-11-08T06:15:56Z",
-      "language": null,
-      "fork": true,
-      "html_url": "https://github.com/stacksjs/volar.js",
-      "sha": "03d1e8b07e1e64921b76b635c7064d7b4fcf63b5"
+      "full_name": "stacksjs/vpn",
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T00:18:26Z",
+      "language": "TypeScript",
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/vpn",
+      "sha": "dfe8dff0d5cd937e0bb695713a7ee6c2be22102a"
     },
     {
       "full_name": "stacksjs/WebKit",
@@ -1830,29 +1996,29 @@
     {
       "full_name": "stacksjs/white-paper",
       "default_branch": "main",
-      "pushed_at": "2026-10-07T01:24:09Z",
+      "pushed_at": "2026-12-03T21:40:29Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/stacksjs/white-paper",
-      "sha": "086a4bf6701a8ca9fa75f14fe27c21f430c0c380"
+      "sha": "ab46dd923fc155f6f24d0ca4f025e21e8cb4df82"
     },
     {
       "full_name": "stacksjs/wildloop",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:30:37Z",
-      "language": "TypeScript",
+      "pushed_at": "2026-12-14T20:21:25Z",
+      "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/wildloop",
-      "sha": "bc0f8ed929b5e74769e1982fcf71960a09c31895"
+      "sha": "ae052c53c3751285f6205a31d43a6f7755aeea8e"
     },
     {
       "full_name": "theopenfarm/openfarm.ing",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T18:30:23Z",
+      "pushed_at": "2026-12-14T20:23:34Z",
       "language": "TypeScript",
       "fork": false,
       "html_url": "https://github.com/theopenfarm/openfarm.ing",
-      "sha": "3e821585af3532f02aa3873cb1dcd6ab46327015"
+      "sha": "8b28e9ee9974eeff2d109e0abe7ed528582fa6f9"
     },
     {
       "full_name": "zig-utils/.github",
@@ -1864,13 +2030,22 @@
       "sha": "9232b04045f37f8a94715e0d3fd8dbc355a85d29"
     },
     {
+      "full_name": "zig-utils/zig-anti-virus",
+      "default_branch": "main",
+      "pushed_at": "2026-12-10T06:32:36Z",
+      "language": "Zig",
+      "fork": false,
+      "html_url": "https://github.com/zig-utils/zig-anti-virus",
+      "sha": "254865ce9356bd55c29b7267ec04cd94391c906c"
+    },
+    {
       "full_name": "zig-utils/zig-benchmarks",
       "default_branch": "main",
-      "pushed_at": "2026-07-27T15:45:54Z",
+      "pushed_at": "2026-11-22T03:32:02Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-benchmarks",
-      "sha": "ec774cefc370950ec2a3d684beca283e07be3a98"
+      "sha": "03157c72021274345946120aae0fcacec8d7ed1d"
     },
     {
       "full_name": "zig-utils/zig-bump",
@@ -1893,29 +2068,29 @@
     {
       "full_name": "zig-utils/zig-changelog",
       "default_branch": "main",
-      "pushed_at": "2026-07-27T15:45:58Z",
+      "pushed_at": "2026-11-21T01:17:19Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-changelog",
-      "sha": "e74f20cb2cd422c1f90f4ee13f23b5ceadda6764"
+      "sha": "0423c75da344eb82666c96ee74f4934b3f4f7d4d"
     },
     {
       "full_name": "zig-utils/zig-cli",
       "default_branch": "main",
-      "pushed_at": "2026-07-28T15:52:46Z",
+      "pushed_at": "2026-11-23T18:04:11Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-cli",
-      "sha": "d5b6d7cce234514e53073d566696cd2e69ef4836"
+      "sha": "3b7e3b6aad2a2335397b310239f42324c7d71b65"
     },
     {
       "full_name": "zig-utils/zig-config",
       "default_branch": "main",
-      "pushed_at": "2026-11-07T08:29:34Z",
+      "pushed_at": "2026-11-20T01:54:55Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-config",
-      "sha": "6a59bfae390897ec4cdfd00bb7b3f7bf40247fb7"
+      "sha": "b201301dc08b293c5ebd11235214f666dc29f519"
     },
     {
       "full_name": "zig-utils/zig-css",
@@ -1972,6 +2147,24 @@
       "sha": "2e9542d20a2cabc63f1c2da43ab2743ee1f1aa41"
     },
     {
+      "full_name": "zig-utils/zig-js",
+      "default_branch": "main",
+      "pushed_at": "2026-12-14T23:58:23Z",
+      "language": "Zig",
+      "fork": false,
+      "html_url": "https://github.com/zig-utils/zig-js",
+      "sha": "4ef14d771d6d2fe8d0e67b0f34a3af5f1c08e9c1"
+    },
+    {
+      "full_name": "zig-utils/zig-mime",
+      "default_branch": "main",
+      "pushed_at": "2026-12-07T17:30:21Z",
+      "language": "Zig",
+      "fork": false,
+      "html_url": "https://github.com/zig-utils/zig-mime",
+      "sha": "60fdde0571bdb7036d3dbb62cffdf3b8b3235aaf"
+    },
+    {
       "full_name": "zig-utils/zig-oura",
       "default_branch": "main",
       "pushed_at": "2026-10-26T20:24:21Z",
@@ -1983,11 +2176,20 @@
     {
       "full_name": "zig-utils/zig-regex",
       "default_branch": "main",
-      "pushed_at": "2026-09-28T12:07:36Z",
+      "pushed_at": "2026-12-07T01:55:29Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-regex",
-      "sha": "fdd9c2e333ea6ac2fd06d080d939ef7f11d61b1b"
+      "sha": "f3785eafe5b6272c1dcb6aba41aaf69b5221fe72"
+    },
+    {
+      "full_name": "zig-utils/zig-routing",
+      "default_branch": "main",
+      "pushed_at": "2026-11-27T09:05:39Z",
+      "language": "Zig",
+      "fork": false,
+      "html_url": "https://github.com/zig-utils/zig-routing",
+      "sha": "f76ce265d506e13becb876f3971fdcaa2e2765b0"
     },
     {
       "full_name": "zig-utils/zig-search-engine",
@@ -2001,56 +2203,56 @@
     {
       "full_name": "zig-utils/zig-sftp",
       "default_branch": "main",
-      "pushed_at": "2026-09-02T20:25:31Z",
+      "pushed_at": "2026-12-07T17:58:03Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-sftp",
-      "sha": "9c978441dd87d1b8c8e0e64a387c7bfa2ce9d430"
+      "sha": "63c09a86af97cbb8db3105ca2afed34558329766"
     },
     {
       "full_name": "zig-utils/zig-starter",
       "default_branch": "main",
-      "pushed_at": "2026-07-27T15:46:21Z",
+      "pushed_at": "2026-11-24T02:44:47Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-starter",
-      "sha": "b1951f0b65b99362882223377ce5bb6624b35c48"
+      "sha": "9caedf97ccf5ab3ed894375d430125c76e6c6715"
     },
     {
       "full_name": "zig-utils/zig-test-framework",
       "default_branch": "main",
-      "pushed_at": "2026-09-30T13:44:52Z",
+      "pushed_at": "2026-11-20T14:32:16Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-test-framework",
-      "sha": "dd87ffe4568b5e59f9838b489a868ebf1338eb3c"
+      "sha": "355cdfd8c04fadb88c71b79a4a098764a2db91e6"
     },
     {
       "full_name": "zig-utils/zig-tls",
       "default_branch": "main",
-      "pushed_at": "2026-10-21T23:39:00Z",
+      "pushed_at": "2026-12-06T17:39:19Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-tls",
-      "sha": "58809e04c0d1d1e510fe8c14f47d709229f0adca"
+      "sha": "185f6d8a090b4d704a5a26743e308bd8ebefb339"
     },
     {
       "full_name": "zig-utils/zig-waf",
       "default_branch": "main",
-      "pushed_at": "2026-09-02T21:23:25Z",
+      "pushed_at": "2026-12-07T03:05:55Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-waf",
-      "sha": "0dbcfa93addfeaff28f59f700510471354bbe65a"
+      "sha": "f86ef24266fe0ca8dce1d3ac858fa1318870198c"
     },
     {
       "full_name": "zig-utils/zig-xml",
       "default_branch": "main",
-      "pushed_at": "2026-07-27T15:46:32Z",
+      "pushed_at": "2026-11-18T07:03:33Z",
       "language": "Zig",
       "fork": false,
       "html_url": "https://github.com/zig-utils/zig-xml",
-      "sha": "93784e79d9590a2a5baf85886d22178391a511c9"
+      "sha": "f683f39fdfb845fa6dca2c776e3d03271f922a22"
     }
   ],
   "excluded": [
@@ -2415,6 +2617,24 @@
       "reason": "no push within activity window"
     },
     {
+      "full_name": "home-lang/home",
+      "default_branch": "main",
+      "pushed_at": "2026-12-15T00:21:33Z",
+      "language": "Zig",
+      "fork": false,
+      "html_url": "https://github.com/home-lang/home",
+      "reason": "Home has its own CI; this suite checks downstream ecosystem consumers against Home."
+    },
+    {
+      "full_name": "home-lang/home-ecosystem",
+      "default_branch": "main",
+      "pushed_at": "2026-11-16T14:58:24Z",
+      "language": "Python",
+      "fork": false,
+      "html_url": "https://github.com/home-lang/home-ecosystem",
+      "reason": "Do not recursively test the orchestration repository."
+    },
+    {
       "full_name": "home-lang/pantry-registry",
       "default_branch": "main",
       "pushed_at": "2025-10-24T00:29:35Z",
@@ -2466,6 +2686,15 @@
       "language": "TypeScript",
       "fork": true,
       "html_url": "https://github.com/ow3org/giget",
+      "reason": "no push within activity window"
+    },
+    {
+      "full_name": "stacksjs/awesome-stacks",
+      "default_branch": "main",
+      "pushed_at": "2024-12-12T21:34:27Z",
+      "language": null,
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/awesome-stacks",
       "reason": "no push within activity window"
     },
     {
@@ -2541,15 +2770,6 @@
       "reason": "archived repository"
     },
     {
-      "full_name": "stacksjs/dtsx.org",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T22:43:14Z",
-      "language": "TypeScript",
-      "fork": false,
-      "html_url": "https://github.com/stacksjs/dtsx.org",
-      "reason": "empty repository"
-    },
-    {
       "full_name": "stacksjs/eslint-config",
       "default_branch": "main",
       "pushed_at": "2026-04-30T18:28:44Z",
@@ -2586,6 +2806,15 @@
       "reason": "archived repository"
     },
     {
+      "full_name": "stacksjs/language-tools",
+      "default_branch": "master",
+      "pushed_at": "2024-11-26T06:29:12Z",
+      "language": null,
+      "fork": true,
+      "html_url": "https://github.com/stacksjs/language-tools",
+      "reason": "no push within activity window"
+    },
+    {
       "full_name": "stacksjs/stx-dashboard",
       "default_branch": "main",
       "pushed_at": "2026-03-03T17:26:28Z",
@@ -2604,6 +2833,15 @@
       "reason": "archived repository"
     },
     {
+      "full_name": "stacksjs/tpc-license",
+      "default_branch": "main",
+      "pushed_at": "2024-11-30T10:21:51Z",
+      "language": null,
+      "fork": false,
+      "html_url": "https://github.com/stacksjs/tpc-license",
+      "reason": "no push within activity window"
+    },
+    {
       "full_name": "stacksjs/ts-pantry",
       "default_branch": "main",
       "pushed_at": "2026-03-12T02:15:09Z",
@@ -2611,6 +2849,15 @@
       "fork": false,
       "html_url": "https://github.com/stacksjs/ts-pantry",
       "reason": "archived repository"
+    },
+    {
+      "full_name": "stacksjs/volar.js",
+      "default_branch": "master",
+      "pushed_at": "2024-11-08T06:15:56Z",
+      "language": null,
+      "fork": true,
+      "html_url": "https://github.com/stacksjs/volar.js",
+      "reason": "no push within activity window"
     },
     {
       "full_name": "stacksjs/zonfig",
@@ -2629,24 +2876,6 @@
       "fork": true,
       "html_url": "https://github.com/stacksjs/zsh-buddy",
       "reason": "archived repository"
-    },
-    {
-      "full_name": "zig-utils/zig-js",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T22:55:12Z",
-      "language": "Zig",
-      "fork": false,
-      "html_url": "https://github.com/zig-utils/zig-js",
-      "reason": "The engine has its own CI; this suite checks downstream consumers."
-    },
-    {
-      "full_name": "zig-utils/zig-js-ecosystem",
-      "default_branch": "main",
-      "pushed_at": "2026-11-07T22:57:40Z",
-      "language": "Python",
-      "fork": false,
-      "html_url": "https://github.com/zig-utils/zig-js-ecosystem",
-      "reason": "Do not recursively test the orchestration repository."
     }
   ]
 }

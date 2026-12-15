@@ -20,17 +20,20 @@
     "theopenfarm"
   ],
   "exclude_repositories": {
-    "zig-utils/zig-js": "The engine has its own CI; this suite checks downstream consumers.",
-    "zig-utils/zig-js-ecosystem": "Do not recursively test the orchestration repository."
+    "home-lang/home": "Home has its own CI; this suite checks downstream ecosystem consumers against Home.",
+    "home-lang/home-ecosystem": "Do not recursively test the orchestration repository."
   },
   "activity_years": 2,
   "priority_repositories": [
     "stacksjs/stacks",
-    "home-lang/home"
+    "stacksjs/stx",
+    "pantry-pm/pantry"
   ],
   "home_repository": "home-lang/home",
-  "home_ref": "255683c176348ce20466ecb0f51be7deb4580af1",
-  "zig_version": "0.18.0-dev.146+35accc06e",
+  "zig_js_repository": "zig-utils/zig-js",
+  "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+  "zig_version": "0.17.0-dev.2163+89ff10d56",
+  "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
   "bun_version": "1.4.4",
   "pantry_version": "0.11.193",
   "command_timeout_seconds": 300,
