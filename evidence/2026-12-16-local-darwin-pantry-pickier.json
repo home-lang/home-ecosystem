@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-16",
+  "scope": "local-darwin-arm64-triage (not Linux CI qualification)",
+  "upstream_main_break_observed": {
+    "home_sha": "8108b9d9838f064aa8e779a77677d167cec5bf3d",
+    "introduced_in": "1d7624488c",
+    "error": "packages/ts_checker/src/check.zig:107403:25: error: use of undeclared identifier 'alias_name'"
+  },
+  "runtime_provenance": {
+    "home_sha": "c8a17bac544cc8da6afd722b17693c1a08d2d0fb",
+    "suite_ref": "1bb479b5ccc6eb23f6036663022f8b3828849b9b",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "ee3a283ecb1ad848c3086337dca5c46b0f7539353696191fd8f292b7e232cfac",
+      "engine/zig-out/lib/libzig-js.a": "f3306cc025607134e7851c6d9a3a9b1ecda5bac5b8e90244a59ea84c383be241"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "pantry-pm/pantry",
+      "sha": "25741c79de21d12bccd2a6f99ed40f4441365d98",
+      "failed": true,
+      "scopes": 13
+    },
+    {
+      "repository": "pickier/pickier",
+      "sha": "25526d39ff7d9e9cbfe8e94eb4e4a4203866e238",
+      "failed": true,
+      "scopes": 5
+    }
+  ],
+  "parity": {
+    "matched_checks": 34,
+    "bun_passed": 23,
+    "both_passed": 5,
+    "home_gaps": 18,
+    "home_gap_failed": 9,
+    "home_gap_unsupported": 9,
+    "home_gap_other": 0,
+    "both_failed": 11,
+    "home_only_passed": 0,
+    "parity_rate": 21.7,
+    "top_gap_repos": [
+      {
+        "name": "pantry-pm/pantry",
+        "matched": 23,
+        "bun_passed": 14,
+        "both_passed": 3,
+        "home_gaps": 11,
+        "both_failed": 9,
+        "home_only_passed": 0,
+        "parity_rate": 21.4
+      },
+      {
+        "name": "pickier/pickier",
+        "matched": 11,
+        "bun_passed": 9,
+        "both_passed": 2,
+        "home_gaps": 7,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 22.2
+      }
+    ]
+  },
+  "taxonomy": {
+    "total_non_passing_checks": 52,
+    "categories": [
+      {
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 17,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 14,
+        "repos": 2,
+        "bun_passing_checks": 3,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 9,
+        "repos": 2,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "zero-invocations",
+        "label": "Exited 0 without invoking Home",
+        "checks": 6,
+        "repos": 2,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "missing-test-runner",
+        "label": "Unsupported test runner or flag",
+        "checks": 2,
+        "repos": 1,
+        "bun_passing_checks": 2,
+        "sample_repos": [
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "missing-tool-bin",
+        "label": "Missing tool or package binary",
+        "checks": 2,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "other-failure",
+        "label": "Other runtime failure (see log)",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 1,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      }
+    ],
+    "top_signatures": [
+      {
+        "signature": "missing-module:<work>",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 10,
+        "repos": 2,
+        "bun_passing_checks": 3,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "zero-home-invocations",
+        "category": "zero-invocations",
+        "label": "Exited 0 without invoking Home",
+        "checks": 6,
+        "repos": 2,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "missing-api:Bun.build",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 5,
+        "repos": 2,
+        "bun_passing_checks": 5,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/index.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/src/index.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/bin/cli.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 2,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "Error: cannot emit module <work>",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 2,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      },
+      {
+        "signature": "bun build requires a host API absent from Home's runtime shim",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 2,
+        "repos": 1,
+        "bun_passing_checks": 1,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      },
+      {
+        "signature": "missing-module:node:https",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 2,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      },
+      {
+        "signature": "test-flag:--coverage",
+        "category": "missing-test-runner",
+        "label": "Unsupported test runner or flag",
+        "checks": 2,
+        "repos": 1,
+        "bun_passing_checks": 2,
+        "sample_repos": [
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "SyntaxError: invalid regular expression",
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 1,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      },
+      {
+        "signature": "missing-bin:build.ts",
+        "category": "missing-tool-bin",
+        "label": "Missing tool or package binary",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "missing-bin:zig-out/bin/pantry",
+        "category": "missing-tool-bin",
+        "label": "Missing tool or package binary",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      },
+      {
+        "signature": "missing-module:http",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry"
+        ]
+      },
+      {
+        "signature": "missing-module:vscode",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pickier/pickier"
+        ]
+      }
+    ]
+  },
+  "diff_vs_baseline": {
+    "shared_repositories": 2,
+    "added_repositories": [],
+    "removed_repositories": [],
+    "source_changed_repositories": 2,
+    "controlled_improvements": 0,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/registry: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "pickier/pickier",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "pickier/pickier",
+        "label": "packages/pickier: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "regressed": [],
+    "newly_executed": [
+      {
+        "repository": "pantry-pm/pantry",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/action: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/registry/app: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/registry: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/ts-pantry: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/zig/test-envs/bun-package-manager-versioned: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "label": "packages/zig/test-envs/bun-package-manager-with-deps: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pickier/pickier",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "pickier/pickier",
+        "label": "bechmarks: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "pickier/pickier",
+        "label": "packages/vscode: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [],
+    "parity_before": 16.7,
+    "parity_after": 21.7
+  }
+}
