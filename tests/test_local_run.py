@@ -1,5 +1,6 @@
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -31,6 +32,19 @@ class LocalRunTests(unittest.TestCase):
             found, ver = local_run.find_zig("0.17.0-dev.2163+89ff10d56", explicit="/fake/zig-old")
             self.assertIsNotNone(found)
             self.assertEqual(ver, "0.17.0-dev.2163+89ff10d56")
+
+    def test_clear_zig_caches_removes_nested_zig_cache_dirs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            cache = root / "home" / ".zig-cache" / "o" / "abc"
+            cache.mkdir(parents=True)
+            (cache / "artifact.o").write_bytes(b"data")
+            keep = root / "home" / "zig-out" / "bin" / "home"
+            keep.parent.mkdir(parents=True)
+            keep.write_bytes(b"bin")
+            local_run.clear_zig_caches(root)
+            self.assertFalse((root / "home" / ".zig-cache").exists())
+            self.assertTrue(keep.is_file())
 
 
 if __name__ == "__main__":

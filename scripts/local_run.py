@@ -77,7 +77,17 @@ def clone_exact_sha(repo, sha, dest):
     run_cmd(["git", "checkout", "--quiet", "--detach", "FETCH_HEAD"], cwd=dest)
 
 
-def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engine=None, jobs=2):
+def clear_zig_caches(directory):
+    """Remove local .zig-cache directories inside a build/work tree."""
+    root = Path(directory)
+    if not root.exists():
+        return
+    for cache in root.rglob(".zig-cache"):
+        if cache.is_dir():
+            shutil.rmtree(cache, ignore_errors=True)
+
+
+def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engine=None, jobs=2, keep_sources=False):
     home_bin = runtime_dir / "home"
     archive = runtime_dir / "engine/zig-out/lib/libzig-js.a"
     prov_path = runtime_dir / "provenance.json"
@@ -103,55 +113,63 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
     src_root = runtime_dir / "src"
     engine_src = runtime_dir.parent / f"engine-{config['zig_js_ref'][:10]}"
     home_src = src_root / "home"
-    clone_exact_sha(config["zig_js_repository"], config["zig_js_ref"], engine_src)
-    clone_exact_sha(config["home_repository"], home_sha, home_src)
-
     optimize = config["runtime_optimize"]
-    built_archive = engine_src / "zig-out/lib/libzig-js.a"
-    if not built_archive.is_file():
-        run_cmd([str(z_engine), "build", "home-tool-bootstrap", "-Dcpu=baseline", f"-Doptimize={optimize}"], cwd=engine_src)
-    if not built_archive.is_file():
-        raise RuntimeError(f"Expected zig-js archive missing: {built_archive}")
+    try:
+        clone_exact_sha(config["zig_js_repository"], config["zig_js_ref"], engine_src)
+        clone_exact_sha(config["home_repository"], home_sha, home_src)
 
-    run_cmd([
-        str(z_home), "build", "home",
-        "-Dcpu=baseline", f"-Doptimize={optimize}",
-        "-Denable_jsc=false", "-Dtool-js-engine=zig-js",
-        f"-Dzig-js-root={engine_src.resolve()}", f"-j{jobs}",
-    ], cwd=home_src)
-    built_home = home_src / "zig-out/bin/home"
-    if not built_home.is_file():
-        raise RuntimeError(f"Expected Home binary missing: {built_home}")
+        built_archive = engine_src / "zig-out/lib/libzig-js.a"
+        if not built_archive.is_file():
+            run_cmd([str(z_engine), "build", "home-tool-bootstrap", "-Dcpu=baseline", f"-Doptimize={optimize}"], cwd=engine_src)
+            clear_zig_caches(engine_src)
+        if not built_archive.is_file():
+            raise RuntimeError(f"Expected zig-js archive missing: {built_archive}")
 
-    # Verify engine identity and tsc version before packaging.
-    run_cmd([
-        str(built_home), "eval",
-        'if (Home.engine !== "zig-js") throw new Error("Wrong engine"); console.log("ECOSYSTEM HOME ENGINE zig-js");',
-    ], cwd=home_src)
-    run_cmd([str(built_home), "tsc", "--version"], cwd=home_src)
+        run_cmd([
+            str(z_home), "build", "home",
+            "-Dcpu=baseline", f"-Doptimize={optimize}",
+            "-Denable_jsc=false", "-Dtool-js-engine=zig-js",
+            f"-Dzig-js-root={engine_src.resolve()}", f"-j{jobs}",
+        ], cwd=home_src)
+        built_home = home_src / "zig-out/bin/home"
+        if not built_home.is_file():
+            raise RuntimeError(f"Expected Home binary missing: {built_home}")
 
-    archive.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(built_home, home_bin)
-    shutil.copy2(built_archive, archive)
-    suite_ref = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
-    provenance = {
-        "home_sha": home_sha,
-        "suite_ref": suite_ref,
-        "home_repository": config["home_repository"],
-        "zig_js_repository": config["zig_js_repository"],
-        "zig_js_ref": config["zig_js_ref"],
-        "zig_version": z_home_ver,
-        "zig_js_zig_version": z_engine_ver,
-        "build_cpu": "baseline",
-        "build_optimize": optimize,
-        "platform": f"{platform.system().lower()}-{platform.machine().lower()}",
-        "local_run": True,
-        "sha256": {
-            "home": hashlib.sha256(home_bin.read_bytes()).hexdigest(),
-            "engine/zig-out/lib/libzig-js.a": hashlib.sha256(archive.read_bytes()).hexdigest(),
-        },
-    }
-    prov_path.write_text(json.dumps(provenance, indent=2) + "\n")
+        # Verify engine identity and tsc version before packaging.
+        run_cmd([
+            str(built_home), "eval",
+            'if (Home.engine !== "zig-js") throw new Error("Wrong engine"); console.log("ECOSYSTEM HOME ENGINE zig-js");',
+        ], cwd=home_src)
+        run_cmd([str(built_home), "tsc", "--version"], cwd=home_src)
+
+        archive.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(built_home, home_bin)
+        shutil.copy2(built_archive, archive)
+        suite_ref = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
+        provenance = {
+            "home_sha": home_sha,
+            "suite_ref": suite_ref,
+            "home_repository": config["home_repository"],
+            "zig_js_repository": config["zig_js_repository"],
+            "zig_js_ref": config["zig_js_ref"],
+            "zig_version": z_home_ver,
+            "zig_js_zig_version": z_engine_ver,
+            "build_cpu": "baseline",
+            "build_optimize": optimize,
+            "platform": f"{platform.system().lower()}-{platform.machine().lower()}",
+            "local_run": True,
+            "sha256": {
+                "home": hashlib.sha256(home_bin.read_bytes()).hexdigest(),
+                "engine/zig-out/lib/libzig-js.a": hashlib.sha256(archive.read_bytes()).hexdigest(),
+            },
+        }
+        prov_path.write_text(json.dumps(provenance, indent=2) + "\n")
+    finally:
+        # Always clear .zig-cache and temporary source trees so local builds stay small.
+        clear_zig_caches(engine_src)
+        clear_zig_caches(src_root)
+        if not keep_sources:
+            shutil.rmtree(src_root, ignore_errors=True)
     return home_bin, runtime_dir / "engine"
 
 
@@ -228,7 +246,10 @@ def main():
     ]
     if not args.no_reference:
         run_argv.append("--reference")
-    run_cmd(run_argv, check=False)
+    try:
+        run_cmd(run_argv, check=False)
+    finally:
+        shutil.rmtree(work_dir, ignore_errors=True)
 
     summary = report_mod.summarize(focused_inventory, results_dir, home_sha)
     report_dir = out_dir / "report"
