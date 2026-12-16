@@ -209,17 +209,107 @@ class RuntimeRoutingTests(unittest.TestCase):
             with patch.object(runtime.Path, "cwd", return_value=root), patch.object(runtime, "event"), patch.object(runtime.subprocess, "call") as call:
                 self.assertEqual(runtime.main(["--conditions", "development", "run", "build"], "bun"), 78)
                 self.assertEqual(runtime.main(["--conditions"], "bun"), 78)
-                self.assertEqual(runtime.main(["--conditions=development", "test"], "bun"), 78)
+                self.assertEqual(runtime.main(["--conditions=development", "test", "--watch"], "bun"), 78)
                 self.assertEqual(runtime.main(["--conditions=development", "install"], "bun"), 78)
+                self.assertEqual(runtime.main(["--conditions=development", "--filter", "pkg", "build"], "bun"), 78)
                 self.assertEqual(runtime.main(["--conditions=development", "x", "missing-tool"], "npm"), 78)
                 call.assert_not_called()
 
-    def test_test_scheduler_and_native_build_cannot_be_false_passes(self):
+    def test_native_test_runner_routes_to_home_and_blocks_unsupported_flags(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            sub = root / "packages" / "sub"
+            sub.mkdir(parents=True)
+            fake_home = root / "fake-home"
+            fake_home.write_text(f"#!{sys.executable}\nimport os,sys,json\nprint(json.dumps({{'cwd': os.getcwd(), 'argv': sys.argv[1:]}}))\n")
+            fake_home.chmod(0o755)
+            run.make_shims(root / "shims")
+            events_path = root / "events.jsonl"
+            env = {**os.environ, "HOME_BIN": str(fake_home), "ECOSYSTEM_EVENTS": str(events_path)}
+
+            # Bare `bun test` passes `.` first so Home enters tool_runner.runUnifiedCli.
+            res = subprocess.run([str(root / "shims/bun"), "test"], cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout)["argv"], ["test", "."])
+
+            # Flags + explicit target + --conditions
+            res = subprocess.run([str(root / "shims/bun"), "--conditions=development", "test", "--bail", "--timeout", "5000", "foo.test.ts"],
+                                 cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout)["argv"],
+                             ["--conditions=development", "test", "foo.test.ts", "--bail", "--timeout", "5000"])
+
+            # `bun test --cwd packages/sub` chdirs and targets `.`
+            res = subprocess.run([str(root / "shims/bun"), "test", "--cwd", "packages/sub", "--only-failures"],
+                                 cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            payload = json.loads(res.stdout)
+            self.assertEqual(Path(payload["cwd"]).resolve(), sub.resolve())
+            self.assertEqual(payload["argv"], ["test", ".", "--only-failures"])
+
+            # `node --test` routes through native Home test runner too
+            res = subprocess.run([str(root / "shims/node"), "--test", "a.test.mjs"], cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout)["argv"], ["test", "a.test.mjs"])
+
+            events = [json.loads(line) for line in events_path.read_text().splitlines()]
+            self.assertEqual(len(events), 4)
+            self.assertTrue(all(e["kind"] == "home" and e["subcommand"] == "test" for e in events))
+
+            # Unsupported/hanging/mutating test flags remain strictly blocked
+            with patch.object(runtime, "event"):
+                for bad in (["test", "--watch"], ["test", "-w"], ["test", "--preload", "./setup.ts"],
+                            ["test", "--coverage"], ["test", "--update-snapshots"], ["test", "--help"],
+                            ["test", "--bun-corpus"], ["test", "suite.hm"], ["test", "--unknown-flag"]):
+                    with self.subTest(argv=bad):
+                        self.assertEqual(runtime.main(bad, "bun"), 78)
+
+    def test_workspace_filter_eval_print_flags_and_tsc_fallback(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            fake_home = root / "fake-home"
+            fake_home.write_text(f"#!{sys.executable}\nimport sys,json\nprint(json.dumps(sys.argv[1:]))\n")
+            fake_home.chmod(0o755)
+            run.make_shims(root / "shims")
+            events_path = root / "events.jsonl"
+            env = {**os.environ, "HOME_BIN": str(fake_home), "ECOSYSTEM_EVENTS": str(events_path)}
+
+            # Workspace filter forms
+            for args, expected in (
+                (["--filter", "pkg-*", "build"], ["run", "--filter", "pkg-*", "build"]),
+                (["run", "-F", "!docs", "--if-present", "test"], ["run", "-F", "!docs", "--if-present", "test"]),
+                (["--workspaces", "typecheck"], ["run", "--workspaces", "typecheck"]),
+            ):
+                res = subprocess.run([str(root / "shims/bun"), *args], cwd=root, env=env, capture_output=True, text=True)
+                self.assertEqual(res.returncode, 0, res.stderr)
+                self.assertEqual(json.loads(res.stdout), expected)
+
+            # Eval / print + forwarded runtime flags
+            res = subprocess.run([str(root / "shims/node"), "--smol", "--max-old-space-size", "4096", "-p", "1+1"],
+                                 cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), ["--smol", "--max-old-space-size=4096", "eval", "1+1", "--print"])
+
+            # Fallback to native `home tsc` when node_modules/.bin/tsc is absent
+            res = subprocess.run([str(root / "shims/bunx"), "tsc", "--noEmit"], cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), ["tsc", "--noEmit"])
+
+            # --version routes to home --version but records home-meta (not a JS pass)
+            res = subprocess.run([str(root / "shims/bun"), "--version"], cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), ["--version"])
+
+            events = [json.loads(line) for line in events_path.read_text().splitlines()]
+            self.assertEqual(events[-1]["kind"], "home-meta")
+            self.assertEqual(sum(e["kind"] == "home" for e in events), 5)
+
+    def test_bundler_and_package_manager_commands_cannot_be_false_passes(self):
         with patch.object(runtime, "event"):
-            self.assertEqual(runtime.main(["test"], "bun"), 78)
-            self.assertEqual(runtime.main(["--test"], "node"), 78)
             self.assertEqual(runtime.main(["build", "index.ts"], "bun"), 78)
             self.assertEqual(runtime.main(["install"], "bun"), 78)
+            self.assertEqual(runtime.main(["add", "zod"], "bun"), 78)
+            self.assertEqual(runtime.main(["--filter", "pkg"], "bun"), 78)
 
     def test_nested_script_routes_to_engine_and_propagates_failure(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -686,14 +776,16 @@ class ProvenanceTests(unittest.TestCase):
 
 
 class EndToEndTests(unittest.TestCase):
-    def test_real_git_checkout_router_logs_and_missing_scheduler_report(self):
+    def test_real_git_checkout_router_logs_and_unsupported_command_report(self):
         # The fake host verifies orchestration only; this is never engine evidence.
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
             source = root / "source"
             source.mkdir()
             subprocess.run(["git", "init", "-q", source], check=True)
-            (source / "package.json").write_text(json.dumps({"scripts": {"build": "bun build.ts", "test": "bun test"}}))
+            (source / "package.json").write_text(json.dumps({
+                "scripts": {"build": "bun build.ts", "test": "bun test", "smoke": "bun build build.ts --outdir dist"}
+            }))
             (source / "build.ts").write_text("const answer: number = 42;")
             subprocess.run(["git", "add", "."], cwd=source, check=True)
             subprocess.run(["git", "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
@@ -722,9 +814,12 @@ class EndToEndTests(unittest.TestCase):
             result = json.loads((root / "results/test--fixture.json").read_text())
             build = next(c for c in result["checks"] if c["label"] == ".: build")
             tests = next(c for c in result["checks"] if c["label"] == ".: test")
+            smoke = next(c for c in result["checks"] if c["label"] == ".: smoke")
             self.assertEqual(build["status"], "passed", result)
             self.assertEqual(build["engine_invocations"], 1)
-            self.assertEqual(tests["status"], "unsupported")
+            self.assertEqual(tests["status"], "passed", result)
+            self.assertEqual(tests["engine_invocations"], 1)
+            self.assertEqual(smoke["status"], "unsupported")
             reference = next(c for c in result["checks"] if c["lane"] == "reference" and c["label"] == ".: build")
             self.assertEqual(reference["status"], "passed", result)
             self.assertTrue(result["failed"])
