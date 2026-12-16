@@ -195,6 +195,8 @@ def main():
     parser.add_argument("--output", type=Path, help="Output directory (defaults to .work/local-results/<stamp>)")
     parser.add_argument("--no-reference", action="store_true", help="Skip separate reference Bun lane")
     parser.add_argument("--jobs", type=int, default=2)
+    parser.add_argument("--memory-limit-mb", type=int, default=1024,
+                        help="Local per-command RSS cap in MiB (default 1024; never exceeds config.json cap)")
     parser.add_argument("--clean", action="store_true", help="Clear .zig-cache, temporary build trees, and old local results, then exit")
     args = parser.parse_args()
 
@@ -252,6 +254,7 @@ def main():
         "--engine-root", str(engine_root),
         "--work", str(work_dir),
         "--output", str(results_dir),
+        "--memory-limit-mb", str(min(args.memory_limit_mb, config.get("command_memory_limit_mb", 3072))),
     ]
     if not args.no_reference:
         run_argv.append("--reference")

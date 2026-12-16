@@ -553,6 +553,8 @@ def main():
     parser.add_argument("--work", type=Path, default=ROOT / ".work")
     parser.add_argument("--output", type=Path, default=ROOT / "results")
     parser.add_argument("--reference", action="store_true")
+    parser.add_argument("--memory-limit-mb", type=int, default=0,
+                        help="Optional lower per-command RSS cap in MiB (cannot exceed config.json limit)")
     args = parser.parse_args()
     if not SHA.fullmatch(args.home_sha):
         parser.error("--home-sha must be an immutable 40-character commit SHA")
@@ -561,6 +563,10 @@ def main():
     args.engine_sha = args.home_sha
     args.home_tool = args.home_bin
     config = json.loads((ROOT / "config.json").read_text())
+    if args.memory_limit_mb:
+        if args.memory_limit_mb <= 0 or args.memory_limit_mb > config.get("command_memory_limit_mb", 3072):
+            parser.error("--memory-limit-mb must be between 1 and config command_memory_limit_mb")
+        config["command_memory_limit_mb"] = args.memory_limit_mb
     repositories = json.loads(args.repositories)
     if not repositories:
         parser.error("Refusing to run zero repositories")
