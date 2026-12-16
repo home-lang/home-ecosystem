@@ -17,7 +17,7 @@ WORKSPACE_PREFIX_RE = re.compile(
 )
 TS_ERROR_RE = re.compile(r"\berror (TS\d+):\s*(.+)")
 MISSING_MOD_RE = re.compile(
-    r"(?:Cannot find (?:module|package)|Module not found|Cannot resolve)\s+['\"]([^'\"]+)['\"]",
+    r"(?:Cannot find (?:module|package)|Module not found|Cannot resolve(?: module)?)\s+['\"]?([^'\"\s;]+)['\"]?",
     re.IGNORECASE,
 )
 BUN_API_RE = re.compile(r"\b(Bun\.[A-Za-z0-9_$.]+)")
@@ -135,11 +135,12 @@ def classify_check(check):
         }
 
     if "test-scheduler" in combined or "test scheduler" in combined or "Unsupported test flag:" in combined:
-        sig = "test-scheduler" if "scheduler" in combined else normalize_text(combined, 80)
+        flag_hit = re.search(r"Unsupported test flag:\s*([^|;\n]+)", combined)
+        sig = f"test-flag:{flag_hit.group(1).strip()}" if flag_hit else "test-scheduler"
         return {
             "category": "missing-test-runner",
             "label": CATEGORY_LABELS["missing-test-runner"],
-            "signature": sig,
+            "signature": normalize_text(sig, 80),
         }
 
     no_script = re.search(r"No script or installed binary:\s*([^\s;|]+)", combined)
@@ -167,7 +168,8 @@ def classify_check(check):
         }
 
     if "requires a host API" in combined or "requires a package-manager host adapter" in combined:
-        sig = normalize_text(combined.split(";")[0], 80)
+        primary = reason or diagnostic
+        sig = normalize_text(primary.split(";")[0].split("|")[0], 80)
         return {
             "category": "missing-host-api",
             "label": CATEGORY_LABELS["missing-host-api"],
