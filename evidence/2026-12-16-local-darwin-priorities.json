@@ -1,0 +1,540 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-16",
+  "scope": "local-darwin-arm64-priority-triage (separate from Linux CI qualification)",
+  "upstream_main_break_observed": {
+    "home_sha": "8108b9d9838f064aa8e779a77677d167cec5bf3d",
+    "introduced_in": "1d7624488c",
+    "error": "packages/ts_checker/src/check.zig:107403:25: error: use of undeclared identifier 'alias_name'"
+  },
+  "runtime_provenance": {
+    "home_sha": "c8a17bac544cc8da6afd722b17693c1a08d2d0fb",
+    "suite_ref": "1bb479b5ccc6eb23f6036663022f8b3828849b9b",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "ee3a283ecb1ad848c3086337dca5c46b0f7539353696191fd8f292b7e232cfac",
+      "engine/zig-out/lib/libzig-js.a": "f3306cc025607134e7851c6d9a3a9b1ecda5bac5b8e90244a59ea84c383be241"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "pantry-pm/pantry",
+      "sha": "25741c79de21d12bccd2a6f99ed40f4441365d98",
+      "scopes": 13,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 17,
+        "passed": 4,
+        "unsupported": 19
+      },
+      "candidate_pass_rate": 10.0,
+      "reference_counts": {
+        "passed": 14,
+        "timed-out": 1,
+        "failed": 8
+      }
+    },
+    {
+      "repository": "pickier/pickier",
+      "sha": "25526d39ff7d9e9cbfe8e94eb4e4a4203866e238",
+      "scopes": 5,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 10,
+        "failed": 6,
+        "passed": 3
+      },
+      "candidate_pass_rate": 15.8,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 9
+      }
+    },
+    {
+      "repository": "stacksjs/stacks",
+      "sha": "2b7ac0e2b2c7ef10a7377ada7048655fc4b08e90",
+      "scopes": 109,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 310,
+        "unsupported": 298,
+        "passed": 94
+      },
+      "candidate_pass_rate": 13.4,
+      "reference_counts": {
+        "passed": 1,
+        "failed": 1,
+        "timed-out": 1,
+        "not-run": 301
+      }
+    },
+    {
+      "repository": "stacksjs/stx",
+      "sha": "fff36ef9e52814d9cb95e254cf9dfc07d9d7a612",
+      "scopes": 238,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 255,
+        "passed": 233,
+        "unsupported": 273
+      },
+      "candidate_pass_rate": 30.6,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 2,
+        "timed-out": 1,
+        "not-run": 252
+      }
+    }
+  ],
+  "parity": {
+    "matched_checks": 595,
+    "bun_passed": 26,
+    "both_passed": 5,
+    "home_gaps": 21,
+    "home_gap_failed": 12,
+    "home_gap_unsupported": 9,
+    "home_gap_other": 0,
+    "both_failed": 536,
+    "home_only_passed": 33,
+    "parity_rate": 19.2,
+    "top_gap_repos": [
+      {
+        "name": "pantry-pm/pantry",
+        "matched": 23,
+        "bun_passed": 14,
+        "both_passed": 3,
+        "home_gaps": 11,
+        "both_failed": 9,
+        "home_only_passed": 0,
+        "parity_rate": 21.4
+      },
+      {
+        "name": "pickier/pickier",
+        "matched": 11,
+        "bun_passed": 9,
+        "both_passed": 2,
+        "home_gaps": 7,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 22.2
+      },
+      {
+        "name": "stacksjs/stx",
+        "matched": 257,
+        "bun_passed": 2,
+        "both_passed": 0,
+        "home_gaps": 2,
+        "both_failed": 249,
+        "home_only_passed": 6,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/stacks",
+        "matched": 304,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 276,
+        "home_only_passed": 27,
+        "parity_rate": 0.0
+      }
+    ]
+  },
+  "taxonomy": {
+    "total_non_passing_checks": 1188,
+    "categories": [
+      {
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 579,
+        "repos": 4,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 356,
+        "repos": 4,
+        "bun_passing_checks": 7,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 129,
+        "repos": 4,
+        "bun_passing_checks": 4,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "category": "native-addon",
+        "label": "Native addon (.node) unsupported",
+        "checks": 60,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 35,
+        "repos": 3,
+        "bun_passing_checks": 2,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "category": "typecheck-error",
+        "label": "TypeScript typecheck error",
+        "checks": 8,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "category": "missing-test-runner",
+        "label": "Unsupported test runner or flag",
+        "checks": 6,
+        "repos": 2,
+        "bun_passing_checks": 2,
+        "sample_repos": [
+          "pickier/pickier",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "category": "zero-invocations",
+        "label": "Exited 0 without invoking Home",
+        "checks": 6,
+        "repos": 2,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "category": "missing-tool-bin",
+        "label": "Missing tool or package binary",
+        "checks": 5,
+        "repos": 3,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "category": "rss-limit",
+        "label": "Memory limit exceeded (RSS)",
+        "checks": 3,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "category": "other-failure",
+        "label": "Other runtime failure (see log)",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pickier/pickier"
+        ]
+      }
+    ],
+    "top_signatures": [
+      {
+        "signature": "unbuilt-dist:dist/index.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 415,
+        "repos": 4,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "missing-api:Bun.build",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 334,
+        "repos": 4,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "missing-module:<work>",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 116,
+        "repos": 4,
+        "bun_passing_checks": 4,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "native-addon",
+        "category": "native-addon",
+        "label": "Native addon (.node) unsupported",
+        "checks": 60,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "emitter:cannot-emit-module",
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 21,
+        "repos": 3,
+        "bun_passing_checks": 1,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "SyntaxError: Unexpected token",
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 11,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/cli.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 7,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "missing-module:node:tls",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 7,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "zero-home-invocations",
+        "category": "zero-invocations",
+        "label": "Exited 0 without invoking Home",
+        "checks": 6,
+        "repos": 2,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "missing-module:bun:ffi",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 5,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/runtime.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 5,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "test-flag:--preload",
+        "category": "missing-test-runner",
+        "label": "Unsupported test runner or flag",
+        "checks": 4,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/testing.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 4,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/bin/cli.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 3,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/extension.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 3,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pickier/pickier",
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "missing-module:node:https",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 3,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "stacksjs/stacks"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/browser.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/database.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks",
+          "stacksjs/stx"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/src/index.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 3,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "pantry-pm/pantry",
+          "pickier/pickier"
+        ]
+      },
+      {
+        "signature": "rss-limit:3072 MiB",
+        "category": "rss-limit",
+        "label": "Memory limit exceeded (RSS)",
+        "checks": 3,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/stacks"
+        ]
+      }
+    ]
+  },
+  "diff_vs_baseline": {
+    "shared_repositories": 4,
+    "added_repositories": [],
+    "removed_repositories": [],
+    "source_changed_repositories": 4,
+    "controlled_improvements": 0,
+    "controlled_regressions": 0,
+    "parity_before": 3.1,
+    "parity_after": 19.2,
+    "improved_count": 253,
+    "regressed_count": 4,
+    "newly_executed_count": 113,
+    "lost_execution_count": 2
+  }
+}
