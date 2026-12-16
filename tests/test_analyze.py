@@ -174,6 +174,24 @@ class AnalyzerTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "different Home revisions"):
             analyze.merge_record_sets([r1, r_other])
 
+    def test_build_action_plan_ranks_by_bun_gaps_and_excludes_cascading_dist(self):
+        analysis = {
+            "taxonomy": {
+                "top_signatures": [
+                    {"signature": "unbuilt-dist:dist/index.js", "category": "unbuilt-dist", "label": "Missing build output (dist/)", "checks": 400, "repos": 8, "bun_passing_checks": 0, "sample_repos": ["a/b"]},
+                    {"signature": "missing-api:Bun.build", "category": "missing-host-api", "label": "Missing Home/Node/Bun API", "checks": 300, "repos": 7, "bun_passing_checks": 13, "sample_repos": ["stacksjs/stx"]},
+                    {"signature": "emitter:cannot-emit-module", "category": "syntax-parse", "label": "Syntax / parser / emitter error", "checks": 20, "repos": 6, "bun_passing_checks": 3, "sample_repos": ["stacksjs/dtsx"]},
+                ]
+            }
+        }
+        plan = analyze.build_action_plan(analysis)
+        self.assertEqual([p["signature"] for p in plan], ["missing-api:Bun.build", "emitter:cannot-emit-module"])
+        self.assertEqual(plan[0]["priority"], 1)
+        self.assertEqual(plan[0]["bun_passing_gaps"], 13)
+        md = analyze.format_action_plan_markdown(plan)
+        self.assertIn("Ranked Home Engineering Action Plan", md)
+        self.assertIn("missing-api:Bun.build", md)
+
 
 if __name__ == "__main__":
     unittest.main()

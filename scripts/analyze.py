@@ -632,29 +632,97 @@ def format_diff_markdown(diff):
     return "\n".join(lines) + "\n"
 
 
+ACTIONABLE_CATEGORIES = {
+    "missing-host-api",
+    "syntax-parse",
+    "missing-test-runner",
+    "unsupported-flag",
+    "runtime-error",
+    "rss-limit",
+    "timeout",
+    "crash",
+    "native-addon",
+}
+
+
+def build_action_plan(analysis, limit=12):
+    """Rank concrete Home fix targets by Bun-passing gaps, affected repos, and check volume."""
+    sigs = analysis.get("taxonomy", {}).get("top_signatures", [])
+    ranked = [s for s in sigs if s.get("category") in ACTIONABLE_CATEGORIES]
+    ranked.sort(key=lambda s: (-s.get("bun_passing_checks", 0), -s.get("repos", 0), -s.get("checks", 0), s.get("signature", "")))
+    return [
+        {
+            "priority": idx + 1,
+            "signature": item["signature"],
+            "category": item["category"],
+            "category_label": item["label"],
+            "bun_passing_gaps": item.get("bun_passing_checks", 0),
+            "total_checks": item.get("checks", 0),
+            "affected_repos": item.get("repos", 0),
+            "sample_repos": item.get("sample_repos", []),
+        }
+        for idx, item in enumerate(ranked[:limit])
+    ]
+
+
+def format_action_plan_markdown(plan):
+    lines = [
+        "## Ranked Home Engineering Action Plan",
+        "",
+        "Prioritized by **Bun-passing gaps** (tests/scripts that pass on Bun and fail on Home), then affected repo count and total candidate checks.",
+        "",
+        "| # | Blocker Signature | Category | Bun Gaps | Repos | Checks | Sample Repos |",
+        "| ---: | --- | --- | ---: | ---: | ---: | --- |",
+    ]
+    for item in plan:
+        sig = item["signature"].replace("|", "\\|").replace("`", "'")
+        samples = ", ".join(item["sample_repos"][:3])
+        lines.append(
+            f"| {item['priority']} | `{sig}` | {item['category_label']} | **{item['bun_passing_gaps']}** | "
+            f"{item['affected_repos']} | {item['total_checks']:,} | {samples} |"
+        )
+    return "\n".join(lines) + "\n"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--snapshot", type=Path, help="Snapshot, bootstrap, or report.json to analyze")
+    parser.add_argument("--snapshot", type=Path, help="Snapshot, bootstrap, report.json, or evidence JSON to analyze")
     parser.add_argument("--merge", nargs="+", type=Path, metavar="FILE",
                         help="Merge multiple report.json/snapshot.json files from the same Home revision")
     parser.add_argument("--diff", nargs=2, type=Path, metavar=("BEFORE", "AFTER"), help="Diff two snapshots or reports")
     parser.add_argument("--diff-baseline", type=Path, help="Optional baseline snapshot to diff merged/snapshot records against")
+    parser.add_argument("--action-plan", action="store_true", help="Emit a ranked Home engineering fix plan")
     parser.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON instead of Markdown")
     args = parser.parse_args()
     if args.diff:
         result = diff_runs(_load_records(args.diff[0]), _load_records(args.diff[1]))
         print(json.dumps(result, indent=2) if args.as_json else format_diff_markdown(result))
     elif args.merge or args.snapshot:
-        records = (
-            merge_record_sets([_load_records(p) for p in args.merge])
-            if args.merge else _load_records(args.snapshot)
-        )
-        analysis = analyze_records(records)
-        diff = None
-        if args.diff_baseline:
-            names = {_record_name(r) for r in records}
-            baseline = [r for r in _load_records(args.diff_baseline) if _record_name(r) in names]
-            diff = diff_runs(baseline, records)
+        if args.snapshot and not args.merge:
+            raw = json.loads(args.snapshot.read_text())
+            if isinstance(raw, dict) and "taxonomy" in raw and "records" not in raw and "results" not in raw:
+                analysis = {"parity": raw.get("parity", {}), "taxonomy": raw["taxonomy"]}
+                diff = raw.get("diff_vs_baseline")
+            else:
+                records = _load_records(args.snapshot)
+                analysis = analyze_records(records)
+                diff = None
+                if args.diff_baseline:
+                    names = {_record_name(r) for r in records}
+                    baseline = [r for r in _load_records(args.diff_baseline) if _record_name(r) in names]
+                    diff = diff_runs(baseline, records)
+        else:
+            records = merge_record_sets([_load_records(p) for p in args.merge])
+            analysis = analyze_records(records)
+            diff = None
+            if args.diff_baseline:
+                names = {_record_name(r) for r in records}
+                baseline = [r for r in _load_records(args.diff_baseline) if _record_name(r) in names]
+                diff = diff_runs(baseline, records)
+        if args.action_plan:
+            plan = build_action_plan(analysis)
+            print(json.dumps(plan, indent=2) if args.as_json else format_action_plan_markdown(plan))
+            return
         if args.as_json:
             payload = {"analysis": analysis}
             if diff is not None:
