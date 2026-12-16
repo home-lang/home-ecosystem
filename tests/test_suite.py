@@ -249,6 +249,12 @@ class RuntimeRoutingTests(unittest.TestCase):
             root = Path(temp)
             sub = root / "packages" / "sub"
             sub.mkdir(parents=True)
+            root_test = root / "math.test.ts"
+            root_test.write_text("export {}\n")
+            sub_test = sub / "sub.test.ts"
+            sub_test.write_text("export {}\n")
+            (root / "node_modules" / "dep").mkdir(parents=True)
+            (root / "node_modules" / "dep" / "ignored.test.ts").write_text("export {}\n")
             fake_home = root / "fake-home"
             fake_home.write_text(f"#!{sys.executable}\nimport os,sys,json\nprint(json.dumps({{'cwd': os.getcwd(), 'argv': sys.argv[1:]}}))\n")
             fake_home.chmod(0o755)
@@ -256,10 +262,10 @@ class RuntimeRoutingTests(unittest.TestCase):
             events_path = root / "events.jsonl"
             env = {**os.environ, "HOME_BIN": str(fake_home), "ECOSYSTEM_EVENTS": str(events_path)}
 
-            # Bare `bun test` passes `.` first so Home enters tool_runner.runUnifiedCli.
+            # Bare `bun test` expands `.` into actual test files (skipping node_modules).
             res = subprocess.run([str(root / "shims/bun"), "test"], cwd=root, env=env, capture_output=True, text=True)
             self.assertEqual(res.returncode, 0, res.stderr)
-            self.assertEqual(json.loads(res.stdout)["argv"], ["test", "."])
+            self.assertEqual(json.loads(res.stdout)["argv"], ["test", str(root_test.resolve()), str(sub_test.resolve())])
 
             # Flags + explicit target + --conditions
             res = subprocess.run([str(root / "shims/bun"), "--conditions=development", "test", "--bail", "--timeout", "5000", "foo.test.ts"],
@@ -268,13 +274,20 @@ class RuntimeRoutingTests(unittest.TestCase):
             self.assertEqual(json.loads(res.stdout)["argv"],
                              ["--conditions=development", "test", "foo.test.ts", "--bail", "--timeout", "5000"])
 
-            # `bun test --cwd packages/sub` chdirs and targets `.`
+            # `bun test --cwd packages/sub` chdirs and expands test files inside sub
             res = subprocess.run([str(root / "shims/bun"), "test", "--cwd", "packages/sub", "--only-failures"],
                                  cwd=root, env=env, capture_output=True, text=True)
             self.assertEqual(res.returncode, 0, res.stderr)
             payload = json.loads(res.stdout)
             self.assertEqual(Path(payload["cwd"]).resolve(), sub.resolve())
-            self.assertEqual(payload["argv"], ["test", ".", "--only-failures"])
+            self.assertEqual(payload["argv"], ["test", str(sub_test.resolve()), "--only-failures"])
+
+            # Empty directory fails honestly with exit 1 when no test files exist
+            empty = root / "empty"
+            empty.mkdir()
+            res = subprocess.run([str(root / "shims/bun"), "test", "--cwd", "empty"], cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 1)
+            self.assertIn("No JS/TS test files found", res.stderr)
 
             # `node --test` routes through native Home test runner too
             res = subprocess.run([str(root / "shims/node"), "--test", "a.test.mjs"], cwd=root, env=env, capture_output=True, text=True)
@@ -824,6 +837,7 @@ class EndToEndTests(unittest.TestCase):
                 "scripts": {"build": "bun build.ts", "test": "bun test", "smoke": "bun build build.ts --outdir dist"}
             }))
             (source / "build.ts").write_text("const answer: number = 42;")
+            (source / "sample.test.ts").write_text("export {};\n")
             subprocess.run(["git", "add", "."], cwd=source, check=True)
             subprocess.run(["git", "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid",
                             "commit", "-qm", "fixture"], cwd=source, check=True)

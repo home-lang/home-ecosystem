@@ -121,9 +121,37 @@ def run_home_tsc(arguments, conditions=(), runtime_flags=()):
     os.execv(exe, [exe, "tsc", *arguments])
 
 
+TEST_FILE_SUFFIXES = (
+    ".test.ts",
+    ".test.tsx",
+    ".test.js",
+    ".test.jsx",
+    ".test.mts",
+    ".test.mjs",
+    ".spec.ts",
+    ".spec.tsx",
+    ".spec.js",
+    ".spec.jsx",
+    ".spec.mts",
+    ".spec.mjs",
+)
+TEST_SKIP_DIRS = {"node_modules", ".git", "dist", "vendor", "vendored", "fixtures", "__fixtures__", "test-fixtures"}
+
+
+def discover_test_files(target_dir):
+    found = []
+    for root, dirs, files in os.walk(target_dir):
+        dirs[:] = sorted(d for d in dirs if d not in TEST_SKIP_DIRS)
+        for name in sorted(files):
+            if name.endswith(TEST_FILE_SUFFIXES):
+                found.append(str(Path(root, name).resolve()))
+    return found
+
+
 def run_home_test(arguments, conditions=(), runtime_flags=()):
     targets = []
     test_flags = []
+    pass_with_no_tests = False
     index = 0
     while index < len(arguments):
         arg = arguments[index]
@@ -157,6 +185,8 @@ def run_home_test(arguments, conditions=(), runtime_flags=()):
             "--reporter-outfile=",
             "--outcome-file=",
         )):
+            if arg == "--pass-with-no-tests":
+                pass_with_no_tests = True
             test_flags.append(arg)
             index += 1
             continue
@@ -168,7 +198,20 @@ def run_home_test(arguments, conditions=(), runtime_flags=()):
         index += 1
     if not targets:
         targets = ["."]
-    final_args = [*targets, *test_flags]
+    expanded_targets = []
+    for target in targets:
+        candidate = Path(target)
+        if candidate.is_dir():
+            expanded_targets.extend(discover_test_files(candidate))
+        else:
+            expanded_targets.append(target)
+    if not expanded_targets:
+        if pass_with_no_tests:
+            expanded_targets = ["."]
+        else:
+            print("ECOSYSTEM TEST: No JS/TS test files found for targets: " + ", ".join(targets), file=sys.stderr)
+            return 1
+    final_args = [*expanded_targets, *test_flags]
     event("home", subcommand="test", arguments=final_args, conditions=list(conditions))
     flags = build_runtime_flags(conditions, runtime_flags)
     exe = home_executable()
