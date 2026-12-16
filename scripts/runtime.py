@@ -340,6 +340,31 @@ def main(argv=None, program=None):
     if command == "run" and rest:
         if program == "bun" and has_workspace_filter_flag(rest):
             return run_workspace_filter(rest, conditions, runtime_flags)
+        while rest:
+            flag = rest[0]
+            if flag in ("--bun", "--silent"):
+                rest.pop(0)
+            elif flag == "--cwd" or flag.startswith("--cwd="):
+                if flag == "--cwd":
+                    if len(rest) < 3:
+                        return blocked("Missing directory or script for run --cwd")
+                    directory = rest[1]
+                    del rest[:2]
+                else:
+                    if len(rest) < 2:
+                        return blocked("Missing directory or script for run --cwd")
+                    directory = flag.split("=", 1)[1]
+                    rest.pop(0)
+                if not directory or not Path(directory).is_dir():
+                    return blocked(f"Run --cwd directory not found: {directory}")
+                os.chdir(directory)
+                cwd = Path.cwd()
+            else:
+                break
+        if not rest:
+            return blocked("Missing script name for run")
+        if program == "bun" and has_workspace_filter_flag(rest):
+            return run_workspace_filter(rest, conditions, runtime_flags)
         return run_script(rest[0], rest[1:], cwd, conditions, runtime_flags)
     if (command == "test" and program == "bun") or (command == "--test" and program in ("node", "nodejs")):
         return run_home_test(rest, conditions, runtime_flags)

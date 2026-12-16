@@ -300,6 +300,14 @@ class RuntimeRoutingTests(unittest.TestCase):
             self.assertEqual(res.returncode, 0, res.stderr)
             self.assertEqual(json.loads(res.stdout), ["--version"])
 
+            # `bun run --cwd sub build` chdirs into sub before running script
+            sub = root / "subpkg"
+            sub.mkdir()
+            (sub / "package.json").write_text(json.dumps({"scripts": {"ping": "printf pong"}}))
+            res = subprocess.run([str(root / "shims/bun"), "run", "--cwd", "subpkg", "ping"], cwd=root, env=env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(res.stdout, "pong")
+
             events = [json.loads(line) for line in events_path.read_text().splitlines()]
             self.assertEqual(events[-1]["kind"], "home-meta")
             self.assertEqual(sum(e["kind"] == "home" for e in events), 5)
