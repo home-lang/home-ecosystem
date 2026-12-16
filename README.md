@@ -24,18 +24,18 @@ Every **Home version release** (`v*` tag push) and manual dispatch runs the pinn
 
 | Metric | Value |
 | --- | ---: |
-| Tracked repositories | **245** |
-| Measured repositories | **204 / 245** |
-| Candidate JS/TS check pass rate (Home) | **10.4%** (909 / 8,751 checks) |
+| Tracked repositories | **246** |
+| Measured repositories | **202 / 246** |
+| Candidate JS/TS check pass rate (Home) | **10.4%** (907 / 8,721 checks) |
 | Bun-passing parity (Home vs Reference Bun) | **10.4%** (168 / 1,623 Bun-passing checks; 1,455 Home gaps, 2,114 upstream-broken) |
 | ✅ Fully passing | 0 |
-| 🟡 Partially working | 122 |
-| ❌ Failing | 49 |
+| 🟡 Partially working | 121 |
+| ❌ Failing | 48 |
 | ⚠️ Unsupported | 7 |
 | 🚫 Setup blocked | 0 |
 | ⚙️ Native Zig only | 19 |
 | ➖ Not applicable | 7 |
-| ⏳ Pending | 41 |
+| ⏳ Pending | 44 |
 
 ### Priority Integrations
 
@@ -49,7 +49,7 @@ Every **Home version release** (`v*` tag push) and manual dispatch runs the pinn
 
 | Organization | Repos | ✅ Pass | 🟡 Partial | ❌/⚠️/🚫 Gaps | ⚙️ Zig / ➖ N/A | Candidate Pass % |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| [stacksjs](https://github.com/stacksjs) | 163 | 0 | 107 | 39 | 17 | 11% (876/8309) |
+| [stacksjs](https://github.com/stacksjs) | 164 | 0 | 106 | 38 | 20 | 11% (874/8279) |
 | [zig-utils](https://github.com/zig-utils) | 26 | 0 | 2 | 2 | 22 | 25% (3/12) |
 | [hqorgs](https://github.com/hqorgs) | 18 | 0 | 0 | 0 | 18 | — |
 | [chrisbbreuer](https://github.com/chrisbbreuer) | 16 | 0 | 5 | 7 | 4 | 6% (10/165) |
@@ -77,7 +77,7 @@ Every **Home version release** (`v*` tag push) and manual dispatch runs the pinn
 | TypeScript typecheck error | 193 | 47 | 13 |
 | Test suite failed (see log) | 109 | 45 | 29 |
 
-### All Tracked Repositories (245)
+### All Tracked Repositories (246)
 
 Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 **Partial** (some candidate checks pass) · ❌ **Failing** (0% pass) · ⚠️ **Unsupported** (missing host API/test scheduler) · 🚫 **Blocked** (dependency/setup failed) · ⚙️ **Native Zig** (built with `zig build`, separate from JS/TS runtime) · ➖ **N/A** (no JS/TS/Zig consumer) · ⏳ **Pending** (awaiting first measurement).
 
@@ -165,8 +165,9 @@ Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 *
 | [stacksjs/calendar](https://github.com/stacksjs/calendar) | TypeScript | ❌ Failing | 0% | 0/3 | 2/2 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--calendar/) |
 | [stacksjs/candle-commerce](https://github.com/stacksjs/candle-commerce) | TypeScript | 🟡 Partial | 13% | 83/659 | 152/267 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--candle-commerce/) |
 | [stacksjs/car-rental](https://github.com/stacksjs/car-rental) | TypeScript | 🟡 Partial | 7% | 46/617 | 28/241 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--car-rental/) |
-| [stacksjs/clapp](https://github.com/stacksjs/clapp) | TypeScript | 🟡 Partial | 22% | 2/9 | 6/6 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--clapp/) |
 | [stacksjs/cursio](https://github.com/stacksjs/cursio) | TypeScript | ⏳ Pending | — | Awaiting run | — | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--cursio/) |
+| [stacksjs/dakine](https://github.com/stacksjs/dakine) | TypeScript | ⏳ Pending | — | Awaiting run | — | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--dakine/) |
+| [stacksjs/dashboard](https://github.com/stacksjs/dashboard) | TypeScript | ⏳ Pending | — | Awaiting run | — | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--dashboard/) |
 | [stacksjs/date-picker](https://github.com/stacksjs/date-picker) | TypeScript | ❌ Failing | 0% | 0/6 | 1/3 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--date-picker/) |
 | [stacksjs/devtools](https://github.com/stacksjs/devtools) | Vue | 🟡 Partial | 9% | 1/11 | 3/8 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--devtools/) |
 | [stacksjs/drone](https://github.com/stacksjs/drone) | HTML | 🟡 Partial | 4% | 1/27 | 4/15 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--drone/) |
@@ -188,7 +189,6 @@ Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 *
 | [stacksjs/image-optimization](https://github.com/stacksjs/image-optimization) | TypeScript | 🟡 Partial | 33% | 1/3 | 2/3 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--image-optimization/) |
 | [stacksjs/launchpad](https://github.com/stacksjs/launchpad) | TypeScript | ❌ Failing | 0% | 0/3 | 2/3 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--launchpad/) |
 | [stacksjs/lessonstack](https://github.com/stacksjs/lessonstack) | TypeScript | ⏳ Pending | — | Awaiting run | — | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--lessonstack/) |
-| [stacksjs/library](https://github.com/stacksjs/library) | TypeScript | ❌ Failing | 0% | 0/21 | 5/10 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--library/) |
 | [stacksjs/localtunnels](https://github.com/stacksjs/localtunnels) | TypeScript | 🟡 Partial | 24% | 4/17 | 11/11 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--localtunnels/) |
 | [stacksjs/logsmith](https://github.com/stacksjs/logsmith) | TypeScript | 🟡 Partial | 8% | 1/12 | 5/6 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--logsmith/) |
 | [stacksjs/mediax](https://github.com/stacksjs/mediax) | Other | ➖ N/A | — | No JS/TS/Zig consumer | — | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--mediax/) |
@@ -233,6 +233,7 @@ Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 *
 | [stacksjs/ts-broadcasting](https://github.com/stacksjs/ts-broadcasting) | TypeScript | 🟡 Partial | 25% | 2/8 | 5/5 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-broadcasting/) |
 | [stacksjs/ts-cache](https://github.com/stacksjs/ts-cache) | TypeScript | 🟡 Partial | 17% | 1/6 | 2/3 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-cache/) |
 | [stacksjs/ts-charts](https://github.com/stacksjs/ts-charts) | TypeScript | 🟡 Partial | 17% | 27/155 | 64/71 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-charts/) |
+| [stacksjs/ts-cli](https://github.com/stacksjs/ts-cli) | TypeScript | ⏳ Pending | — | Awaiting run | — | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-cli/) |
 | [stacksjs/ts-clone](https://github.com/stacksjs/ts-clone) | TypeScript | 🟡 Partial | 20% | 1/5 | 2/3 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-clone/) |
 | [stacksjs/ts-cloud](https://github.com/stacksjs/ts-cloud) | TypeScript | 🟡 Partial | 14% | 4/28 | 12/12 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-cloud/) |
 | [stacksjs/ts-collect](https://github.com/stacksjs/ts-collect) | TypeScript | 🟡 Partial | 17% | 1/6 | 4/4 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--ts-collect/) |
