@@ -101,14 +101,15 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
         )
 
     src_root = runtime_dir / "src"
-    engine_src = src_root / "engine"
+    engine_src = runtime_dir.parent / f"engine-{config['zig_js_ref'][:10]}"
     home_src = src_root / "home"
     clone_exact_sha(config["zig_js_repository"], config["zig_js_ref"], engine_src)
     clone_exact_sha(config["home_repository"], home_sha, home_src)
 
     optimize = config["runtime_optimize"]
-    run_cmd([str(z_engine), "build", "home-tool-bootstrap", "-Dcpu=baseline", f"-Doptimize={optimize}"], cwd=engine_src)
     built_archive = engine_src / "zig-out/lib/libzig-js.a"
+    if not built_archive.is_file():
+        run_cmd([str(z_engine), "build", "home-tool-bootstrap", "-Dcpu=baseline", f"-Doptimize={optimize}"], cwd=engine_src)
     if not built_archive.is_file():
         raise RuntimeError(f"Expected zig-js archive missing: {built_archive}")
 
