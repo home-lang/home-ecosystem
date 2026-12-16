@@ -195,7 +195,16 @@ def main():
     parser.add_argument("--output", type=Path, help="Output directory (defaults to .work/local-results/<stamp>)")
     parser.add_argument("--no-reference", action="store_true", help="Skip separate reference Bun lane")
     parser.add_argument("--jobs", type=int, default=2)
+    parser.add_argument("--clean", action="store_true", help="Clear .zig-cache, temporary build trees, and old local results, then exit")
     args = parser.parse_args()
+
+    if args.clean:
+        clear_zig_caches(ROOT / ".work")
+        shutil.rmtree(ROOT / ".work/local-results", ignore_errors=True)
+        for src in (ROOT / ".work/local-runtime").glob("*/src"):
+            shutil.rmtree(src, ignore_errors=True)
+        print("Cleared .zig-cache, temporary build trees, and local results under .work/")
+        return
 
     config = json.loads((ROOT / "config.json").read_text())
     inventory = json.loads(args.inventory.read_text())

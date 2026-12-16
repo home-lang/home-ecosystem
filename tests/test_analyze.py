@@ -50,6 +50,7 @@ class AnalyzerTests(unittest.TestCase):
             ({"status": "failed", "diagnostic": "Error: cannot resolve module node:https from <work>"}, "missing-host-api", "missing-module:node:https"),
             ({"status": "failed", "diagnostic": "ERR_HOME_UNSUPPORTED_NATIVE_ADDON: lightningcss.node"}, "native-addon", "native-addon"),
             ({"status": "failed", "diagnostic": "SyntaxError: Unexpected token 'export'"}, "syntax-parse", "SyntaxError: Unexpected token 'export'"),
+            ({"status": "failed", "diagnostic": "<work>:143638: Expression expected. (TS1109)"}, "syntax-parse", "parser:TS1109 Expression expected."),
             ({"status": "failed", "diagnostic": "Error: cannot emit module <work>"}, "syntax-parse", "emitter:cannot-emit-module"),
             ({"status": "failed", "diagnostic": "Error: Home Transpiler option target is not implemented"}, "missing-host-api", "not-implemented:Home Transpiler option target is not implemented"),
             ({"status": "failed", "diagnostic": "src/a.ts(4,1): error TS2322: Type 'string' is not assignable"}, "typecheck-error", "tsc:TS2322"),

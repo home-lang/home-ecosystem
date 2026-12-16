@@ -16,6 +16,7 @@ WORKSPACE_PREFIX_RE = re.compile(
     r"(?:/home/runner/work/[^/\s]+/[^/\s]+|/Users/[^/\s]+/[^\s'\"]+|/tmp/[^\s'\"]+|/var/folders/[^\s'\"]+)"
 )
 TS_ERROR_RE = re.compile(r"\berror (TS\d+):\s*(.+)")
+HOME_TS_DIAG_RE = re.compile(r":\d+:\s*([^(\n]+?)\s*\((TS\d+)\)\s*$")
 MISSING_MOD_RE = re.compile(
     r"(?:Cannot find (?:module|package)|Module not found|Cannot resolve(?: module)?)\s+['\"]?([^'\"\s;]+)['\"]?",
     re.IGNORECASE,
@@ -77,6 +78,7 @@ def extract_diagnostic(log_text):
         lambda s: s.startswith(("ECOSYSTEM LIMIT:", "ECOSYSTEM UNSUPPORTED:")),
         lambda s: bool(CRASH_RE.search(s)),
         lambda s: bool(NATIVE_ADDON_RE.search(s)),
+        lambda s: bool(HOME_TS_DIAG_RE.search(s)),
         lambda s: bool(MISSING_MOD_RE.search(s)),
         lambda s: bool(JS_ERROR_RE.search(s)),
         lambda s: bool(TS_ERROR_RE.search(s)),
@@ -193,6 +195,14 @@ def classify_check(check):
             "category": cat,
             "label": CATEGORY_LABELS[cat],
             "signature": f"missing-module:{specifier}",
+        }
+
+    home_ts = HOME_TS_DIAG_RE.search(combined)
+    if home_ts:
+        return {
+            "category": "syntax-parse",
+            "label": CATEGORY_LABELS["syntax-parse"],
+            "signature": f"parser:{home_ts.group(2)} {normalize_text(home_ts.group(1), 56)}",
         }
 
     if "SyntaxError:" in combined:
