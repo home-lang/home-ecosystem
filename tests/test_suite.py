@@ -146,6 +146,35 @@ class PlanTests(unittest.TestCase):
             scopes, _ = run.package_plan(root, ["package.json", "math.test.ts"])
             self.assertEqual(scopes[0]["scripts"]["test"], "bun test")
 
+    def test_pantry_json_manifest_discovery_and_script_routing(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "pantry.json").write_text(json.dumps({
+                "name": "pantry-app",
+                "scripts": {"build": "printf pantry-built"},
+                "bin": {"pcli": "src/cli.ts"},
+            }))
+            (root / "packages/dual").mkdir(parents=True)
+            (root / "packages/dual/package.json").write_text(json.dumps({"name": "dual", "scripts": {"test": "bun test"}}))
+            (root / "packages/dual/pantry.json").write_text(json.dumps({"name": "dual-pantry", "scripts": {"test": "echo wrong"}}))
+            files = ["pantry.json", "packages/dual/package.json", "packages/dual/pantry.json"]
+            scopes, _ = run.package_plan(root, files)
+            self.assertEqual(len(scopes), 2)
+            by_dir = {s["directory"]: s for s in scopes}
+            self.assertEqual(by_dir["."]["manifest"], "pantry.json")
+            self.assertEqual(by_dir["."]["scripts"]["build"], "printf pantry-built")
+            self.assertEqual(by_dir["."]["bins"], {"pcli": "src/cli.ts"})
+            # Dual package.json + pantry.json does not duplicate; package.json wins.
+            self.assertEqual(by_dir["packages/dual"]["manifest"], "package.json")
+            self.assertEqual(by_dir["packages/dual"]["name"], "dual")
+            # dependency_roots only targets package.json scopes for Bun install.
+            self.assertEqual(run.dependency_roots(root, scopes), ["packages/dual"])
+            # runtime.py resolves scripts from pantry.json when package.json is absent.
+            run.make_shims(root / "shims")
+            res = subprocess.run([str(root / "shims/bun"), "run", "build"], cwd=root, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(res.stdout, "pantry-built")
+
 
 class RuntimeRoutingTests(unittest.TestCase):
     def test_shell_scripts_preserve_no_argument_syntax_status_and_literal_arguments(self):

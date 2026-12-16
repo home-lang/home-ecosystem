@@ -149,17 +149,27 @@ def tracked_files(checkout):
 
 def package_plan(checkout, files):
     scopes, omitted = [], []
+    package_dirs = {Path(filename).parent.as_posix() for filename in files if Path(filename).name == "package.json"}
     for filename in files:
         path = Path(filename)
-        if path.name != "package.json":
+        if path.name not in ("package.json", "pantry.json"):
+            continue
+        directory = path.parent.as_posix()
+        if path.name == "pantry.json" and directory in package_dirs:
             continue
         if EXCLUDED_PARTS.intersection(path.parts) or "test" in path.parts or "tests" in path.parts:
             omitted.append({"path": filename, "reason": "fixture/test/vendor manifest; tested through its owning package"})
             continue
-        manifest = json.loads((checkout / filename).read_text())
+        try:
+            manifest = json.loads((checkout / filename).read_text())
+        except (OSError, ValueError):
+            omitted.append({"path": filename, "reason": "unparseable manifest JSON"})
+            continue
+        if not isinstance(manifest, dict):
+            omitted.append({"path": filename, "reason": "manifest root is not a JSON object"})
+            continue
         scripts = {name: manifest.get("scripts", {})[name] for name in SCRIPT_NAMES
-                   if manifest.get("scripts", {}).get(name)}
-        directory = path.parent.as_posix()
+                   if isinstance(manifest.get("scripts"), dict) and manifest.get("scripts", {}).get(name)}
         prefix = "" if directory == "." else directory + "/"
         tests = [p for p in files if p.startswith(prefix) and TEST_FILE.search(p)
                  and not EXCLUDED_PARTS.intersection(Path(p).parts)]
@@ -190,10 +200,13 @@ def package_plan(checkout, files):
         bins = manifest.get("bin", {})
         if isinstance(bins, str):
             bins = {manifest.get("name", "cli"): bins}
+        if not isinstance(bins, dict):
+            bins = {}
         if not scripts and not entries and not bins:
             omitted.append({"path": filename, "reason": "no build/test/smoke/typecheck scripts, source entry or CLI"})
             continue
         scopes.append({"directory": directory, "name": manifest.get("name", directory),
+                       "manifest": path.name,
                        "scripts": scripts, "entries": entries, "bins": bins,
                        "test_file_count": len(tests)})
     return scopes, omitted
@@ -212,7 +225,11 @@ def make_shims(directory):
 
 def dependency_roots(checkout, scopes):
     """Install real workspaces once and independent nested apps separately."""
-    candidates = {scope["directory"] for scope in scopes}
+    candidates = {
+        scope["directory"]
+        for scope in scopes
+        if (checkout / scope["directory"] / "package.json").is_file()
+    }
     if (checkout / "package.json").is_file():
         candidates.add(".")
     covered, roots = set(), []

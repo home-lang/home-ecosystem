@@ -62,7 +62,7 @@ def blocked(message):
 
 def package_root(cwd):
     for directory in [cwd, *cwd.parents]:
-        if (directory / "package.json").is_file():
+        if (directory / "package.json").is_file() or (directory / "pantry.json").is_file():
             return directory
     return cwd
 
@@ -231,7 +231,9 @@ def run_eval(code, print_result=False, conditions=(), runtime_flags=()):
 
 def run_script(name, arguments, cwd, conditions=(), runtime_flags=()):
     root = package_root(cwd)
-    path = root / "package.json"
+    pkg_path = root / "package.json"
+    pantry_path = root / "pantry.json"
+    path = pkg_path if pkg_path.is_file() else pantry_path
     manifest = json.loads(path.read_text()) if path.is_file() else {}
     command = manifest.get("scripts", {}).get(name)
     if not command:
