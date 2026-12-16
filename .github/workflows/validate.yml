@@ -21,5 +21,10 @@ jobs:
           bun-version: ${{ steps.config.outputs.bun_version }}
       - name: Verify real workspace dependency setup
         run: bun test tests/dependencies.test.mjs
+      - name: Verify STX dashboard tests
+        working-directory: site
+        run: |
+          bun install --frozen-lockfile --ignore-scripts
+          bun test
       - name: Check Python syntax
         run: python3 -m compileall -q scripts tests

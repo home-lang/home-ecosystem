@@ -3,7 +3,7 @@ name: Ecosystem dashboard
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/site_data.py', 'scripts/update_readme.py', '.github/workflows/deploy-site.yml']
+    paths: ['site/**', 'scripts/analyze.py', 'scripts/site_data.py', 'scripts/update_readme.py', '.github/workflows/deploy-site.yml']
   workflow_run:
     workflows: [Ecosystem]
     types: [completed]
