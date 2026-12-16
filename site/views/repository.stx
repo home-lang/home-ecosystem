@@ -1,12 +1,47 @@
+<script client>
+const checkQuery = state('')
+const checkLane = state('')
+const checkStatus = state('')
+const bunGapsOnly = state(false)
+const checkItems = @json(repo.clientChecks || [])
+function matchesCheck(idx) {
+  const item = checkItems[idx]
+  if (!item) return true
+  return (!checkQuery() || item.text.includes(checkQuery().trim().toLowerCase()))
+    && (!checkLane() || item.lane === checkLane())
+    && (!checkStatus() || item.status === checkStatus())
+    && (!bunGapsOnly() || item.isBunGap)
+}
+const visibleChecks = derived(() => checkItems.filter(item =>
+  (!checkQuery() || item.text.includes(checkQuery().trim().toLowerCase()))
+  && (!checkLane() || item.lane === checkLane())
+  && (!checkStatus() || item.status === checkStatus())
+  && (!bunGapsOnly() || item.isBunGap)
+).length)
+function toggleBunGaps() {
+  bunGapsOnly.set(!bunGapsOnly())
+}
+function resetCheckFilters() {
+  checkQuery.set('')
+  checkLane.set('')
+  checkStatus.set('')
+  bunGapsOnly.set(false)
+}
+</script>
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ repo.name }} · home-ecosystem</title><meta name="theme-color" content="#111411"><link rel="icon" href="../../favicon.svg"><link rel="stylesheet" href="../../assets/site.css"></head>
 <body class="detail-body">
   <main class="detail-main">
     <header class="topbar"><a class="detail-back" href="../../#repositories">← All integrations</a><a href="{{ repo.sourceUrl }}">Source repository ↗</a></header>
-    <section class="page-heading"><div><div class="eyebrow">CONSUMER EVIDENCE</div><h1>{{ repo.name }}</h1><p>Every recorded check, with its execution lane and immutable provenance.</p></div><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span></section>
+    <section class="page-heading"><div><div class="eyebrow">CONSUMER EVIDENCE</div><h1>{{ repo.name }}</h1><p>Every recorded check, with its execution lane, diagnostic signal, and immutable provenance.</p></div><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span></section>
     @if(repo.isLegacyBaseline)<p class="notice">These measurements come from the pre-transfer zig-js + Home baseline. A fresh Home ecosystem run will supersede them automatically.</p>@elseif(repo.priorHome)<p class="notice">These measurements use a prior Home revision. Open the source run for its exact execution context.</p>@endif
-    <div class="summary-grid detail-stats"><div class="stat"><span class="stat-label">Candidate · Home</span><p>{{ repo.passRateLabel }} · {{ repo.candidate }}</p></div><div class="stat"><span class="stat-label">Reference · Bun</span><p>{{ repo.reference }}</p></div><div class="stat"><span class="stat-label">Native checks</span><p>{{ repo.native }}</p></div></div>
+    <div class="summary-grid detail-stats">
+      <div class="stat"><span class="stat-label">Candidate · Home</span><p>{{ repo.passRateLabel }} · {{ repo.candidate }}</p></div>
+      <div class="stat"><span class="stat-label">Bun Parity</span><p>{{ repo.parityRateLabel }} · {{ repo.homeGaps || 0 }} Home gaps ({{ repo.bunPassed || 0 }} Bun pass)</p></div>
+      <div class="stat"><span class="stat-label">Reference · Bun</span><p>{{ repo.reference }}</p></div>
+      <div class="stat"><span class="stat-label">Native checks</span><p>{{ repo.native }}</p></div>
+    </div>
     @if(repo.source)
     <section class="provenance"><div class="section-heading"><h2>Measurement provenance</h2><a class="small subtle-link" href="./evidence.json">Evidence JSON ↓</a></div><dl>
       <div><dt>Measured</dt><dd>{{ repo.measured }}</dd></div>
@@ -17,12 +52,21 @@
       @if(repo.provenance.zig_js_ref)<div><dt>zig-js archive</dt><dd><a href="https://github.com/zig-utils/zig-js/commit/{{ repo.provenance.zig_js_ref }}"><code>{{ repo.provenance.zig_js_ref }}</code> ↗</a></dd></div>@endif
       <div><dt>Build profile</dt><dd>{{ repo.provenance.build_cpu }} · {{ repo.provenance.build_optimize }} · Zig {{ repo.provenance.zig_version }}</dd></div>
       @else<div><dt>Runtime provenance</dt><dd>No Home runtime provenance recorded. Native or non-executable results do not establish Home JS/TS runtime support.</dd></div>@endif
-      <div><dt>Original evidence</dt><dd><a href="{{ repo.source.url }}">Run #{{ repo.source.run_id }} ↗</a> · <a href="{{ repo.source.artifact_url }}">Report artifact & command logs ↗</a></dd></div>
+      <div><dt>Original evidence</dt><dd><a href="{{ repo.source.url }}">Run #{{ repo.source.run_id }} ↗</a> · <a href="{{ repo.source.artifact_url }}">Report artifact &amp; command logs ↗</a></dd></div>
       <div><dt>Report archive SHA-256</dt><dd class="digest"><code>{{ repo.source.digest }}</code></dd></div>
     </dl></section>
     @else<p class="notice">No measured result is available for this repository. It remains in the selected inventory and does not count as a pass.</p>@endif
-    <section class="section"><div class="section-heading"><h2>Recorded checks <span class="count">{{ repo.checks.length }}</span></h2><span class="small muted">{{ repo.scopes }} scopes inspected</span></div><p class="section-description">Candidate = Home unified runtime · Reference = native Bun · Native = declared native tooling · Setup = checkout/install. Open the report artifact for the full command logs.</p>
-      <div class="table-scroll"><table class="checks-table"><thead><tr><th scope="col">Check</th><th scope="col">Lane</th><th scope="col">Outcome</th><th scope="col">Duration</th></tr></thead><tbody>@foreach(repo.checks as check)<tr><td><strong>{{ check.label }}</strong>@if(check.reason)<p class="check-reason">{{ check.reason }}</p>@endif<span class="check-log">{{ check.log }}</span></td><td><span class="lane {{ check.lane }}">{{ check.lane }}</span></td><td><span class="badge {{ check.status }}">{{ check.statusLabel }}</span></td><td class="mono small">{{ check.secondsLabel }}</td></tr>@endforeach</tbody></table></div>
+    <section class="section"><div class="section-heading"><h2>Recorded checks <span class="count"><span :text="visibleChecks()">{{ repo.checks.length }}</span> / {{ repo.checks.length }}</span></h2><span class="small muted">{{ repo.scopes }} scopes inspected</span></div><p class="section-description">Candidate = Home unified runtime · Reference = native Bun · Native = declared native tooling · Setup = checkout/install. Open the report artifact for the full command logs.</p>
+      @if(repo.checks.length)
+      <div class="toolbar">
+        <label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Filter checks</span><input type="search" x-model="checkQuery" placeholder="Filter checks, reasons or diagnostics…" autocomplete="off"></label>
+        <label><span class="sr-only">Lane</span><select x-model="checkLane"><option value="">All lanes</option>@foreach(repo.checkLanes || [] as lane)<option value="{{ lane }}">{{ lane }}</option>@endforeach</select></label>
+        <label><span class="sr-only">Outcome</span><select x-model="checkStatus"><option value="">All outcomes</option>@foreach(repo.checkStatuses || [] as status)<option value="{{ status }}">{{ status }}</option>@endforeach</select></label>
+        <button type="button" class="toggle-btn" :class="{ active: bunGapsOnly() }" @click="toggleBunGaps()">Bun gaps only</button>
+        <button type="button" class="reset" @click="resetCheckFilters()">Reset</button>
+      </div>
+      @endif
+      <div class="table-scroll"><table class="checks-table"><thead><tr><th scope="col">Check</th><th scope="col">Lane</th><th scope="col">Outcome</th><th scope="col">Duration</th></tr></thead><tbody>@foreach(repo.checks as check)<tr :if="matchesCheck({{ check.idx }})"><td><strong>{{ check.label }}</strong>@if(check.isBunGap)<span class="gap-pill">Bun passes</span>@endif@if(check.failureCategory)<span class="cat-pill">{{ check.failureCategory }}</span>@endif@if(check.reason)<p class="check-reason">{{ check.reason }}</p>@endif@if(check.diagnostic)<p class="check-diagnostic">{{ check.diagnostic }}</p>@endif<span class="check-log">{{ check.log }}</span></td><td><span class="lane {{ check.lane }}">{{ check.lane }}</span></td><td><span class="badge {{ check.status }}">{{ check.statusLabel }}</span></td><td class="mono small">{{ check.secondsLabel }}</td></tr>@endforeach</tbody></table></div>
     </section>
     <footer class="footer"><a href="../../">← Ecosystem overview</a><span>Snapshot refreshed {{ generated }}</span></footer>
   </main>

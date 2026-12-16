@@ -2,17 +2,28 @@
 const query = state('')
 const organization = state('')
 const outcome = state('')
+const gapsOnly = state(false)
 const items = @json(clientRows)
-function matches(name, owner, status) {
+function matches(name, owner, status, hasGaps) {
   return (!query() || name.toLowerCase().includes(query().trim().toLowerCase()))
     && (!organization() || owner === organization())
     && (!outcome() || status === outcome())
+    && (!gapsOnly() || hasGaps)
 }
-const visibleCount = derived(() => items.filter(item => matches(item.name, item.owner, item.status)).length)
+const visibleCount = derived(() => items.filter(item => matches(item.name, item.owner, item.status, item.hasGaps)).length)
+function filterByOrg(org) {
+  organization.set(org)
+  const el = document.getElementById('repositories')
+  if (el) el.scrollIntoView({ behavior: 'smooth' })
+}
+function toggleGapsOnly() {
+  gapsOnly.set(!gapsOnly())
+}
 function resetFilters() {
   query.set('')
   organization.set('')
   outcome.set('')
+  gapsOnly.set(false)
 }
 </script>
 <!DOCTYPE html>
@@ -21,7 +32,7 @@ function resetFilters() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>home-ecosystem · Integration status</title>
-  <meta name="description" content="Measured compatibility across the Home ecosystem. Explore real candidate, reference and native CI outcomes, with immutable runtime evidence.">
+  <meta name="description" content="Measured compatibility across the Home ecosystem. Explore real candidate, reference and native CI outcomes, Bun parity, and ranked blockers.">
   <meta name="theme-color" content="#111411">
   <link rel="icon" type="image/svg+xml" href="./favicon.svg">
   <link rel="stylesheet" href="./assets/site.css">
@@ -33,6 +44,8 @@ function resetFilters() {
     <div class="sidebar-label">WORKSPACE</div>
     <nav aria-label="Main navigation">
       <a class="nav-item active" href="#overview"><span class="nav-icon">◫</span>Overview<span class="nav-dot"></span></a>
+      <a class="nav-item" href="#blockers"><span class="nav-icon">⚑</span>Parity &amp; Blockers</a>
+      <a class="nav-item" href="#organizations"><span class="nav-icon">⊞</span>Organizations<span class="nav-number">{{ orgStats.length }}</span></a>
       <a class="nav-item" href="#repositories"><span class="nav-icon">▤</span>Repositories<span class="nav-number">{{ total }}</span></a>
       <a class="nav-item" href="#methodology"><span class="nav-icon">◎</span>Reading the results</a>
     </nav>
@@ -55,9 +68,9 @@ function resetFilters() {
       </div>
     @endif
     <div class="summary-grid">
-      <div class="stat"><span class="stat-label">Selected repositories</span><strong>{{ total }}</strong><span class="stat-note">Across owned organizations</span></div>
-      <div class="stat"><span class="stat-label">Repository reports</span><strong>{{ measured }}<small> / {{ total }}</small></strong><span class="stat-note">Includes native and coverage-only results</span></div>
+      <div class="stat"><span class="stat-label">Selected repositories</span><strong>{{ total }}</strong><span class="stat-note">{{ measured }} measured across {{ orgStats.length }} orgs</span></div>
       <div class="stat"><span class="stat-label">Candidate pass rate</span><strong>{{ overallPassRate }}%</strong><span class="stat-note">{{ candidatePassed.toLocaleString('en-US') }} / {{ candidateChecks.toLocaleString('en-US') }} checks passing</span></div>
+      <div class="stat"><span class="stat-label">Bun-passing parity</span><strong>{{ parity.parityRateLabel }}</strong><span class="stat-note">{{ parity.bothPassed.toLocaleString('en-US') }} / {{ parity.bunPassed.toLocaleString('en-US') }} Bun-passing · {{ parity.homeGaps.toLocaleString('en-US') }} Home gaps</span></div>
       <div class="stat"><span class="stat-label">Candidate passed</span><strong class="success-text">{{ counts.passed }}<small> repos</small></strong><span class="stat-note">All recorded candidate checks executed</span></div>
     </div>
     <section class="distribution" aria-label="Repository outcome distribution">
@@ -65,14 +78,65 @@ function resetFilters() {
       <div class="legend">@foreach(statuses as group)@if(group.count)<span><i class="dot {{ group.status }}"></i>{{ group.label }} <b>{{ group.count }}</b></span>@endif@endforeach</div>
     </section>
     <section class="section" aria-labelledby="priority-heading">
-      <div class="section-heading"><h2 id="priority-heading">Priority integrations</h2><span class="small muted">Stacks, STX & Pantry first</span></div>
+      <div class="section-heading"><h2 id="priority-heading">Priority integrations</h2><span class="small muted">Stacks, STX &amp; Pantry first</span></div>
       <div class="priority-grid">
         @foreach(priorities as repo)
         <a class="priority-card" href="{{ repo.href }}">
           <div class="card-top"><span class="repo-symbol {{ repo.owner }}">{{ repo.shortName.slice(0, 1).toUpperCase() }}</span><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span><span class="card-arrow">↗</span></div>
           <h3>{{ repo.name }}</h3><p class="priority-summary">{{ repo.passRateLabel }} · {{ repo.candidate }}</p>
-          <div class="card-footer"><span>{{ repo.scopes }} scopes inspected</span><span>home <code>{{ repo.homeSha }}</code></span></div>
+          <div class="card-footer"><span>{{ repo.scopes }} scopes · {{ repo.homeGaps }} Bun gaps</span><span>home <code>{{ repo.homeSha }}</code></span></div>
         </a>
+        @endforeach
+      </div>
+    </section>
+    @if(blockers.length || parity.bunPassed)
+    <section class="section" id="blockers" aria-labelledby="blockers-heading">
+      <div class="section-heading"><h2 id="blockers-heading">Bun parity &amp; top ecosystem blockers</h2><span class="small muted">Separating true Home gaps from upstream failures</span></div>
+      <div class="analytics-grid">
+        <div class="panel-card">
+          <h3>Reference Bun parity breakdown</h3>
+          <p class="section-description">Matched scripts executed on both Home and native Bun ({{ parity.matchedChecks.toLocaleString('en-US') }} checks).</p>
+          <dl class="parity-metrics">
+            <div><dt>Both pass (parity)</dt><dd class="success-text mono">{{ parity.bothPassed.toLocaleString('en-US') }} ({{ parity.parityRateLabel }})</dd></div>
+            <div><dt>True Home gaps (Bun passes, Home fails)</dt><dd class="danger-text mono">{{ parity.homeGapFailed.toLocaleString('en-US') }}</dd></div>
+            <div><dt>True Home gaps (Bun passes, Home unsupported)</dt><dd class="cyan-text mono">{{ parity.homeGapUnsupported.toLocaleString('en-US') }}</dd></div>
+            <div><dt>Both fail (upstream / environment)</dt><dd class="muted mono">{{ parity.bothFailed.toLocaleString('en-US') }}</dd></div>
+          </dl>
+          @if(parity.topGapRepos.length)
+          <div class="gap-repos-label">HIGHEST HOME COMPATIBILITY GAP REPOS</div>
+          <div class="gap-repo-list">
+            @foreach(parity.topGapRepos as item)
+            <a class="gap-repo-chip" href="{{ item.href }}"><span>{{ item.name }}</span><span class="mono">{{ item.homeGaps }} gaps</span></a>
+            @endforeach
+          </div>
+          @endif
+        </div>
+        <div class="panel-card">
+          <h3>Top blocker categories</h3>
+          <p class="section-description">Non-passing candidate checks grouped by root cause. Bun-passing gaps indicate highest-leverage fixes.</p>
+          <div class="blocker-list">
+            @foreach(blockers as item)
+            <div class="blocker-row">
+              <div class="blocker-top">
+                <span class="blocker-label">{{ item.label }}</span>
+                <span class="mono small muted">{{ item.checks.toLocaleString('en-US') }} checks · {{ item.repos }} repos@if(item.bunPassingChecks) · <b class="accent">{{ item.bunPassingChecks.toLocaleString('en-US') }} Bun gaps</b>@endif</span>
+              </div>
+              <div class="blocker-bar"><span style="width: {{ item.widthPct }}%"></span></div>
+            </div>
+            @endforeach
+          </div>
+        </div>
+      </div>
+    </section>
+    @endif
+    <section class="section" id="organizations" aria-labelledby="orgs-heading">
+      <div class="section-heading"><h2 id="orgs-heading">By organization</h2><span class="small muted">Click an organization to filter repositories</span></div>
+      <div class="org-grid">
+        @foreach(orgStats as org)
+        <button type="button" class="org-card" @click="filterByOrg('{{ org.owner }}')">
+          <div class="org-top"><strong>{{ org.owner }}</strong><span class="mono small muted">{{ org.repos }} repos</span></div>
+          <div class="org-meta"><span class="mono">Pass {{ org.passRateLabel }}</span><span class="mono">Parity {{ org.parityLabel }}</span><span class="mono muted">{{ org.homeGaps }} gaps</span></div>
+        </button>
         @endforeach
       </div>
     </section>
@@ -93,14 +157,16 @@ function resetFilters() {
         <label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search repositories</span><input type="search" x-model="query" placeholder="Search repositories…" autocomplete="off"></label>
         <label><span class="sr-only">Organization</span><select x-model="organization"><option value="">All organizations</option>@foreach(owners as owner)<option value="{{ owner }}">{{ owner }}</option>@endforeach</select></label>
         <label><span class="sr-only">Candidate outcome</span><select x-model="outcome"><option value="">All outcomes</option>@foreach(statuses as group)<option value="{{ group.status }}">{{ group.label }} ({{ group.count }})</option>@endforeach</select></label>
+        <button type="button" class="toggle-btn" :class="{ active: gapsOnly() }" @click="toggleGapsOnly()">Bun gaps only</button>
         <button type="button" class="reset" @click="resetFilters()">Reset</button>
       </div>
-      <div class="table-scroll"><table class="repo-table"><thead><tr><th scope="col">Repository</th><th scope="col">Home outcome</th><th scope="col">Pass %</th><th scope="col">Candidate checks</th><th scope="col">Reference Bun</th><th scope="col">Measured Home</th><th scope="col"><span class="sr-only">Details</span></th></tr></thead><tbody>
+      <div class="table-scroll"><table class="repo-table"><thead><tr><th scope="col">Repository</th><th scope="col">Home outcome</th><th scope="col">Pass %</th><th scope="col">Bun parity</th><th scope="col">Candidate checks</th><th scope="col">Reference Bun</th><th scope="col">Measured Home</th><th scope="col"><span class="sr-only">Details</span></th></tr></thead><tbody>
       @foreach(rows as repo)
-        <tr :if="matches('{{ repo.name }}', '{{ repo.owner }}', '{{ repo.status }}')">
+        <tr :if="matches('{{ repo.name }}', '{{ repo.owner }}', '{{ repo.status }}', {{ repo.hasGaps ? 'true' : 'false' }})">
           <td><a class="repo-name" href="{{ repo.href }}">{{ repo.shortName }}</a><span class="repo-owner">{{ repo.owner }} <span>· {{ repo.language }}</span></span></td>
           <td><span class="badge {{ repo.status }}"><i></i>{{ repo.label }}</span></td>
           <td class="mono small">{{ repo.passRateLabel }}</td>
+          <td class="mono small">{{ repo.parityRateLabel }}@if(repo.homeGaps)<span class="evidence-age">{{ repo.homeGaps }} gaps</span>@endif</td>
           <td class="check-cell">{{ repo.candidate }}@if(repo.hasNative)<span class="native-summary">Native Zig: {{ repo.native }}</span>@endif</td><td class="check-cell reference-cell">{{ repo.reference }}</td>
           <td><code>{{ repo.homeSha }}</code><span class="evidence-age">@if(repo.isLegacyBaseline)Pre-transfer baseline@elseif(repo.priorHome)Prior Home snapshot@else{{ repo.measured }}@endif</span></td>
           <td><a class="row-link" href="{{ repo.href }}" aria-label="Inspect {{ repo.name }}">↗</a></td>
@@ -108,7 +174,7 @@ function resetFilters() {
       @endforeach
       </tbody></table></div>
       <div class="empty-state" :if="visibleCount() === 0"><strong>No matching repositories</strong><p>Try another name, organization or outcome.</p><button class="reset" type="button" @click="resetFilters()">Clear filters</button></div>
-      <div class="table-footer"><span><span :text="visibleCount()">{{ total }}</span> of {{ total }} repositories</span><span>Open a repository for every check & its provenance ↗</span></div>
+      <div class="table-footer"><span><span :text="visibleCount()">{{ total }}</span> of {{ total }} repositories</span><span>Open a repository for every check &amp; its provenance ↗</span></div>
     </section>
     <section class="methodology" id="methodology">
       <div><div class="eyebrow">READING THE SIGNAL</div><h2>A pass has to mean something.</h2><p>Results describe the recorded consumer revision and Home build, not a blanket compatibility promise. New runs may still be queued while earlier evidence is displayed.</p></div>
