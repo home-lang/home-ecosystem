@@ -197,6 +197,68 @@ def merge_report(records, report, inventory, source):
             records[name] = compact
 
 
+def load_history(path=None):
+    target = path or (ROOT / "site/data/history.json")
+    if not target.is_file():
+        return []
+    try:
+        raw = json.loads(target.read_text())
+        return list(raw.get("points", [])) if isinstance(raw, dict) else []
+    except (OSError, ValueError):
+        return []
+
+
+def append_history_point(points, report, inventory, source):
+    """Append a verified full-fleet measurement point, deduplicated by (run_id, home_sha)."""
+    if inventory.get("focus") or source.get("partial"):
+        return points
+    home_sha = report.get("home_sha") or report.get("engine_sha") or ""
+    run_id = source.get("run_id") or 0
+    if not SHA.fullmatch(home_sha):
+        return points
+    if any(p.get("run_id") == run_id and p.get("home_sha") == home_sha for p in points):
+        return points
+    passed = failed = unsupported = timed_out = 0
+    for rec in report.get("results", []):
+        for check in rec.get("checks", []):
+            if check.get("lane") != "candidate":
+                continue
+            st = check.get("status")
+            if st == "passed":
+                passed += 1
+            elif st == "failed":
+                failed += 1
+            elif st == "unsupported":
+                unsupported += 1
+            elif st == "timed-out":
+                timed_out += 1
+    total = passed + failed + unsupported + timed_out
+    if not total:
+        return points
+    ts = source.get("measured_at") or source.get("run_created_at") or ""
+    point = {
+        "date": ts[:10],
+        "timestamp": ts,
+        "run_id": run_id,
+        "home_sha": home_sha,
+        "selected_repos": len(inventory.get("selected", [])),
+        "reported_repos": len(report.get("results", [])),
+        "candidate_passed": passed,
+        "candidate_failed": failed,
+        "candidate_unsupported": unsupported,
+        "candidate_timed_out": timed_out,
+        "candidate_total": total,
+        "pass_rate": round(passed / total * 100, 1),
+        "evidence": source.get("url", ""),
+        "legacy": False,
+    }
+    if source.get("release_tag"):
+        point["release_tag"] = source["release_tag"]
+    updated = [*points, point]
+    updated.sort(key=lambda x: (x.get("timestamp", ""), x.get("run_id", 0)))
+    return updated
+
+
 def collect(bootstrap):
     data = json.loads(json.dumps(bootstrap))
     data["generated_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -207,6 +269,7 @@ def collect(bootstrap):
         record["lanes"] = {lane: lane_counts(record["checks"], lane)
                            for lane in sorted({c.get("lane", "unknown") for c in record["checks"]})}
     live, inventories = {}, []
+    history = load_history()
     for repo in REPOS:
         try:
             runs = api(f"repos/{repo}/actions/workflows/ecosystem.yml/runs?per_page=8")["workflow_runs"]
@@ -277,6 +340,7 @@ def collect(bootstrap):
                             source.update({"partial": True, "inventory_artifact_id": inventory_artifact["id"],
                                            "inventory_digest": inventory_artifact["digest"]})
                         merge_report(records, report, inventory, source)
+                        history = append_history_point(history, report, inventory, source)
                     if not inventory.get("focus"):
                         inventories.append((run["created_at"], inventory))
                 except REFRESH_ERRORS as error:
@@ -289,6 +353,7 @@ def collect(bootstrap):
         data["inventory"] = max(inventories, key=lambda x: x[0])[1]
     data["records"] = sorted(records.values(), key=lambda r: r["name"])
     data["analysis"] = analyze.analyze_records(data["records"])
+    data["history"] = history
     return data
 
 
@@ -301,6 +366,7 @@ def main():
     if args.offline:
         data = json.loads(json.dumps(bootstrap))
         data["analysis"] = analyze.analyze_records(data.get("records", []))
+        data["history"] = load_history()
     else:
         data = collect(bootstrap)
     args.output.parent.mkdir(parents=True, exist_ok=True)

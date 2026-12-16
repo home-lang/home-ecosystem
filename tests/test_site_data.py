@@ -167,6 +167,27 @@ class DashboardEvidenceTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 site.merge_report(records, {**report, 'results': [invalid]}, inventory, {'measured_at': '2026-11-10'})
 
+    def test_append_history_point_deduplicates_and_skips_focused_or_partial_runs(self):
+        inv = {'selected': [{'full_name': 'stacksjs/stacks', 'sha': 'a' * 40}]}
+        report = {'home_sha': 'b' * 40, 'results': [{
+            'repository': 'stacksjs/stacks',
+            'checks': [
+                {'lane': 'candidate', 'status': 'passed'},
+                {'lane': 'candidate', 'status': 'failed'},
+                {'lane': 'reference', 'status': 'passed'},
+            ],
+        }]}
+        src = {'run_id': 99, 'measured_at': '2026-12-16T10:00:00Z', 'url': 'https://example.invalid/99'}
+        # Focused and partial runs never pollute full-fleet history.
+        self.assertEqual(site.append_history_point([], report, {**inv, 'focus': ['stacksjs/stacks']}, src), [])
+        self.assertEqual(site.append_history_point([], report, inv, {**src, 'partial': True}), [])
+        pts = site.append_history_point([], report, inv, src)
+        self.assertEqual(len(pts), 1)
+        self.assertEqual(pts[0]['pass_rate'], 50.0)
+        self.assertEqual(pts[0]['candidate_total'], 2)
+        # Re-adding the same (run_id, home_sha) is a no-op.
+        self.assertEqual(len(site.append_history_point(pts, report, inv, src)), 1)
+
 
 if __name__ == '__main__':
     unittest.main()

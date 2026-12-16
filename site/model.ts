@@ -220,9 +220,64 @@ export function makeModel(snapshot: any) {
     }
   }).sort((a: any, b: any) => b.repos - a.repos || a.owner.localeCompare(b.owner))
 
+  const rawHistory: any[] = Array.isArray(snapshot.history) ? snapshot.history : []
+  const trendW = 640
+  const trendH = 160
+  const padX = 36
+  const padTop = 18
+  const padBottom = 26
+  const plotW = trendW - padX * 2
+  const plotH = trendH - padTop - padBottom
+  const maxRateRaw = rawHistory.reduce((m, p) => Math.max(m, Number(p.pass_rate) || 0), 0)
+  const yMax = Math.min(100, Math.max(25, Math.ceil((maxRateRaw + 4) / 10) * 10))
+  const trendPoints = rawHistory.map((p, idx) => {
+    const x = rawHistory.length > 1
+      ? Math.round((padX + (idx / (rawHistory.length - 1)) * plotW) * 10) / 10
+      : Math.round((padX + plotW / 2) * 10) / 10
+    const rate = Number(p.pass_rate) || 0
+    const y = Math.round((padTop + plotH - (rate / yMax) * plotH) * 10) / 10
+    return {
+      ...p,
+      x,
+      y,
+      shortSha: (p.home_sha || '').slice(0, 8),
+      commitUrl: p.home_sha ? `https://github.com/home-lang/home/commit/${p.home_sha}` : '',
+      rateLabel: `${rate.toFixed(1)}%`,
+      tooltip: `${p.date || ''} · home ${(p.home_sha || '').slice(0, 8)} · ${(p.candidate_passed || 0).toLocaleString('en-US')}/${(p.candidate_total || 0).toLocaleString('en-US')} (${rate.toFixed(1)}%)`,
+    }
+  })
+  const polyline = trendPoints.map(p => `${p.x},${p.y}`).join(' ')
+  const areaPoints = trendPoints.length > 1
+    ? `${trendPoints[0].x},${padTop + plotH} ${polyline} ${trendPoints[trendPoints.length - 1].x},${padTop + plotH}`
+    : ''
+  const yTicks = [0, Math.round(yMax / 2), yMax].map(val => ({
+    label: `${val}%`,
+    y: Math.round((padTop + plotH - (val / yMax) * plotH) * 10) / 10,
+  }))
+  const firstRate = trendPoints.length ? Number(trendPoints[0].pass_rate) || 0 : 0
+  const lastRate = trendPoints.length ? Number(trendPoints[trendPoints.length - 1].pass_rate) || 0 : 0
+  const delta = Math.round((lastRate - firstRate) * 10) / 10
+  const trend = {
+    hasData: trendPoints.length >= 2,
+    width: trendW,
+    height: trendH,
+    padX,
+    plotRight: trendW - padX,
+    points: trendPoints,
+    recentPoints: trendPoints.slice(-6).reverse(),
+    polyline,
+    areaPoints,
+    yTicks,
+    firstLabel: `${firstRate.toFixed(1)}%`,
+    latestLabel: `${lastRate.toFixed(1)}%`,
+    peakLabel: `${maxRateRaw.toFixed(1)}%`,
+    deltaLabel: `${delta >= 0 ? '+' : ''}${delta.toFixed(1)} pp`,
+    deltaPositive: delta >= 0,
+  }
+
   return {
     rows, counts, measured, candidateChecks, candidatePassed, overallPassRate, total: rows.length,
-    parity, blockers, orgStats,
+    parity, blockers, orgStats, trend,
     owners,
     priorities: rows.filter((r: any) => priority.includes(r.name)),
     statuses: ['failed', 'unsupported', 'not-run', 'blocked', 'passed', 'native-only', 'not-applicable', 'unknown']

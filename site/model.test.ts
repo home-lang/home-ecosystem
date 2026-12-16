@@ -31,6 +31,20 @@ test('every selected consumer remains visible, with unknown evidence and separat
   expect(model.parity.parityRateLabel).toBe('50%')
   expect(model.rows[1].hasGaps).toBe(true)
   expect(model.orgStats.length).toBe(2)
+  expect(model.trend.hasData).toBe(false)
+
+  const withHistory = makeModel({
+    generated_at: '2026-12-16T20:00:00Z', warnings: [], live: {},
+    inventory: { selected: [{ full_name: 'stacksjs/stacks' }], excluded_owners: ['meemalabs'] },
+    records: [],
+    history: [
+      { date: '2026-11-09', home_sha: 'a'.repeat(40), candidate_passed: 909, candidate_total: 8751, pass_rate: 10.4 },
+      { date: '2026-11-16', home_sha: 'b'.repeat(40), candidate_passed: 1371, candidate_total: 9158, pass_rate: 15.0 },
+    ],
+  })
+  expect(withHistory.trend.hasData).toBe(true)
+  expect(withHistory.trend.deltaLabel).toBe('+4.6 pp')
+  expect(withHistory.trend.points.length).toBe(2)
 })
 
 test('STX escapes untrusted check output and diagnostics instead of executing report content', async () => {

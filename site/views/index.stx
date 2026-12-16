@@ -77,6 +77,37 @@ function resetFilters() {
       <div class="distribution-bar">@foreach(statuses as group)@if(group.count)<span class="segment {{ group.status }}" style="width: {{ group.count / total * 100 }}%" title="{{ group.label }}: {{ group.count }}"></span>@endif@endforeach</div>
       <div class="legend">@foreach(statuses as group)@if(group.count)<span><i class="dot {{ group.status }}"></i>{{ group.label }} <b>{{ group.count }}</b></span>@endif@endforeach</div>
     </section>
+    @if(trend.hasData)
+    <section class="section" id="trend" aria-labelledby="trend-heading">
+      <div class="section-heading">
+        <h2 id="trend-heading">Compatibility trend across Home revisions</h2>
+        <span class="small mono muted">{{ trend.firstLabel }} → {{ trend.latestLabel }} (<b class="{{ trend.deltaPositive ? 'success-text' : 'danger-text' }}">{{ trend.deltaLabel }}</b> · peak {{ trend.peakLabel }})</span>
+      </div>
+      <div class="panel-card trend-card">
+        <svg class="trend-svg" viewBox="0 0 {{ trend.width }} {{ trend.height }}" role="img" aria-label="Candidate check pass rate trend across Home commits">
+          @foreach(trend.yTicks as tick)
+          <line x1="{{ trend.padX }}" y1="{{ tick.y }}" x2="{{ trend.plotRight }}" y2="{{ tick.y }}" class="trend-grid"/>
+          <text x="4" y="{{ tick.y + 3 }}" class="trend-axis">{{ tick.label }}</text>
+          @endforeach
+          <polygon points="{{ trend.areaPoints }}" class="trend-area"/>
+          <polyline points="{{ trend.polyline }}" class="trend-line"/>
+          @foreach(trend.points as pt)
+          <circle cx="{{ pt.x }}" cy="{{ pt.y }}" r="3.5" class="trend-dot"><title>{{ pt.tooltip }}</title></circle>
+          @endforeach
+        </svg>
+        <div class="trend-strip">
+          @foreach(trend.recentPoints as pt)
+          <a class="trend-pill" href="{{ pt.commitUrl }}">
+            <span class="mono">{{ pt.date }}</span>
+            <code>{{ pt.shortSha }}</code>
+            <strong class="mono accent">{{ pt.rateLabel }}</strong>
+            <span class="mono muted">{{ pt.candidate_passed.toLocaleString('en-US') }}/{{ pt.candidate_total.toLocaleString('en-US') }}</span>
+          </a>
+          @endforeach
+        </div>
+      </div>
+    </section>
+    @endif
     <section class="section" aria-labelledby="priority-heading">
       <div class="section-heading"><h2 id="priority-heading">Priority integrations</h2><span class="small muted">Stacks, STX &amp; Pantry first</span></div>
       <div class="priority-grid">
