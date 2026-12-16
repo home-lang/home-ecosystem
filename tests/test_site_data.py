@@ -64,6 +64,9 @@ class DashboardEvidenceTests(unittest.TestCase):
         self.assertEqual(records['pantry-pm/pantry']['home_sha'], 'd' * 40)
         self.assertEqual(data['live']['home-lang/home']['status'], 'in_progress')
         self.assertEqual(data['warnings'], [])
+        self.assertIn('analysis', data)
+        self.assertIn('parity', data['analysis'])
+        self.assertIn('taxonomy', data['analysis'])
 
         def unavailable_run(path, binary=False):
             if '/runs/2/artifacts?' in path:

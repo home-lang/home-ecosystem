@@ -5,6 +5,8 @@ from collections import defaultdict
 import json
 from pathlib import Path
 
+import analyze
+
 ROOT = Path(__file__).resolve().parents[1]
 START_MARKER = "<!-- ECOSYSTEM_STATUS:START -->"
 END_MARKER = "<!-- ECOSYSTEM_STATUS:END -->"
@@ -138,6 +140,9 @@ def render_section(snapshot, priorities=DEFAULT_PRIORITIES):
     records = {r["name"]: r for r in snapshot.get("records", [])}
     rows = [classify_row(item, records.get(item["full_name"])) for item in inventory["selected"]]
     rows.sort(key=lambda r: r["name"].lower())
+    analysis = snapshot.get("analysis") or analyze.analyze_records(snapshot.get("records", []))
+    parity = analysis.get("parity") or {}
+    taxonomy = analysis.get("taxonomy") or {}
 
     total_repos = len(rows)
     measured_repos = sum(1 for r in rows if r["measured"])
@@ -196,6 +201,14 @@ def render_section(snapshot, priorities=DEFAULT_PRIORITIES):
         f"| Tracked repositories | **{total_repos}** |",
         f"| Measured repositories | **{measured_repos} / {total_repos}** |",
         f"| Candidate JS/TS check pass rate (Home) | **{overall_pct}** ({total_cand_passed:,} / {total_cand:,} checks) |",
+    ]
+    if parity.get("bun_passed"):
+        lines.append(
+            f"| Bun-passing parity (Home vs Reference Bun) | **{parity['parity_rate']:.1f}%** "
+            f"({parity['both_passed']:,} / {parity['bun_passed']:,} Bun-passing checks; "
+            f"{parity['home_gaps']:,} Home gaps, {parity['both_failed']:,} upstream-broken) |"
+        )
+    lines += [
         f"| ✅ Fully passing | {buckets['passed']} |",
         f"| 🟡 Partially working | {buckets['partial']} |",
         f"| ❌ Failing | {buckets['failed']} |",
@@ -247,6 +260,20 @@ def render_section(snapshot, priorities=DEFAULT_PRIORITIES):
             f"| [{_safe(owner)}](https://github.com/{owner}) | {len(group)} | "
             f"{o_passed} | {o_partial} | {o_gaps} | {o_other} | {pct} |"
         )
+
+    categories = taxonomy.get("categories") or []
+    if categories:
+        lines += [
+            "",
+            "### Top Ecosystem Blockers",
+            "",
+            "| Category | Candidate Checks | Affected Repos | Bun-Passing Gaps |",
+            "| --- | ---: | ---: | ---: |",
+        ]
+        for cat in categories[:8]:
+            lines.append(
+                f"| {_safe(cat['label'])} | {cat['checks']:,} | {cat['repos']} | {cat['bun_passing_checks']:,} |"
+            )
 
     lines += [
         "",

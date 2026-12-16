@@ -99,6 +99,20 @@ class ReadmeCompatibilityTableTests(unittest.TestCase):
         # Wall-clock snapshot.generated_at must not cause churn when measurements are unchanged.
         self.assertEqual(s1, s2)
 
+    def test_renders_parity_and_top_blockers_when_check_evidence_present(self):
+        snap = self.sample_snapshot(legacy=False)
+        snap["records"][0]["checks"] = [
+            {"label": ".: build", "lane": "candidate", "status": "passed", "home_invocations": 1},
+            {"label": ".: build", "lane": "reference", "status": "passed"},
+            {"label": ".: test", "lane": "candidate", "status": "failed", "diagnostic": "Cannot find module 'node:http2'"},
+            {"label": ".: test", "lane": "reference", "status": "passed"},
+        ]
+        section = ur.render_section(snap)
+        self.assertIn("Bun-passing parity (Home vs Reference Bun)", section)
+        self.assertIn("**50.0%** (1 / 2 Bun-passing checks; 1 Home gaps", section)
+        self.assertIn("### Top Ecosystem Blockers", section)
+        self.assertIn("Missing Home/Node/Bun API", section)
+
     def test_update_readme_replaces_only_marker_block(self):
         template = f"# Title\n\n{ur.START_MARKER}\nold\n{ur.END_MARKER}\n\n## Footer\n"
         updated = ur.update_readme_text(template, "NEW CONTENT\n")

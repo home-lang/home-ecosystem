@@ -7,6 +7,8 @@ import os
 from pathlib import Path
 import sys
 
+import analyze
+
 
 def summarize(inventory, directory, home_sha, release_tag=""):
     records, missing, mismatched = [], [], []
@@ -28,6 +30,7 @@ def summarize(inventory, directory, home_sha, release_tag=""):
     statuses = Counter(check["status"] for record in records for check in record["checks"])
     failing = [record["repository"] for record in records
                if any(check["status"] not in ("passed", "not-applicable") for check in record["checks"])]
+    analysis = analyze.analyze_records(records)
     report = {
         "home_sha": home_sha,
         "engine_sha": home_sha,
@@ -37,6 +40,8 @@ def summarize(inventory, directory, home_sha, release_tag=""):
         "mismatched": mismatched,
         "failing_repositories": failing,
         "check_statuses": dict(statuses),
+        "parity": analysis["parity"],
+        "taxonomy": analysis["taxonomy"],
         "results": records,
         "success": bool(expected) and not missing and not mismatched and not failing,
     }
@@ -82,6 +87,31 @@ def markdown(report, inventory):
     for key in ("missing", "mismatched"):
         if report[key]:
             lines += ["", f"**{key.title()} results:** " + ", ".join(report[key])]
+    parity = report.get("parity") or {}
+    if parity.get("bun_passed"):
+        lines += [
+            "",
+            "## Bun-vs-Home Reference Parity",
+            "",
+            f"- Matched checks: **{parity['matched_checks']:,}** · Reference Bun passing: **{parity['bun_passed']:,}**",
+            f"- Passing on both Home & Bun: **{parity['both_passed']:,}** (**{parity['parity_rate']:.1f}%** parity)",
+            f"- True Home compatibility gaps: **{parity['home_gaps']:,}** "
+            f"({parity['home_gap_failed']:,} failing, {parity['home_gap_unsupported']:,} unsupported) · "
+            f"Both failing (upstream): **{parity['both_failed']:,}**",
+        ]
+    taxonomy = report.get("taxonomy") or {}
+    if taxonomy.get("categories"):
+        lines += [
+            "",
+            "## Top Failure & Unsupported Categories",
+            "",
+            "| Category | Checks | Repos | Bun-Passing Gaps |",
+            "| --- | ---: | ---: | ---: |",
+        ]
+        for item in taxonomy["categories"][:10]:
+            lines.append(
+                f"| {safe(item['label'])} | {item['checks']:,} | {item['repos']} | {item['bun_passing_checks']:,} |"
+            )
     failures = [(r["repository"], c) for r in report["results"] for c in r["checks"]
                 if c["status"] not in ("passed", "not-applicable")]
     if failures:

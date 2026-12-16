@@ -12,6 +12,7 @@ import subprocess
 import sys
 import time
 
+import analyze
 from discover import REPOSITORY, ROOT, SHA
 
 SCRIPT_NAMES = ("build", "test", "smoke", "typecheck")
@@ -341,6 +342,19 @@ def run_repository(repo, args, config, result=None):
             record.update(status="unsupported", reason="; ".join(sorted(set(unsupported))))
         elif requires_engine and record["status"] == "passed" and not record["engine_invocations"]:
             record.update(status="unsupported", reason="Command exited zero without executing JavaScript on Home")
+        if record["status"] not in ("passed", "not-applicable"):
+            if record.get("log") and (out / record["log"]).is_file():
+                try:
+                    raw_log = (out / record["log"]).read_bytes()[:262144].decode("utf-8", errors="replace")
+                    diagnostic = analyze.extract_diagnostic(raw_log)
+                    if diagnostic:
+                        record["diagnostic"] = diagnostic
+                except OSError:
+                    pass
+            if lane == "candidate":
+                classified = analyze.classify_check(record)
+                record["failure_category"] = classified["category"]
+                record["failure_signature"] = classified["signature"]
         result["checks"].append(record)
         print(f"{name}: {lane}: {label}: {record['status']}", flush=True)
         return record["status"] == "passed"

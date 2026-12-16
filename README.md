@@ -27,6 +27,7 @@ Every **Home version release** (`v*` tag push) and manual dispatch runs the pinn
 | Tracked repositories | **245** |
 | Measured repositories | **204 / 245** |
 | Candidate JS/TS check pass rate (Home) | **10.4%** (909 / 8,751 checks) |
+| Bun-passing parity (Home vs Reference Bun) | **10.4%** (168 / 1,623 Bun-passing checks; 1,455 Home gaps, 2,114 upstream-broken) |
 | ✅ Fully passing | 0 |
 | 🟡 Partially working | 122 |
 | ❌ Failing | 49 |
@@ -62,6 +63,19 @@ Every **Home version release** (`v*` tag push) and manual dispatch runs the pinn
 | [pantry-pm](https://github.com/pantry-pm) | 1 | 0 | 1 | 0 | 0 | 8% (3/36) |
 | [pickier](https://github.com/pickier) | 1 | 0 | 1 | 0 | 0 | 5% (1/19) |
 | [theopenfarm](https://github.com/theopenfarm) | 1 | 0 | 1 | 0 | 0 | 7% (2/29) |
+
+### Top Ecosystem Blockers
+
+| Category | Candidate Checks | Affected Repos | Bun-Passing Gaps |
+| --- | ---: | ---: | ---: |
+| Missing build output (dist/) | 2,805 | 146 | 0 |
+| Package build failed (see log) | 1,467 | 159 | 740 |
+| Module init failed (see log) | 1,419 | 111 | 0 |
+| Unsupported test runner or flag | 949 | 151 | 551 |
+| Missing tool or package binary | 452 | 57 | 18 |
+| Memory limit exceeded (RSS) | 351 | 50 | 54 |
+| TypeScript typecheck error | 193 | 47 | 13 |
+| Test suite failed (see log) | 109 | 45 | 29 |
 
 ### All Tracked Repositories (245)
 

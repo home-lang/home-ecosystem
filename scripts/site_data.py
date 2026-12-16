@@ -19,6 +19,8 @@ import urllib.error
 import urllib.request
 import zipfile
 
+import analyze
+
 ROOT = Path(__file__).resolve().parents[1]
 REPOS = ("home-lang/home", "home-lang/home-ecosystem")
 NAME = re.compile(r"^[\w.-]+/[\w.-]+$")
@@ -80,7 +82,9 @@ def compact_record(record, source, expected):
         "provenance": provenance, "source": source, "status": outcome(checks),
         "scopes": len(record.get("scopes", [])),
         "lanes": {lane: lane_counts(checks, lane) for lane in sorted({c.get("lane", "unknown") for c in checks})},
-        "checks": [{k: c[k] for k in ("label", "lane", "status", "reason", "log", "seconds", "engine_invocations", "home_invocations") if k in c}
+        "checks": [{k: c[k] for k in ("label", "lane", "status", "reason", "diagnostic",
+                                      "failure_category", "failure_signature", "log", "seconds",
+                                      "engine_invocations", "home_invocations") if k in c}
                    for c in checks],
     }
 
@@ -284,6 +288,7 @@ def collect(bootstrap):
     if inventories:
         data["inventory"] = max(inventories, key=lambda x: x[0])[1]
     data["records"] = sorted(records.values(), key=lambda r: r["name"])
+    data["analysis"] = analyze.analyze_records(data["records"])
     return data
 
 
@@ -293,7 +298,11 @@ def main():
     parser.add_argument("--offline", action="store_true")
     args = parser.parse_args()
     bootstrap = json.loads((ROOT / "site/data/bootstrap.json").read_text())
-    data = bootstrap if args.offline else collect(bootstrap)
+    if args.offline:
+        data = json.loads(json.dumps(bootstrap))
+        data["analysis"] = analyze.analyze_records(data.get("records", []))
+    else:
+        data = collect(bootstrap)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(data, separators=(",", ":")) + "\n")
     print(f"Dashboard: {len(data['inventory']['selected'])} selected, {len(data['records'])} measured, {len(data.get('warnings', []))} refresh warnings")
