@@ -203,6 +203,13 @@ def classify_check(check):
             "signature": "SyntaxError: " + normalize_text(msg, 70),
         }
 
+    if "cannot emit module" in combined.lower():
+        return {
+            "category": "syntax-parse",
+            "label": CATEGORY_LABELS["syntax-parse"],
+            "signature": "emitter:cannot-emit-module",
+        }
+
     ts_match = TS_ERROR_RE.search(combined)
     if ts_match:
         return {
@@ -217,6 +224,14 @@ def classify_check(check):
             "category": "missing-host-api",
             "label": CATEGORY_LABELS["missing-host-api"],
             "signature": f"missing-api:{bun_api.group(1)}",
+        }
+
+    if "is not implemented" in combined.lower():
+        primary = diagnostic or reason
+        return {
+            "category": "missing-host-api",
+            "label": CATEGORY_LABELS["missing-host-api"],
+            "signature": "not-implemented:" + normalize_text(primary.split("Error:", 1)[-1], 64),
         }
 
     js_err = JS_ERROR_RE.search(combined)
@@ -530,6 +545,26 @@ def _load_records(path):
     raise ValueError(f"Unrecognized ecosystem JSON structure in {path}")
 
 
+def merge_record_sets(record_lists, require_same_home_sha=True):
+    """Merge multiple record lists into a single per-repository map."""
+    merged = {}
+    home_shas = set()
+    for records in record_lists:
+        for record in records:
+            name = _record_name(record)
+            if not name:
+                continue
+            sha = record.get("home_sha") or record.get("engine_sha")
+            if sha:
+                home_shas.add(sha)
+            merged[name] = record
+    if require_same_home_sha and len(home_shas) > 1:
+        raise ValueError(
+            "Cannot merge runs from different Home revisions: " + ", ".join(sorted(home_shas))
+        )
+    return [merged[name] for name in sorted(merged, key=str.lower)]
+
+
 def format_analysis_markdown(analysis):
     parity = analysis["parity"]
     taxonomy = analysis["taxonomy"]
@@ -590,17 +625,38 @@ def format_diff_markdown(diff):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", type=Path, help="Snapshot, bootstrap, or report.json to analyze")
+    parser.add_argument("--merge", nargs="+", type=Path, metavar="FILE",
+                        help="Merge multiple report.json/snapshot.json files from the same Home revision")
     parser.add_argument("--diff", nargs=2, type=Path, metavar=("BEFORE", "AFTER"), help="Diff two snapshots or reports")
+    parser.add_argument("--diff-baseline", type=Path, help="Optional baseline snapshot to diff merged/snapshot records against")
     parser.add_argument("--json", action="store_true", dest="as_json", help="Emit JSON instead of Markdown")
     args = parser.parse_args()
     if args.diff:
         result = diff_runs(_load_records(args.diff[0]), _load_records(args.diff[1]))
         print(json.dumps(result, indent=2) if args.as_json else format_diff_markdown(result))
-    elif args.snapshot:
-        result = analyze_records(_load_records(args.snapshot))
-        print(json.dumps(result, indent=2) if args.as_json else format_analysis_markdown(result))
+    elif args.merge or args.snapshot:
+        records = (
+            merge_record_sets([_load_records(p) for p in args.merge])
+            if args.merge else _load_records(args.snapshot)
+        )
+        analysis = analyze_records(records)
+        diff = None
+        if args.diff_baseline:
+            names = {_record_name(r) for r in records}
+            baseline = [r for r in _load_records(args.diff_baseline) if _record_name(r) in names]
+            diff = diff_runs(baseline, records)
+        if args.as_json:
+            payload = {"analysis": analysis}
+            if diff is not None:
+                payload["diff_vs_baseline"] = diff
+            print(json.dumps(payload, indent=2))
+        else:
+            out = format_analysis_markdown(analysis)
+            if diff is not None:
+                out += "\n" + format_diff_markdown(diff)
+            print(out)
     else:
-        parser.error("Provide --snapshot or --diff")
+        parser.error("Provide --snapshot, --merge, or --diff")
 
 
 if __name__ == "__main__":

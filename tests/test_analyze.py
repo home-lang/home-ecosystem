@@ -50,6 +50,8 @@ class AnalyzerTests(unittest.TestCase):
             ({"status": "failed", "diagnostic": "Error: cannot resolve module node:https from <work>"}, "missing-host-api", "missing-module:node:https"),
             ({"status": "failed", "diagnostic": "ERR_HOME_UNSUPPORTED_NATIVE_ADDON: lightningcss.node"}, "native-addon", "native-addon"),
             ({"status": "failed", "diagnostic": "SyntaxError: Unexpected token 'export'"}, "syntax-parse", "SyntaxError: Unexpected token 'export'"),
+            ({"status": "failed", "diagnostic": "Error: cannot emit module <work>"}, "syntax-parse", "emitter:cannot-emit-module"),
+            ({"status": "failed", "diagnostic": "Error: Home Transpiler option target is not implemented"}, "missing-host-api", "not-implemented:Home Transpiler option target is not implemented"),
             ({"status": "failed", "diagnostic": "src/a.ts(4,1): error TS2322: Type 'string' is not assignable"}, "typecheck-error", "tsc:TS2322"),
             ({"status": "unsupported", "reason": "Command exited zero without executing JavaScript on Home"}, "zero-invocations", "zero-home-invocations"),
             ({"status": "failed", "diagnostic": "Illegal instruction at 0x1234"}, "crash", "crash:Illegal instruction"),
@@ -160,6 +162,16 @@ class AnalyzerTests(unittest.TestCase):
         self.assertEqual(diff["newly_executed"][0]["label"], ".: test")
         self.assertEqual(len(diff["lost_execution"]), 1)
         self.assertEqual(diff["lost_execution"][0]["label"], ".: smoke")
+
+    def test_merge_record_sets_combines_same_home_sha_and_rejects_mismatch(self):
+        r1 = [{"repository": "pantry-pm/pantry", "home_sha": SHA_A, "checks": []}]
+        r2 = [{"repository": "stacksjs/stx", "home_sha": SHA_A, "checks": []}]
+        merged = analyze.merge_record_sets([r1, r2])
+        self.assertEqual([r["repository"] for r in merged], ["pantry-pm/pantry", "stacksjs/stx"])
+
+        r_other = [{"repository": "stacksjs/stacks", "home_sha": SHA_B, "checks": []}]
+        with self.assertRaisesRegex(ValueError, "different Home revisions"):
+            analyze.merge_record_sets([r1, r_other])
 
 
 if __name__ == "__main__":
