@@ -1534,3 +1534,11 @@ User direction, November 7, 2026: monitor ecosystem CI, fix failures with Stacks
   - `pickier/pickier` (`25526d39ff`): **3 passed / 6 failed / 10 unsupported** (**15.8%**; Reference Bun `9 passed / 2 failed`; `.: build` moved `unsupported → passed` with `bun run --cwd` routing).
 - **Ranked root-cause blockers across all 4 repos (`+113` newly executed checks total via native `home test` / `home tsc` / `--cwd` routing):** `missing-api:Bun.build` (**334 checks across all 4 repos**, cascading into **415 `unbuilt-dist:dist/index.js`**), `missing-module:<work>` (**116**), `native-addon` (**60** in Stacks), `emitter:cannot-emit-module` (**21** across 3 repos) + `SyntaxError: Unexpected token` (**11**), `missing-module:node:tls` (**7**), `missing-module:bun:ffi` (**5**), `test-flag:--preload` (**4**), and `test-flag:--coverage` (**2**).
 - No cap was relaxed, no unsupported flag or missing API was fabricated, and no caller pin in `home-lang/home` was promoted pending Linux CI qualification.
+
+
+### 2026-12-16 — Expanded 10-repo local Darwin triage & ranked Home action plan
+
+- [10-repo consolidated local Darwin receipt](evidence/2026-12-16-local-darwin-10-repos.json) merges the 4 priority repos with 6 additional fast TypeScript libraries (`stacksjs/bumpx`, `stacksjs/bunfig`, `stacksjs/bunpress`, `stacksjs/dtsx`, `stacksjs/gitit`, `stacksjs/gitlint`) measured on `home@c8a17bac54` + `zig-js@0.2.5`:
+  - Combined delta vs. Nov 9 baseline: **+261 improved checks**, **+128 newly executed checks**, 5 regressed; **Bun-passing parity jumped `6.3%` → `29.8%`** (`14/47` matched Bun-passing checks; `33` true Home gaps).
+  - Top per-repo Bun-passing parity: `stacksjs/gitit` **66.7%** (`2/3`, 1 gap), `stacksjs/bunfig` **50.0%** (`2/4`, 2 gaps), `stacksjs/bunpress` **42.9%** (`3/7`, 4 gaps), `stacksjs/gitlint` **33.3%** (`1/3`, 2 gaps), `stacksjs/dtsx` **25.0%** (`1/4`, `12/52` candidate pass).
+  - Local runner safety: added `--memory-limit-mb` override in `scripts/run.py` (never exceeding `config.json`'s 3072 MiB cap) with a 1024 MiB local default in `scripts/local_run.py`, plus `scripts/analyze.py --action-plan` to output prioritized `home-lang/home` fix targets. All `.work/` caches and artifacts cleared to `0 B`.
