@@ -209,7 +209,7 @@ class RuntimeRoutingTests(unittest.TestCase):
             env = {**os.environ, "HOME_TOOL": str(fake_home)}
             result = subprocess.run([str(root / "shims" / "bunx"), "--bun", "@fixture/tools", "build", "--flag"], cwd=root, env=env, capture_output=True, text=True)
             self.assertEqual(result.returncode, 19, result.stderr)
-            self.assertEqual(json.loads(result.stdout), ["run", str(entry.resolve()), "build", "--flag"])
+            self.assertEqual(json.loads(result.stdout), [str(entry.resolve()), "build", "--flag"])
 
     def test_conditions_reach_home_without_consuming_entry_arguments(self):
         with tempfile.TemporaryDirectory() as temp:
@@ -227,7 +227,7 @@ class RuntimeRoutingTests(unittest.TestCase):
                 result = subprocess.run(command, cwd=root, env=env, capture_output=True, text=True)
                 self.assertEqual(result.returncode, 19, result.stderr)
                 self.assertEqual(json.loads(result.stdout), ["--conditions=development", "--conditions=first,second",
-                                                            "run", str(entry.resolve()), "--conditions", "entry-argument"])
+                                                            str(entry.resolve()), "--conditions", "entry-argument"])
             events = [json.loads(line) for line in (root / "events").read_text().splitlines()]
             self.assertTrue(all(event["conditions"] == ["development", "first,second"] for event in events))
 

@@ -13,6 +13,7 @@ import sys
 
 UNSUPPORTED = 78
 JS_EXTENSIONS = {".js", ".cjs", ".mjs", ".ts", ".tsx", ".jsx", ".mts", ".cts"}
+DIRECT_JS_EXTENSIONS = {".js", ".cjs", ".mjs", ".ts", ".tsx", ".mts", ".cts"}
 FORWARDED_RUNTIME_FLAGS = {
     "--smol",
     "--no-warnings",
@@ -110,6 +111,12 @@ def run_file(path, arguments, conditions=(), runtime_flags=()):
     event("home", file=str(path), arguments=arguments, conditions=list(conditions))
     flags = build_runtime_flags(conditions, runtime_flags)
     exe = home_executable()
+    # Direct `home <script.js|ts>` enters the full Node/Bun runtime profile
+    # (node:http/https/tls/http2, fetch, Bun.Transpiler compat); `home run`
+    # uses the slim tool profile. Keep `home run` for extensionless shebang
+    # package binaries (which main.zig does not dispatch by extension).
+    if path.suffix in DIRECT_JS_EXTENSIONS:
+        os.execv(exe, [exe, *flags, str(path), *arguments])
     os.execv(exe, [exe, *flags, "run", str(path), *arguments])
 
 
