@@ -1,0 +1,1003 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-23",
+  "scope": "local-darwin-arm64-wave8-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "bcb7c93143507286e0bec1ca183da163b5985355",
+    "suite_ref": "b796ae78cad37b61088a469624c4af061469ece2",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "83bf3f728285b3ba037258aa4b0b71b62871e7a85e8e79ccca06cdc926495bd7",
+      "engine/zig-out/lib/libzig-js.a": "e1ad759cce15dda9e7fc56b6c370bf5f2f2c1424ce0f3b79599343b155bf0e8c"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "stacksjs/bun-query-builder",
+      "sha": "b194a209c766ebd272d23359587228283dea6807",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 3,
+        "unsupported": 13
+      },
+      "candidate_pass_rate": 14.3,
+      "reference_counts": {
+        "passed": 4,
+        "failed": 2
+      },
+      "bun_passed": 4,
+      "both_passed": 2,
+      "home_gaps": 2,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/bun-router",
+      "sha": "67475839a481ff875671bb8b1e9583212a7f9d8c",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 2,
+        "unsupported": 12
+      },
+      "candidate_pass_rate": 10.5,
+      "reference_counts": {
+        "passed": 4,
+        "failed": 2
+      },
+      "bun_passed": 4,
+      "both_passed": 2,
+      "home_gaps": 2,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/tlsx",
+      "sha": "feff6e74fd8f029608ece008952f67a3df7cb25f",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 5,
+        "unsupported": 3
+      },
+      "candidate_pass_rate": 38.5,
+      "reference_counts": {
+        "passed": 7,
+        "failed": 1
+      },
+      "bun_passed": 7,
+      "both_passed": 3,
+      "home_gaps": 4,
+      "parity_rate": 42.9
+    },
+    {
+      "repository": "stacksjs/ts-collect",
+      "sha": "15c17a119bb8aba405aba0e63818e5fd6aeda760",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 2,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "passed": 3,
+        "failed": 1
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-css",
+      "sha": "8a6e73e762ea2eb7c2b9f43157142a74f8a18c1f",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 2,
+        "unsupported": 8
+      },
+      "candidate_pass_rate": 13.3,
+      "reference_counts": {
+        "passed": 5,
+        "failed": 1
+      },
+      "bun_passed": 5,
+      "both_passed": 1,
+      "home_gaps": 4,
+      "parity_rate": 20.0
+    },
+    {
+      "repository": "stacksjs/ts-http",
+      "sha": "c4b87578e730d1725af46f3526b86d1bfe1ceffa",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 6,
+        "passed": 5,
+        "unsupported": 7
+      },
+      "candidate_pass_rate": 27.8,
+      "reference_counts": {
+        "passed": 6,
+        "failed": 3
+      },
+      "bun_passed": 6,
+      "both_passed": 3,
+      "home_gaps": 3,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/ts-maps",
+      "sha": "d3c19b0faa7917d24c84f40e9542cea298cc6018",
+      "scopes": 10,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 31,
+        "unsupported": 21,
+        "passed": 25
+      },
+      "candidate_pass_rate": 32.5,
+      "reference_counts": {
+        "passed": 25,
+        "failed": 3
+      },
+      "bun_passed": 25,
+      "both_passed": 8,
+      "home_gaps": 17,
+      "parity_rate": 32.0
+    },
+    {
+      "repository": "stacksjs/ts-qr-codes",
+      "sha": "f92aafc333f88466442a4867df9cb52da0e36584",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 11,
+        "passed": 3,
+        "unsupported": 6
+      },
+      "candidate_pass_rate": 15.0,
+      "reference_counts": {
+        "passed": 8,
+        "failed": 4
+      },
+      "bun_passed": 8,
+      "both_passed": 1,
+      "home_gaps": 7,
+      "parity_rate": 12.5
+    },
+    {
+      "repository": "stacksjs/ts-security",
+      "sha": "fc8eedac89f319a0bb3c3dc3122c650b9aaecabc",
+      "scopes": 14,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 46,
+        "passed": 10,
+        "unsupported": 15
+      },
+      "candidate_pass_rate": 14.1,
+      "reference_counts": {
+        "passed": 30,
+        "failed": 12
+      },
+      "bun_passed": 30,
+      "both_passed": 5,
+      "home_gaps": 25,
+      "parity_rate": 16.7
+    },
+    {
+      "repository": "stacksjs/ts-spell-check",
+      "sha": "480ba5fbf1d0477741054b24e8a00cc8868b1480",
+      "scopes": 5,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 8,
+        "failed": 7,
+        "passed": 2
+      },
+      "candidate_pass_rate": 11.8,
+      "reference_counts": {
+        "passed": 7,
+        "failed": 4
+      },
+      "bun_passed": 7,
+      "both_passed": 0,
+      "home_gaps": 7,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/ts-syntax-highlighter",
+      "sha": "3ef913e73279462a74227229bffc9c54d7d4c54d",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 3,
+        "unsupported": 3
+      },
+      "candidate_pass_rate": 27.3,
+      "reference_counts": {
+        "passed": 6
+      },
+      "bun_passed": 6,
+      "both_passed": 2,
+      "home_gaps": 4,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-watches",
+      "sha": "a54554ac13aeadbf1a29250e666e1d6dffb83850",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 6,
+        "passed": 6,
+        "unsupported": 8
+      },
+      "candidate_pass_rate": 30.0,
+      "reference_counts": {
+        "passed": 9
+      },
+      "bun_passed": 9,
+      "both_passed": 3,
+      "home_gaps": 6,
+      "parity_rate": 33.3
+    }
+  ],
+  "parity": {
+    "matched_checks": 147,
+    "bun_passed": 114,
+    "both_passed": 31,
+    "home_gaps": 83,
+    "home_gap_failed": 73,
+    "home_gap_unsupported": 10,
+    "home_gap_other": 0,
+    "both_failed": 32,
+    "home_only_passed": 1,
+    "parity_rate": 27.2,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/ts-security",
+        "matched": 42,
+        "bun_passed": 30,
+        "both_passed": 5,
+        "home_gaps": 25,
+        "both_failed": 12,
+        "home_only_passed": 0,
+        "parity_rate": 16.7
+      },
+      {
+        "name": "stacksjs/ts-maps",
+        "matched": 28,
+        "bun_passed": 25,
+        "both_passed": 8,
+        "home_gaps": 17,
+        "both_failed": 3,
+        "home_only_passed": 0,
+        "parity_rate": 32.0
+      },
+      {
+        "name": "stacksjs/ts-qr-codes",
+        "matched": 12,
+        "bun_passed": 8,
+        "both_passed": 1,
+        "home_gaps": 7,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 12.5
+      },
+      {
+        "name": "stacksjs/ts-spell-check",
+        "matched": 11,
+        "bun_passed": 7,
+        "both_passed": 0,
+        "home_gaps": 7,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-watches",
+        "matched": 9,
+        "bun_passed": 9,
+        "both_passed": 3,
+        "home_gaps": 6,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/tlsx",
+        "matched": 8,
+        "bun_passed": 7,
+        "both_passed": 3,
+        "home_gaps": 4,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 42.9
+      },
+      {
+        "name": "stacksjs/ts-syntax-highlighter",
+        "matched": 6,
+        "bun_passed": 6,
+        "both_passed": 2,
+        "home_gaps": 4,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/ts-css",
+        "matched": 6,
+        "bun_passed": 5,
+        "both_passed": 1,
+        "home_gaps": 4,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 20.0
+      },
+      {
+        "name": "stacksjs/ts-http",
+        "matched": 9,
+        "bun_passed": 6,
+        "both_passed": 3,
+        "home_gaps": 3,
+        "both_failed": 2,
+        "home_only_passed": 1,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/bun-query-builder",
+        "matched": 6,
+        "bun_passed": 4,
+        "both_passed": 2,
+        "home_gaps": 2,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/bun-router",
+        "matched": 6,
+        "bun_passed": 4,
+        "both_passed": 2,
+        "home_gaps": 2,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/ts-collect",
+        "matched": 4,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      }
+    ]
+  },
+  "taxonomy": {
+    "total_non_passing_checks": 240,
+    "categories": [
+      {
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 95,
+        "repos": 12,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/bun-router",
+          "stacksjs/tlsx",
+          "stacksjs/ts-collect",
+          "stacksjs/ts-css"
+        ]
+      },
+      {
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 42,
+        "repos": 12,
+        "bun_passing_checks": 41,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/bun-router",
+          "stacksjs/tlsx",
+          "stacksjs/ts-collect",
+          "stacksjs/ts-css"
+        ]
+      },
+      {
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 42,
+        "repos": 9,
+        "bun_passing_checks": 25,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/ts-collect",
+          "stacksjs/ts-css",
+          "stacksjs/ts-http",
+          "stacksjs/ts-maps"
+        ]
+      },
+      {
+        "category": "module-init-failure",
+        "label": "Module init failed (see log)",
+        "checks": 15,
+        "repos": 4,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-router",
+          "stacksjs/ts-maps",
+          "stacksjs/ts-syntax-highlighter",
+          "stacksjs/ts-watches"
+        ]
+      },
+      {
+        "category": "typecheck-error",
+        "label": "TypeScript typecheck error",
+        "checks": 15,
+        "repos": 4,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/ts-http",
+          "stacksjs/ts-maps",
+          "stacksjs/ts-qr-codes",
+          "stacksjs/ts-security"
+        ]
+      },
+      {
+        "category": "test-failure",
+        "label": "Test suite failed (see log)",
+        "checks": 14,
+        "repos": 6,
+        "bun_passing_checks": 5,
+        "sample_repos": [
+          "stacksjs/bun-router",
+          "stacksjs/tlsx",
+          "stacksjs/ts-maps",
+          "stacksjs/ts-qr-codes",
+          "stacksjs/ts-security"
+        ]
+      },
+      {
+        "category": "rss-limit",
+        "label": "Memory limit exceeded (RSS)",
+        "checks": 7,
+        "repos": 4,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/tlsx",
+          "stacksjs/ts-css",
+          "stacksjs/ts-syntax-highlighter"
+        ]
+      },
+      {
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 4,
+        "repos": 2,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/ts-http",
+          "stacksjs/ts-maps"
+        ]
+      },
+      {
+        "category": "missing-test-runner",
+        "label": "Unsupported test runner or flag",
+        "checks": 3,
+        "repos": 1,
+        "bun_passing_checks": 3,
+        "sample_repos": [
+          "stacksjs/ts-maps"
+        ]
+      },
+      {
+        "category": "zero-invocations",
+        "label": "Exited 0 without invoking Home",
+        "checks": 2,
+        "repos": 2,
+        "bun_passing_checks": 2,
+        "sample_repos": [
+          "stacksjs/ts-qr-codes",
+          "stacksjs/ts-watches"
+        ]
+      },
+      {
+        "category": "crash",
+        "label": "Runtime crash or signal",
+        "checks": 1,
+        "repos": 1,
+        "bun_passing_checks": 1,
+        "sample_repos": [
+          "stacksjs/ts-maps"
+        ]
+      }
+    ],
+    "top_signatures": [
+      {
+        "signature": "missing-api:Bun.build",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 37,
+        "repos": 11,
+        "bun_passing_checks": 36,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/bun-router",
+          "stacksjs/tlsx",
+          "stacksjs/ts-collect",
+          "stacksjs/ts-css"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/index.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 28,
+        "repos": 12,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/bun-router",
+          "stacksjs/tlsx",
+          "stacksjs/ts-collect",
+          "stacksjs/ts-css"
+        ]
+      },
+      {
+        "signature": "TypeError: fillString is not a function. (In 'fillString(String.fromCharCode(0x0\u2026",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 18,
+        "repos": 1,
+        "bun_passing_checks": 9,
+        "sample_repos": [
+          "stacksjs/ts-security"
+        ]
+      },
+      {
+        "signature": "module-init-failed",
+        "category": "module-init-failure",
+        "label": "Module init failed (see log)",
+        "checks": 15,
+        "repos": 4,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-router",
+          "stacksjs/ts-maps",
+          "stacksjs/ts-syntax-highlighter",
+          "stacksjs/ts-watches"
+        ]
+      },
+      {
+        "signature": "test-failed",
+        "category": "test-failure",
+        "label": "Test suite failed (see log)",
+        "checks": 14,
+        "repos": 6,
+        "bun_passing_checks": 5,
+        "sample_repos": [
+          "stacksjs/bun-router",
+          "stacksjs/tlsx",
+          "stacksjs/ts-maps",
+          "stacksjs/ts-qr-codes",
+          "stacksjs/ts-security"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/bin/cli.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 11,
+        "repos": 7,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/tlsx",
+          "stacksjs/ts-css",
+          "stacksjs/ts-http",
+          "stacksjs/ts-security"
+        ]
+      },
+      {
+        "signature": "tsc:TS6059",
+        "category": "typecheck-error",
+        "label": "TypeScript typecheck error",
+        "checks": 10,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/ts-security"
+        ]
+      },
+      {
+        "signature": "rss-limit:1024 MiB",
+        "category": "rss-limit",
+        "label": "Memory limit exceeded (RSS)",
+        "checks": 7,
+        "repos": 4,
+        "bun_passing_checks": 6,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/tlsx",
+          "stacksjs/ts-css",
+          "stacksjs/ts-syntax-highlighter"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/cli.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 7,
+        "repos": 4,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/bun-router",
+          "stacksjs/ts-http",
+          "stacksjs/ts-qr-codes"
+        ]
+      },
+      {
+        "signature": "RangeError: evaluation step budget exceeded",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 7,
+        "repos": 2,
+        "bun_passing_checks": 5,
+        "sample_repos": [
+          "stacksjs/ts-qr-codes",
+          "stacksjs/ts-spell-check"
+        ]
+      },
+      {
+        "signature": "unbuilt-dist:dist/src/index.js",
+        "category": "unbuilt-dist",
+        "label": "Missing build output (dist/)",
+        "checks": 5,
+        "repos": 5,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/bun-query-builder",
+          "stacksjs/tlsx",
+          "stacksjs/ts-http",
+          "stacksjs/ts-security",
+          "stacksjs/ts-watches"
+        ]
+      },
+      {
+        "signature": "bun build requires a host API absent from Home's runtime shim",
+        "category": "missing-host-api",
+        "label": "Missing Home/Node/Bun API",
+        "checks": 5,
+        "repos": 1,
+        "bun_passing_checks": 5,
+        "sample_repos": [
+          "stacksjs/ts-spell-check"
+        ]
+      },
+      {
+        "signature": "missing-module:ts-maps/autocomplete",
+        "category": "runtime-error",
+        "label": "JavaScript/TypeScript runtime error",
+        "checks": 4,
+        "repos": 1,
+        "bun_passing_checks": 4,
+        "sample_repos": [
+          "stacksjs/ts-maps"
+        ]
+      },
+      {
+        "signature": "SyntaxError: Unexpected token",
+        "category": "syntax-parse",
+        "label": "Syntax / parser / emitter error",
+        "checks": 3,
+        "repos": 1,
+        "bun_passing_checks": 0,
+        "sample_repos": [
+          "stacksjs/ts-maps"
+        ]
+      },
+      {
+        "signature": "test-flag:--conditions=browser",
+        "category": "missing-test-runner",
+        "label": "Unsupported test runner or flag",
+        "checks": 3,
+        "repos": 1,
+        "bun_passing_checks": 3,
+        "sample_repos": [
+          "stacksjs/ts-maps"
+        ]
+      }
+    ]
+  },
+  "action_plan": [
+    {
+      "priority": 1,
+      "signature": "missing-api:Bun.build",
+      "category": "missing-host-api",
+      "category_label": "Missing Home/Node/Bun API",
+      "bun_passing_gaps": 36,
+      "total_checks": 37,
+      "affected_repos": 11,
+      "sample_repos": [
+        "stacksjs/bun-query-builder",
+        "stacksjs/bun-router",
+        "stacksjs/tlsx",
+        "stacksjs/ts-collect",
+        "stacksjs/ts-css"
+      ]
+    },
+    {
+      "priority": 2,
+      "signature": "TypeError: fillString is not a function. (In 'fillString(String.fromCharCode(0x0\u2026",
+      "category": "runtime-error",
+      "category_label": "JavaScript/TypeScript runtime error",
+      "bun_passing_gaps": 9,
+      "total_checks": 18,
+      "affected_repos": 1,
+      "sample_repos": [
+        "stacksjs/ts-security"
+      ]
+    },
+    {
+      "priority": 3,
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "category_label": "Memory limit exceeded (RSS)",
+      "bun_passing_gaps": 6,
+      "total_checks": 7,
+      "affected_repos": 4,
+      "sample_repos": [
+        "stacksjs/bun-query-builder",
+        "stacksjs/tlsx",
+        "stacksjs/ts-css",
+        "stacksjs/ts-syntax-highlighter"
+      ]
+    },
+    {
+      "priority": 4,
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "category_label": "JavaScript/TypeScript runtime error",
+      "bun_passing_gaps": 5,
+      "total_checks": 7,
+      "affected_repos": 2,
+      "sample_repos": [
+        "stacksjs/ts-qr-codes",
+        "stacksjs/ts-spell-check"
+      ]
+    },
+    {
+      "priority": 5,
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "category_label": "Missing Home/Node/Bun API",
+      "bun_passing_gaps": 5,
+      "total_checks": 5,
+      "affected_repos": 1,
+      "sample_repos": [
+        "stacksjs/ts-spell-check"
+      ]
+    },
+    {
+      "priority": 6,
+      "signature": "missing-module:ts-maps/autocomplete",
+      "category": "runtime-error",
+      "category_label": "JavaScript/TypeScript runtime error",
+      "bun_passing_gaps": 4,
+      "total_checks": 4,
+      "affected_repos": 1,
+      "sample_repos": [
+        "stacksjs/ts-maps"
+      ]
+    },
+    {
+      "priority": 7,
+      "signature": "test-flag:--conditions=browser",
+      "category": "missing-test-runner",
+      "category_label": "Unsupported test runner or flag",
+      "bun_passing_gaps": 3,
+      "total_checks": 3,
+      "affected_repos": 1,
+      "sample_repos": [
+        "stacksjs/ts-maps"
+      ]
+    },
+    {
+      "priority": 8,
+      "signature": "SyntaxError: Unexpected token",
+      "category": "syntax-parse",
+      "category_label": "Syntax / parser / emitter error",
+      "bun_passing_gaps": 0,
+      "total_checks": 3,
+      "affected_repos": 1,
+      "sample_repos": [
+        "stacksjs/ts-maps"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [],
+    "source_changed_repositories": 11,
+    "controlled_improvements": 2,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "stacksjs/bun-query-builder",
+        "label": "packages/bun-query-builder: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-router",
+        "label": "packages/bun-router: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/tlsx",
+        "label": "packages/tlsx: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-collect",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-css",
+        "label": "packages/toolkit: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-http",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-http",
+        "label": "packages/devtools: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-maps",
+        "label": "packages/ts-maps: module initialization ./src/core-map/geo/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-maps",
+        "label": "packages/ts-maps: module initialization ./src/gazetteer/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-qr-codes",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-security",
+        "label": "packages/base-x: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-security",
+        "label": "packages/jsbn: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "stacksjs/ts-maps",
+        "label": "packages/nuxt: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-maps",
+        "label": "packages/react-native: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-security",
+        "label": "packages/core: module initialization src/index.ts",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-security",
+        "label": "packages/core: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/ts-maps",
+        "label": ".: test",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      }
+    ],
+    "parity_before": 24.0,
+    "parity_after": 27.2
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1132,
+      "url": "https://github.com/home-lang/home/pull/1132",
+      "fixes": [
+        "import.meta.resolve(specifier, parent?)",
+        "ReadableStream.prototype.values(options) and [Symbol.asyncIterator]",
+        "Non-blocking Annex B regex decimal escapes (TS1533/TS1534)",
+        "Null-safe req.connection flush in fetchWorker"
+      ]
+    },
+    {
+      "repository": "zig-utils/zig-js",
+      "pr": 1296,
+      "url": "https://github.com/zig-utils/zig-js/pull/1296",
+      "fixes": [
+        "WHATWG iterable/URLSearchParams copy in URLSearchParams constructor",
+        "CLDR ISO YYYY-MM-DD numeric date formatting for en-CA, fr-CA, sv, sv-SE, lt"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home bcb7c93143507286e0bec1ca183da163b5985355 + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap.",
+    "During triage, 13 upstream PRs (#1102 Bun.build, #1108, #1110 declare fields, #1114 ESM cycles, #1118 postfix !/, #1120, #1126, #1127, etc.) merged to home-lang/home main (f02f639f80); Wave 8 PRs #1132 and zig-js #1296 target the remaining unfixed blockers on top of main.",
+    "Local Darwin arm64 evidence only; separate from Linux CI qualification."
+  ]
+}
