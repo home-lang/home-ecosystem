@@ -1,0 +1,1913 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-23",
+  "scope": "local-darwin-arm64-wave9-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "f02f639f808e00f544d8e5279db8b0985b75b7ba",
+    "suite_ref": "8893094dae8fc22bdd236491dbfcbe225cfd4598",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "d4a4da2226f356018200a4b8650961a33e5e7fe51c3c3555a3a7969287c3ebf7",
+      "engine/zig-out/lib/libzig-js.a": "2cb2f56ca3efdacf356f9e46db7462e14d4cc8376dfd25158ee8f5b70b85e94c"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "stacksjs/dynamodb-client",
+      "sha": "21999d8b194090906dc44c7ada616a1b9103d917",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 8,
+        "failed": 2,
+        "unsupported": 4
+      },
+      "candidate_pass_rate": 57.1,
+      "reference_counts": {
+        "passed": 6,
+        "failed": 1
+      },
+      "bun_passed": 6,
+      "both_passed": 4,
+      "home_gaps": 2,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/localtunnels",
+      "sha": "756190c57ad38eaf7c4d74f7b0fe6cc784c7be4b",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 9,
+        "failed": 3,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 64.3,
+      "reference_counts": {
+        "passed": 7
+      },
+      "bun_passed": 7,
+      "both_passed": 2,
+      "home_gaps": 5,
+      "parity_rate": 28.6
+    },
+    {
+      "repository": "stacksjs/logsmith",
+      "sha": "5a2d530a37da4e52d52a40eba76ce072b2c31dc4",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 6,
+        "passed": 1,
+        "unsupported": 1,
+        "not-run": 4
+      },
+      "candidate_pass_rate": 8.3,
+      "reference_counts": {
+        "not-run": 6
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/rpx",
+      "sha": "7b7e244b46e57295d6d59a47ac529412d25e2603",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "timed-out": 2,
+        "passed": 10,
+        "unsupported": 6
+      },
+      "candidate_pass_rate": 43.5,
+      "reference_counts": {
+        "passed": 10,
+        "failed": 2
+      },
+      "bun_passed": 10,
+      "both_passed": 5,
+      "home_gaps": 5,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/ts-audio",
+      "sha": "cc4e670c6e92cda56ab2df078d1e304781f6f59d",
+      "scopes": 9,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 9,
+        "passed": 31,
+        "unsupported": 6
+      },
+      "candidate_pass_rate": 67.4,
+      "reference_counts": {
+        "passed": 27
+      },
+      "bun_passed": 27,
+      "both_passed": 18,
+      "home_gaps": 9,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-broadcasting",
+      "sha": "8400733d712a3065d15c5b3735a804381e4f46e9",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 2,
+        "failed": 2,
+        "passed": 6
+      },
+      "candidate_pass_rate": 60.0,
+      "reference_counts": {
+        "passed": 5
+      },
+      "bun_passed": 5,
+      "both_passed": 1,
+      "home_gaps": 4,
+      "parity_rate": 20.0
+    },
+    {
+      "repository": "stacksjs/ts-cloud",
+      "sha": "4341e0cccef3b6ed4148008d9cac47103fd6ec09",
+      "scopes": 5,
+      "failed": true,
+      "candidate_counts": {
+        "timed-out": 1,
+        "failed": 6,
+        "passed": 10,
+        "unsupported": 13
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 1,
+        "timed-out": 1,
+        "not-run": 10
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/ts-images",
+      "sha": "3acfe75ff3db1d48ed366db16f7e7ed0fcc744f6",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 7,
+        "passed": 12,
+        "unsupported": 5
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "failed": 4,
+        "passed": 8
+      },
+      "bun_passed": 8,
+      "both_passed": 4,
+      "home_gaps": 4,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/ts-tokens",
+      "sha": "f630389bfd4e8e1caf9fe0b2b4464f0e68dfdd4d",
+      "scopes": 9,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 14,
+        "unsupported": 56,
+        "passed": 20
+      },
+      "candidate_pass_rate": 22.2,
+      "reference_counts": {
+        "failed": 5,
+        "passed": 15
+      },
+      "bun_passed": 15,
+      "both_passed": 8,
+      "home_gaps": 7,
+      "parity_rate": 53.3
+    },
+    {
+      "repository": "stacksjs/ts-video-player",
+      "sha": "d28c9a4bfcb7abcbb11dde3ca7b7eef17cefbdba",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 11,
+        "failed": 3
+      },
+      "candidate_pass_rate": 78.6,
+      "reference_counts": {
+        "passed": 4,
+        "failed": 2
+      },
+      "bun_passed": 4,
+      "both_passed": 3,
+      "home_gaps": 1,
+      "parity_rate": 75.0
+    },
+    {
+      "repository": "stacksjs/ts-videos",
+      "sha": "b346b1d9054f51462eef7c02d3444e101fbb80d1",
+      "scopes": 5,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 9,
+        "passed": 63
+      },
+      "candidate_pass_rate": 87.5,
+      "reference_counts": {
+        "passed": 14,
+        "failed": 1
+      },
+      "bun_passed": 14,
+      "both_passed": 6,
+      "home_gaps": 8,
+      "parity_rate": 42.9
+    },
+    {
+      "repository": "stacksjs/tuf-js",
+      "sha": "40a7992babc29eb99c3ee18290ef7aa438421c08",
+      "scopes": 6,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 13,
+        "passed": 2,
+        "unsupported": 4
+      },
+      "candidate_pass_rate": 10.5,
+      "reference_counts": {
+        "passed": 6,
+        "failed": 4
+      },
+      "bun_passed": 6,
+      "both_passed": 0,
+      "home_gaps": 6,
+      "parity_rate": 0.0
+    }
+  ],
+  "parity": {
+    "matched_checks": 139,
+    "bun_passed": 102,
+    "both_passed": 51,
+    "home_gaps": 51,
+    "home_gap_failed": 40,
+    "home_gap_unsupported": 9,
+    "home_gap_other": 2,
+    "both_failed": 31,
+    "home_only_passed": 6,
+    "parity_rate": 50.0,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/ts-audio",
+        "matched": 27,
+        "bun_passed": 27,
+        "both_passed": 18,
+        "home_gaps": 9,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-videos",
+        "matched": 15,
+        "bun_passed": 14,
+        "both_passed": 6,
+        "home_gaps": 8,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 42.9
+      },
+      {
+        "name": "stacksjs/ts-tokens",
+        "matched": 20,
+        "bun_passed": 15,
+        "both_passed": 8,
+        "home_gaps": 7,
+        "both_failed": 5,
+        "home_only_passed": 0,
+        "parity_rate": 53.3
+      },
+      {
+        "name": "stacksjs/tuf-js",
+        "matched": 10,
+        "bun_passed": 6,
+        "both_passed": 0,
+        "home_gaps": 6,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/rpx",
+        "matched": 12,
+        "bun_passed": 10,
+        "both_passed": 5,
+        "home_gaps": 5,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/localtunnels",
+        "matched": 7,
+        "bun_passed": 7,
+        "both_passed": 2,
+        "home_gaps": 5,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 28.6
+      },
+      {
+        "name": "stacksjs/ts-images",
+        "matched": 12,
+        "bun_passed": 8,
+        "both_passed": 4,
+        "home_gaps": 4,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/ts-broadcasting",
+        "matched": 5,
+        "bun_passed": 5,
+        "both_passed": 1,
+        "home_gaps": 4,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 20.0
+      },
+      {
+        "name": "stacksjs/dynamodb-client",
+        "matched": 7,
+        "bun_passed": 6,
+        "both_passed": 4,
+        "home_gaps": 2,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-video-player",
+        "matched": 6,
+        "bun_passed": 4,
+        "both_passed": 3,
+        "home_gaps": 1,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 75.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 21,
+      "repos": 8,
+      "bun_passing_checks": 17,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/logsmith",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 18,
+      "repos": 8,
+      "bun_passing_checks": 14,
+      "sample_repos": [
+        "stacksjs/localtunnels",
+        "stacksjs/logsmith",
+        "stacksjs/rpx",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-broadcasting"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 14,
+      "repos": 6,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/rpx",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-images",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 8,
+      "repos": 5,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/logsmith",
+        "stacksjs/ts-broadcasting",
+        "stacksjs/ts-images",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/bin/cli.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 8,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/rpx",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-images"
+      ]
+    },
+    {
+      "signature": "module-init-failed",
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 6,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/logsmith",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "test-failed",
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 5,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/logsmith",
+        "stacksjs/ts-images",
+        "stacksjs/ts-videos"
+      ]
+    },
+    {
+      "signature": "TypeError: require.resolve.paths is not a function. (In 'require.resolve.paths(\"\u2026",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 5,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/tuf-js"
+      ]
+    },
+    {
+      "signature": "not-run",
+      "category": "unexecuted",
+      "label": "Not executed (budget or abort)",
+      "checks": 4,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/logsmith"
+      ]
+    },
+    {
+      "signature": "timeout",
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/rpx",
+        "stacksjs/ts-cloud"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/src/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/ts-images"
+      ]
+    },
+    {
+      "signature": "missing-module:ts-images",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 3,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/ts-images"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Unexpected token",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/drivers/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "Error: Expected 'AWS profile \"p\": credential_process `<work> exited with cod\u2026",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-cloud"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Unexpected token '-'",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "TypeError: undefined is not a constructor (evaluating 'new __home_cjs_import_2_0\u2026",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-video-player"
+      ]
+    },
+    {
+      "signature": "crash:SIGABRT",
+      "category": "crash",
+      "label": "Runtime crash or signal",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/localtunnels"
+      ]
+    },
+    {
+      "signature": "missing-module:@tufjs/models",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/tuf-js"
+      ]
+    },
+    {
+      "signature": "tsc:TS6059",
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/rpx"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/programs/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/treasury/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/types/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/voting/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "signature": "zero-home-invocations",
+      "category": "zero-invocations",
+      "label": "Exited 0 without invoking Home",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/localtunnels"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 87,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/rpx",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-images"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 40,
+      "repos": 10,
+      "bun_passing_checks": 22,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/logsmith",
+        "stacksjs/rpx",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-cloud"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 18,
+      "repos": 8,
+      "bun_passing_checks": 14,
+      "sample_repos": [
+        "stacksjs/localtunnels",
+        "stacksjs/logsmith",
+        "stacksjs/rpx",
+        "stacksjs/ts-audio",
+        "stacksjs/ts-broadcasting"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 8,
+      "repos": 5,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/logsmith",
+        "stacksjs/ts-broadcasting",
+        "stacksjs/ts-images",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 6,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/logsmith",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 5,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-client",
+        "stacksjs/logsmith",
+        "stacksjs/ts-images",
+        "stacksjs/ts-videos"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 4,
+      "repos": 2,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/ts-cloud",
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "category": "unexecuted",
+      "label": "Not executed (budget or abort)",
+      "checks": 4,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/logsmith"
+      ]
+    },
+    {
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/rpx",
+        "stacksjs/ts-cloud"
+      ]
+    },
+    {
+      "category": "crash",
+      "label": "Runtime crash or signal",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/localtunnels"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/rpx"
+      ]
+    },
+    {
+      "category": "zero-invocations",
+      "label": "Exited 0 without invoking Home",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/localtunnels"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "category": "missing-test-runner",
+      "label": "Unsupported test runner or flag",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-tokens"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-images"
+      ]
+    },
+    {
+      "category": "other-failure",
+      "label": "Other runtime failure (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/tuf-js"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "source_changed_repositories": 11,
+    "improved_count": 135,
+    "controlled_improvements": 0,
+    "regressed_count": 2,
+    "controlled_regressions": 0,
+    "newly_executed_count": 133,
+    "lost_execution_count": 6,
+    "improved": [
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": "packages/client: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": "packages/client: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": "packages/ui: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": "packages/ui: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/localtunnels",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/localtunnels",
+        "label": "packages/localtunnels: CLI localtunnel --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/localtunnels",
+        "label": "packages/localtunnels: CLI lt --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/localtunnels",
+        "label": "packages/localtunnels: module initialization ./dist/src/cloud/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/localtunnels",
+        "label": "packages/localtunnels: module initialization ./dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/localtunnels",
+        "label": "packages/localtunnels: module initialization ./dist/src/vpn/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/logsmith",
+        "label": "packages/action: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/bun-plugin: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/bun-plugin: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/bun-plugin: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/rpx: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/vite-plugin: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/vite-plugin: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/vite-plugin: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rpx",
+        "label": "packages/vite-plugin: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": ".: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/aac: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/aac: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/aac: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/flac: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/flac: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/flac: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/mp3: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/mp3: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/mp3: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/ogg: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/ogg: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/ogg: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/ogg: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/ts-audio: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/wav: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-audio",
+        "label": "packages/wav: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-broadcasting",
+        "label": "packages/ts-broadcasting: CLI broadcast --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-broadcasting",
+        "label": "packages/ts-broadcasting: module initialization dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/aws-types: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/aws-types: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/core: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/core: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/core: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/ts-cloud: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": "packages/ui: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: CLI imgx --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: module initialization ./dist/src/activity-card.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: module initialization ./dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: module initialization ./dist/src/splathash.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: smoke",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/react: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/react: module initialization ./dist/hooks/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization ./src/dao/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization ./src/programs/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization ./src/proposals/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization ./src/treasury/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization ./src/votes.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-governance: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-tokens",
+        "label": "packages/ts-tokens: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/cdn.min.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/elements/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/features/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/plugins/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/stx/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization ./dist/ui/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-video-player",
+        "label": "packages/ts-video-player: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: module initialization ./dist/boxes.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: module initialization ./dist/demuxer.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: module initialization ./dist/fragmented.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: module initialization ./dist/muxer.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/mp4: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: CLI ts-videos --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/audio-analysis.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/audio-effects.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/batch.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/bitstream.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/chapters.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/codecs.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/color.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/concat-split.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/config.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/conversion.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/cover-art.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/dash.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/delivery-pipeline.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/demuxer.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/filters.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/formats.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/gif.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/hdr-sdr.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/hls.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/image-sequence.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/input.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/interlace.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/loudness.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/metadata.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/muxer.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/native-transcode.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/output.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/presets.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/protected-delivery.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/quality-metrics.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/reader.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/scene-detection.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/sinks.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/source.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/sources.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/streaming.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/subtitles.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/target.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/thumbnails.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/types.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/utils.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/validation.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/waveform.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization ./dist/writer.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts-videos: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/ts: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/webm: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/webm: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/webm: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-videos",
+        "label": "packages/webm: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "stacksjs/logsmith",
+        "label": "packages/logsmith: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-cloud",
+        "label": ".: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/dynamodb-client",
+        "label": "packages/client: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/logsmith",
+        "label": "packages/logsmith: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/logsmith",
+        "label": "packages/logsmith: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-broadcasting",
+        "label": ".: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-broadcasting",
+        "label": "packages/ts-broadcasting: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-images",
+        "label": "packages/ts-images: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 50.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1133,
+      "url": "https://github.com/home-lang/home/pull/1133",
+      "fixes": [
+        "Preserve raw tagged template slices verbatim in js_emit.zig printTaggedTemplate (fixes String.raw double-escaping and all 8 logsmith parseReferences failures)",
+        "Allow non-newline postfix ! in ts_parser.zig parseMemberExpressionOnly and propagate forbid_call through erased TS assertions in js_emit.zig (fixes new window.YT!.Player(...) in ts-video-player)"
+      ]
+    },
+    {
+      "repository": "home-lang/home",
+      "pr": 1134,
+      "url": "https://github.com/home-lang/home/pull/1134",
+      "fixes": [
+        "Node PACKAGE_IMPORTS_RESOLVE for package.json #imports with conditions, * patterns, array fallbacks, null blocking, and external package targets (fixes chalk v5 #supports-color and 43 ts-tokens CLI tests)",
+        "NIST SP 800-38D arbitrary non-empty IV lengths for AES-128/192/256-GCM in tool_crypto.zig and tool_node_extras.js (fixes all 19 ts-tokens keyring/session/treasury encryption tests)",
+        "RFC 5280 ASN.1 DER/PEM crypto.X509Certificate implementation (unblocks rpx cert-inspect and tlsx)",
+        "CJS require.resolve.paths, Module._nodeModulePaths, and Module._resolveLookupPaths (unblocks jest-resolve across all 4 tuf-js scopes)",
+        "Bind EventEmitter methods on node:process ESM namespace objects in __importStar and namespaceFor (unblocks rpx packages/bun-plugin)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home f02f639f808e00f544d8e5279db8b0985b75b7ba + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap (includes 13 recently merged PRs such as Bun.build, declare field erasure, ESM cycle hoisting, postfix !/, AES-192-GCM, Argon2/bcrypt, WebCrypto Ed25519/X25519, and Bun.serve server.fetch).",
+    "stacksjs/logsmith candidate packages/logsmith: test encountered a transient macOS BlockingIOError(35, EAGAIN) from ps/fork under spawnSync git ENOMEM, leaving its reference lane and 4 trailing checks not-run; retained truthfully without omitting or faking results.",
+    "stacksjs/localtunnels test SIGABRT (StringCell: truncated WTF-8 sequence at index 0 of e2) is the pinned zig-js@v0.2.5 / zig-regex v0.5.2 negated ASCII UTF-8 bug already addressed in open PR zig-utils/zig-js#1285.",
+    "Local Darwin arm64 evidence only; separate from Linux CI qualification."
+  ]
+}
