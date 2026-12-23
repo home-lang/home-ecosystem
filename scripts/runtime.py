@@ -36,9 +36,6 @@ UNSUPPORTED_TEST_FLAGS = {
     "-w",
     "--update-snapshots",
     "-u",
-    "--preload",
-    "-r",
-    "--require",
     "--coverage",
     "--help",
     "-h",
@@ -158,6 +155,7 @@ def discover_test_files(target_dir):
 def run_home_test(arguments, conditions=(), runtime_flags=()):
     targets = []
     test_flags = []
+    extra_conditions = list(conditions)
     pass_with_no_tests = False
     index = 0
     while index < len(arguments):
@@ -175,7 +173,33 @@ def run_home_test(arguments, conditions=(), runtime_flags=()):
                 return blocked(f"Test --cwd directory not found: {directory}")
             os.chdir(directory)
             continue
-        if arg in UNSUPPORTED_TEST_FLAGS or arg.startswith(("--preload=", "--require=", "--bun-corpus", "--coverage=")):
+        if arg == "--conditions" or arg.startswith("--conditions="):
+            if arg == "--conditions":
+                if index + 1 >= len(arguments):
+                    return blocked("Missing value for test --conditions")
+                cond_val = arguments[index + 1]
+                index += 2
+            else:
+                cond_val = arg.split("=", 1)[1]
+                index += 1
+            if not cond_val:
+                return blocked("Empty value for test --conditions")
+            extra_conditions.append(cond_val)
+            continue
+        if arg in ("--preload", "-r", "--require") or arg.startswith(("--preload=", "--require=")):
+            if arg in ("--preload", "-r", "--require"):
+                if index + 1 >= len(arguments):
+                    return blocked(f"Missing value for test flag: {arg}")
+                preload_val = arguments[index + 1]
+                index += 2
+            else:
+                preload_val = arg.split("=", 1)[1]
+                index += 1
+            if not preload_val:
+                return blocked(f"Empty value for test flag: {arg}")
+            test_flags.extend(["--preload", preload_val])
+            continue
+        if arg in UNSUPPORTED_TEST_FLAGS or arg.startswith(("--bun-corpus", "--coverage=")):
             return blocked(f"Unsupported test flag: {arg}")
         if arg in TEST_VALUE_FLAGS:
             if index + 1 >= len(arguments):
@@ -219,8 +243,8 @@ def run_home_test(arguments, conditions=(), runtime_flags=()):
             print("ECOSYSTEM TEST: No JS/TS test files found for targets: " + ", ".join(targets), file=sys.stderr)
             return 1
     final_args = [*expanded_targets, *test_flags]
-    event("home", subcommand="test", arguments=final_args, conditions=list(conditions))
-    flags = build_runtime_flags(conditions, runtime_flags)
+    event("home", subcommand="test", arguments=final_args, conditions=extra_conditions)
+    flags = build_runtime_flags(extra_conditions, runtime_flags)
     exe = home_executable()
     os.execv(exe, [exe, *flags, "test", *final_args])
 

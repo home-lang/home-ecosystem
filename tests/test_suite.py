@@ -294,13 +294,26 @@ class RuntimeRoutingTests(unittest.TestCase):
             self.assertEqual(res.returncode, 0, res.stderr)
             self.assertEqual(json.loads(res.stdout)["argv"], ["test", "a.test.mjs"])
 
+            # `bun test --conditions=browser --preload ./setup.ts` forwards conditions before `test` and --preload to `home test`
+            res = subprocess.run(
+                [str(root / "shims/bun"), "test", "--conditions=browser", "--preload", "./setup.ts", "foo.test.ts"],
+                cwd=root, env=env, capture_output=True, text=True,
+            )
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(
+                json.loads(res.stdout)["argv"],
+                ["--conditions=browser", "test", "foo.test.ts", "--preload", "./setup.ts"],
+            )
+
             events = [json.loads(line) for line in events_path.read_text().splitlines()]
-            self.assertEqual(len(events), 4)
+            self.assertEqual(len(events), 5)
             self.assertTrue(all(e["kind"] == "home" and e["subcommand"] == "test" for e in events))
+            self.assertEqual(events[-1]["conditions"], ["browser"])
 
             # Unsupported/hanging/mutating test flags remain strictly blocked
             with patch.object(runtime, "event"):
-                for bad in (["test", "--watch"], ["test", "-w"], ["test", "--preload", "./setup.ts"],
+                for bad in (["test", "--watch"], ["test", "-w"], ["test", "--preload"],
+                            ["test", "--conditions"], ["test", "--conditions="],
                             ["test", "--coverage"], ["test", "--update-snapshots"], ["test", "--help"],
                             ["test", "--bun-corpus"], ["test", "suite.hm"], ["test", "--unknown-flag"]):
                     with self.subTest(argv=bad):

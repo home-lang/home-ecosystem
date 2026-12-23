@@ -120,7 +120,7 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
 
         built_archive = engine_src / "zig-out/lib/libzig-js.a"
         if not built_archive.is_file():
-            run_cmd([str(z_engine), "build", "home-tool-bootstrap", "-Dcpu=baseline", f"-Doptimize={optimize}"], cwd=engine_src)
+            run_cmd([str(z_engine), "build", "home-tool-bootstrap", "-Dcpu=baseline", f"-Doptimize={optimize}", f"-j{jobs}"], cwd=engine_src)
             clear_zig_caches(engine_src)
         if not built_archive.is_file():
             raise RuntimeError(f"Expected zig-js archive missing: {built_archive}")
