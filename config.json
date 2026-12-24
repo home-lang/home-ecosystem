@@ -31,7 +31,7 @@
   ],
   "home_repository": "home-lang/home",
   "zig_js_repository": "zig-utils/zig-js",
-  "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+  "zig_js_ref": "fba7bf343c7b55d22b1470bcf22bd3f0dbdd1308",
   "zig_version": "0.17.0-dev.2163+89ff10d56",
   "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
   "bun_version": "1.4.4",

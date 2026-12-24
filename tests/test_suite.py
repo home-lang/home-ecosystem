@@ -367,9 +367,24 @@ class RuntimeRoutingTests(unittest.TestCase):
             self.assertEqual(events[-1]["kind"], "home-meta")
             self.assertEqual(sum(e["kind"] == "home" for e in events), 5)
 
-    def test_bundler_and_package_manager_commands_cannot_be_false_passes(self):
+    def test_bun_build_runs_homes_native_bundler_unchanged(self):
+        arguments = ["./src/index.ts", "--outdir", "dist", "--target=node", "--define", "A=1"]
+        with patch.object(runtime, "event") as event, \
+                patch.object(runtime, "home_executable", return_value="/opt/home"), \
+                patch.object(runtime.os, "execv") as execv:
+            runtime.main(["build", *arguments], "bun")
+            execv.assert_called_once_with("/opt/home", ["/opt/home", "build", *arguments])
+            event.assert_called_once_with("home", subcommand="build", arguments=arguments)
+            execv.reset_mock()
+            runtime.main(["--conditions", "source", "build", "a.ts"], "bun")
+            execv.assert_called_once_with("/opt/home", ["/opt/home", "build", "a.ts", "--conditions", "source"])
+            execv.reset_mock()
+            self.assertEqual(runtime.main(["--max-old-space-size=64", "build", "a.ts"], "bun"), 78)
+            self.assertEqual(runtime.main(["build", "a.ts"], "node"), 78)
+            execv.assert_not_called()
+
+    def test_package_manager_commands_cannot_be_false_passes(self):
         with patch.object(runtime, "event"):
-            self.assertEqual(runtime.main(["build", "index.ts"], "bun"), 78)
             self.assertEqual(runtime.main(["install"], "bun"), 78)
             self.assertEqual(runtime.main(["add", "zod"], "bun"), 78)
             self.assertEqual(runtime.main(["--filter", "pkg"], "bun"), 78)
@@ -847,7 +862,7 @@ class EndToEndTests(unittest.TestCase):
             source.mkdir()
             subprocess.run(["git", "init", "-q", source], check=True)
             (source / "package.json").write_text(json.dumps({
-                "scripts": {"build": "bun build.ts", "test": "bun test", "smoke": "bun build build.ts --outdir dist"}
+                "scripts": {"build": "bun build.ts", "test": "bun test", "smoke": "bun create fixture"}
             }))
             (source / "build.ts").write_text("const answer: number = 42;")
             (source / "sample.test.ts").write_text("export {};\n")

@@ -125,6 +125,16 @@ def run_home_tsc(arguments, conditions=(), runtime_flags=()):
     os.execv(exe, [exe, "tsc", *arguments])
 
 
+def run_home_build(arguments, conditions=(), runtime_flags=()):
+    """Run `bun build` through Home's native bundler; it rejects flags it lacks."""
+    if runtime_flags:
+        return blocked("Runtime flags on native home build are unsupported; flags were not discarded")
+    forwarded = [part for condition in conditions for part in ("--conditions", condition)]
+    event("home", subcommand="build", arguments=[*arguments, *forwarded])
+    exe = home_executable()
+    os.execv(exe, [exe, "build", *arguments, *forwarded])
+
+
 TEST_FILE_SUFFIXES = (
     ".test.ts",
     ".test.tsx",
@@ -444,6 +454,8 @@ def main(argv=None, program=None):
         return run_script(rest[0], rest[1:], cwd, conditions, runtime_flags)
     if (command == "test" and program == "bun") or (command == "--test" and program in ("node", "nodejs")):
         return run_home_test(rest, conditions, runtime_flags)
+    if command == "build" and program == "bun":
+        return run_home_build(rest, conditions, runtime_flags)
     if command in ("build", "install", "i", "add", "update", "exec", "create"):
         return blocked(f"{program} {command} requires a host API absent from Home's runtime shim")
     if command.startswith("-"):

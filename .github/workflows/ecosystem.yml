@@ -166,7 +166,7 @@ jobs:
           zig-out/bin/home tsc --version
           zig build home-runtime-smoke home-tool-rejections-smoke home-tool-async-context-smoke home-tool-file-url-smoke -Dcpu=baseline -Doptimize="${{ steps.config.outputs.runtime_optimize }}" -Denable_jsc=false -Dtool-js-engine=zig-js -Dzig-js-root="$GITHUB_WORKSPACE/engine" -j2
           zig-out/bin/home run packages/runtime/test/tool_modules/arrow_object_heads.mts
-          zig-out/bin/home run packages/runtime/test/tool_modules/node_builtin_modules.mjs --home-profile
+          zig-out/bin/home run packages/runtime/test/tool_modules/node_builtin_modules.mjs --full-host
       - name: Package Home runtime and immutable provenance
         env:
           HOME_SHA: ${{ needs.discover.outputs.home_sha }}
