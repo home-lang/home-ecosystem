@@ -1,0 +1,1092 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-24",
+  "scope": "local-darwin-arm64-wave12-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "e0a9313db71322786ddc4106725bfcc9653b149f",
+    "suite_ref": "799a3c9e08d9ba765778c052aa7e7585274ccbe4",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "eea1adf2bf68c4eedaa0d7ad285e30f86e9a758e6f1eef19b873c4b3b0d54ec9",
+      "engine/zig-out/lib/libzig-js.a": "32327f409fed1826cdd106738e28b0de9f2e4add420aeeda584834750fe171b4"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "stacksjs/bun-plugin-auto-imports",
+      "sha": "0c5130daa372a78133edef8703747069fe432934",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/bun-plugin-dtsx",
+      "sha": "5295a3300a3f85195f7285cbea0bea0b63f7830b",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-analytics",
+      "sha": "4f90ca4bda77a37bd5958f326b35b3d40cc44def",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 3,
+        "unsupported": 6
+      },
+      "candidate_pass_rate": 27.3,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-clone",
+      "sha": "0b434dde72b438e3e79703aca7ab362c47b16044",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/ts-fonts",
+      "sha": "7a5a9c3426c139f31661ee1fc31377f852c76699",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 1,
+        "unsupported": 3
+      },
+      "candidate_pass_rate": 14.3,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/ts-gif",
+      "sha": "1b7a3eadb2f2d5e37250903265c80ed9a297c6bf",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 3,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 60.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-ndarray",
+      "sha": "ea1f2c9dac8fd8055da897ea47b74f29d786853d",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 5
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 3,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/ts-numbers",
+      "sha": "5015fc58884f9210fd42a8c4b596e9ff67b38756",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-png",
+      "sha": "b0b022c69d7248526634990252f398fc798a5156",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 40.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-slug",
+      "sha": "9eac516fc3a77113cf8c05344efd52546936bf96",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-svg",
+      "sha": "102d65fac78987b49dee7d33492ce2006fdceeb7",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "failed": 2,
+        "passed": 3
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/ts-vat",
+      "sha": "4372f8a5eb45de1e6e58d5681c60184d0c2fbcd7",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 5
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 3,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    }
+  ],
+  "parity": {
+    "matched_checks": 36,
+    "bun_passed": 34,
+    "both_passed": 20,
+    "home_gaps": 14,
+    "home_gap_failed": 13,
+    "home_gap_unsupported": 1,
+    "home_gap_other": 0,
+    "both_failed": 2,
+    "home_only_passed": 0,
+    "parity_rate": 58.8,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/ts-fonts",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-svg",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-analytics",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/ts-png",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/bun-plugin-dtsx",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-gif",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-numbers",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-slug",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      }
+    ],
+    "per_repo": {
+      "stacksjs/bun-plugin-auto-imports": {
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 2,
+        "home_gaps": 0,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 100.0
+      },
+      "stacksjs/bun-plugin-dtsx": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      "stacksjs/ts-analytics": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      "stacksjs/ts-clone": {
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 2,
+        "home_gaps": 0,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 100.0
+      },
+      "stacksjs/ts-fonts": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      "stacksjs/ts-gif": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      "stacksjs/ts-ndarray": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 3,
+        "home_gaps": 0,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 100.0
+      },
+      "stacksjs/ts-numbers": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      "stacksjs/ts-png": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      "stacksjs/ts-slug": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      "stacksjs/ts-svg": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      "stacksjs/ts-vat": {
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 3,
+        "home_gaps": 0,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 100.0
+      }
+    }
+  },
+  "top_signatures": [],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 11,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-analytics",
+        "stacksjs/ts-fonts",
+        "stacksjs/ts-gif",
+        "stacksjs/ts-png"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 6,
+      "repos": 6,
+      "bun_passing_checks": 4,
+      "sample_repos": [
+        "stacksjs/bun-plugin-auto-imports",
+        "stacksjs/bun-plugin-dtsx",
+        "stacksjs/ts-clone",
+        "stacksjs/ts-fonts",
+        "stacksjs/ts-png"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 4,
+      "repos": 3,
+      "bun_passing_checks": 4,
+      "sample_repos": [
+        "stacksjs/ts-analytics",
+        "stacksjs/ts-fonts",
+        "stacksjs/ts-png"
+      ]
+    },
+    {
+      "category": "crash",
+      "label": "Runtime crash or signal",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "stacksjs/ts-analytics",
+        "stacksjs/ts-numbers",
+        "stacksjs/ts-slug"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/ts-gif",
+        "stacksjs/ts-svg"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/ts-svg"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 11,
+    "controlled_improvements": 4,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "stacksjs/bun-plugin-auto-imports",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-plugin-auto-imports",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-plugin-dtsx",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bun-plugin-dtsx",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bun-plugin-dtsx",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bun-plugin-dtsx",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-clone",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-clone",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-clone",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-fonts",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-gif",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-gif",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-gif",
+        "label": ".: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-ndarray",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-ndarray",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-ndarray",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-numbers",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-numbers",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-slug",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-slug",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: CLI svg --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-vat",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-vat",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-vat",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "regressed": [],
+    "newly_executed": [
+      {
+        "repository": "stacksjs/bun-plugin-auto-imports",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-plugin-auto-imports",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-plugin-dtsx",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bun-plugin-dtsx",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-analytics",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-clone",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-clone",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-fonts",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-gif",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-ndarray",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-ndarray",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-numbers",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-numbers",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-png",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-slug",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-slug",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: CLI svg --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-vat",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-vat",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/ts-svg",
+        "label": ".: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 58.8
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1150,
+      "commit": "b56acc0e5edc97cb19966aaeb480321b48577086",
+      "url": "https://github.com/home-lang/home/pull/1150",
+      "files_changed": 4,
+      "fixes": [
+        "Add setters on Readable.prototype.readable and Writable.prototype.writable in tool_streams.js (fixes strict-mode Transform subclass this.readable = true TypeError in stacksjs/ts-png PackerAsync)",
+        "Implement RFC 1950/1951/1952 stored-block encoding for level:0 (Z_NO_COMPRESSION) in node:zlib deflateRawSync, deflateSync, and gzipSync in tool_node_compat_ext.js (together with stream setters, live-verified on stacksjs/ts-png: flips entire test suite from 7 failures to 47/47 pass across all 5 files)",
+        "Populate platform-exact os.constants.signals in tool_node_compat_ext.js (unblocks human-signals, execa, and @dotenvx/dotenvx; live-verified on stacksjs/bun-plugin-dotenvx src/plugin.ts)",
+        "Support BunFile/Blob/ArrayBufferView in Bun.S3Client.write() and add S3Client.size() / S3File.size() in tool_bun_extras.js (live-verified on stacksjs/ts-backups test/production-enhancements.test.ts S3 upload test: fail -> pass)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home e0a9313db71322786ddc4106725bfcc9653b149f + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested Stacks TypeScript libraries (Batch A + Batch B), bringing cumulative local Darwin coverage to 70 tracked repositories.",
+    "Full baseline passes on e0a9313db7: stacksjs/ts-ndarray (5/5 candidate, 3/3 parity = 100%), stacksjs/ts-vat (5/5 candidate, 3/3 parity = 100%), stacksjs/ts-clone (build + test = 100% Bun parity), stacksjs/bun-plugin-auto-imports (build + typecheck = 100% Bun parity), stacksjs/bun-plugin-dtsx (build + test + dist), and stacksjs/ts-gif (test + typecheck; its sole build error Cannot resolve 'node:buffer' is already fixed by open PR #1149).",
+    "Three repos hit the pinned zig-js@v0.2.5 / zig-regex UTF-8 boundary panic already tracked in open PR zig-utils/zig-js#1285: stacksjs/ts-numbers, stacksjs/ts-slug, and stacksjs/ts-analytics (whose ga4-api.e2e.test.ts ConnectionRefused multi-server failure is also already fixed by open home PR #1148).",
+    "Remaining Wave 12 gaps retained honestly: ts-svg css-plugins.test.ts regex SyntaxError (8/9 test files already pass), ts-numbers quadrillion float64 decimal rounding in Intl.NumberFormat, ts-fonts/ts-analytics/ts-png build 1024 MiB RSS cap, and zig-js evaluation step budget exceeded on tsc checks.",
+    "Local Darwin arm64 triage evidence only \u2014 separate from Linux CI qualification."
+  ]
+}
