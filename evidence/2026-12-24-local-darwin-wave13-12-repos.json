@@ -1,0 +1,1313 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-24",
+  "scope": "local-darwin-arm64-wave13-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "e0a9313db71322786ddc4106725bfcc9653b149f",
+    "suite_ref": "67f7df075dbb25fe3dc3b724bf1b4a300083ac14",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "546250a9f133d5feccdc67a7808c0f6fe1beea5fbc8ddc529983f1b99653e9f5",
+      "engine/zig-out/lib/libzig-js.a": "9251809be7ba22927e351b555de9bdaebb07f6135c3bbcdca7cec30731d10d21"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "stacksjs/action-releaser",
+      "sha": "b19a3dcf46aec137478b11489440436c5f5ba0b2",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 3,
+        "timed-out": 1,
+        "failed": 1
+      },
+      "candidate_pass_rate": 60.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/besting",
+      "sha": "7f52fb37492738e669aaf786c86eacbb41cb57b5",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 8,
+        "unsupported": 46
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 8
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/dynamodb-tooling",
+      "sha": "97c56be94cafa4d3ac7a9e310d44052051c77218",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "bun_passed": 2,
+      "both_passed": 1,
+      "home_gaps": 1,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/ts-aax",
+      "sha": "68fb143c35389299bc2c2676719635345d90ddc3",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "failed": 2,
+        "passed": 3
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/ts-bmp",
+      "sha": "fe90a74cba13e98ce6d071628b7ba9f2cbfb5092",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-countries",
+      "sha": "3dccda922db67ef5d4490fe4eb07e68d6a473879",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-inputs",
+      "sha": "116691ad99b6bbc755ba437507f2744667c6f756",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 4,
+        "passed": 7,
+        "unsupported": 4
+      },
+      "candidate_pass_rate": 46.7,
+      "reference_counts": {
+        "failed": 3,
+        "passed": 4
+      },
+      "bun_passed": 4,
+      "both_passed": 4,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/ts-jpeg",
+      "sha": "2fc57c3c589f14d590e4bd9cf8febde34759424b",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 1,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 20.0,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "bun_passed": 2,
+      "both_passed": 0,
+      "home_gaps": 2,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/ts-printers",
+      "sha": "e79c05a69d38b3a7f13606dd5e2e7275e8b81a3e",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "passed": 5,
+        "failed": 1
+      },
+      "candidate_pass_rate": 71.4,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-webp",
+      "sha": "60799776f3f2c0a6463fbc9e06e62217598600bd",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-whatsapp",
+      "sha": "184365ad11e96d6af406fc6565f5f76a663f8107",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/vite-plugin-local",
+      "sha": "2325284a04ab4f203fc2507132c2d6e36a192e29",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "candidate_pass_rate": 80.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    }
+  ],
+  "parity": {
+    "matched_checks": 45,
+    "bun_passed": 31,
+    "both_passed": 18,
+    "home_gaps": 13,
+    "home_gap_failed": 10,
+    "home_gap_unsupported": 2,
+    "home_gap_other": 1,
+    "both_failed": 14,
+    "home_only_passed": 0,
+    "parity_rate": 58.1,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/ts-aax",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-printers",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/ts-jpeg",
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 0,
+        "home_gaps": 2,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/action-releaser",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-bmp",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-countries",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-webp",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/vite-plugin-local",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/dynamodb-tooling",
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 1,
+        "home_gaps": 1,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 7,
+      "repos": 7,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/ts-aax",
+        "stacksjs/ts-bmp",
+        "stacksjs/ts-countries",
+        "stacksjs/ts-jpeg",
+        "stacksjs/ts-printers"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 4,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-tooling",
+        "stacksjs/ts-inputs",
+        "stacksjs/ts-jpeg"
+      ]
+    },
+    {
+      "signature": "test-failed",
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting",
+        "stacksjs/ts-inputs",
+        "stacksjs/ts-whatsapp"
+      ]
+    },
+    {
+      "signature": "missing-module:very-happy-dom",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 3,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting"
+      ]
+    },
+    {
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/ts-aax",
+        "stacksjs/ts-printers"
+      ]
+    },
+    {
+      "signature": "module-init-failed",
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/action-releaser",
+        "stacksjs/ts-inputs"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-inputs"
+      ]
+    },
+    {
+      "signature": "missing-module:bun-plugin-dtsx",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting"
+      ]
+    },
+    {
+      "signature": "Error: Expected 0 to be 32",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/ts-aax"
+      ]
+    },
+    {
+      "signature": "Error: [object Object]",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/dynamodb-tooling"
+      ]
+    },
+    {
+      "signature": "missing-bin:build.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting"
+      ]
+    },
+    {
+      "signature": "missing-module:buddy-bot",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting"
+      ]
+    },
+    {
+      "signature": "missing-module:node:buffer",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/ts-jpeg"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/dynamodb-tooling"
+      ]
+    },
+    {
+      "signature": "timeout",
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/action-releaser"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 52,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting",
+        "stacksjs/dynamodb-tooling",
+        "stacksjs/ts-inputs",
+        "stacksjs/ts-jpeg"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 13,
+      "repos": 9,
+      "bun_passing_checks": 8,
+      "sample_repos": [
+        "stacksjs/besting",
+        "stacksjs/dynamodb-tooling",
+        "stacksjs/ts-aax",
+        "stacksjs/ts-bmp",
+        "stacksjs/ts-countries"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 5,
+      "repos": 4,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "stacksjs/besting",
+        "stacksjs/ts-aax",
+        "stacksjs/ts-jpeg",
+        "stacksjs/ts-printers"
+      ]
+    },
+    {
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting",
+        "stacksjs/ts-inputs",
+        "stacksjs/ts-whatsapp"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-inputs"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/action-releaser",
+        "stacksjs/ts-inputs"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting",
+        "stacksjs/ts-jpeg"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/besting"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/dynamodb-tooling"
+      ]
+    },
+    {
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/action-releaser"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 11,
+    "controlled_improvements": 4,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "stacksjs/action-releaser",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/action-releaser",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/action-releaser",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-tooling",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: CLI aax --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-bmp",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-bmp",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-bmp",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-countries",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-countries",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-countries",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": ".: module initialization ./packages/ts-inputs/dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": "packages/ts-inputs: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": "packages/ts-inputs: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: CLI print --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: CLI printers --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-webp",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-webp",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-whatsapp",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-whatsapp",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/vite-plugin-local",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-local",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-local",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-local",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "stacksjs/besting",
+        "label": ".: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "newly_executed": [
+      {
+        "repository": "stacksjs/action-releaser",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/besting",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/besting",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/besting",
+        "label": "packages/benchmarks: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/besting",
+        "label": "packages/besting: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dynamodb-tooling",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: CLI aax --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-bmp",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-bmp",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-countries",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-countries",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": ".: module initialization ./packages/ts-inputs/dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": "packages/ts-inputs: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-inputs",
+        "label": "packages/ts-inputs: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-jpeg",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: CLI print --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: CLI printers --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-webp",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-webp",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-whatsapp",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-whatsapp",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/vite-plugin-local",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-local",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/ts-aax",
+        "label": ".: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-printers",
+        "label": ".: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 58.1
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1151,
+      "commit": "c5126a436a14dea798b52cde67a97878f702cb25",
+      "url": "https://github.com/home-lang/home/pull/1151",
+      "files_changed": 4,
+      "fixes": [
+        "Emit complete 16-byte AES-CBC blocks and arbitrary AES-CTR chunks incrementally from createCipheriv/createDecipheriv update() with CBC IV chaining and 128-bit CTR counter tracking in tool_node_extras.js (live-verified on stacksjs/ts-aax: test/index.test.ts 9/10 -> 10/10 and test/remuxer.test.ts 2/4 -> 4/4, 14/14 pass)",
+        "Support native zig-js Blob/File and FormData bodies asynchronously across HomeRequest, HomeResponse, clone(), .body, and fetch(), add HomeResponse.prototype.formData(), and always install globalThis.Request = HomeRequest in tool_app_host.js (live-verified on stacksjs/besting packages/besting/test/wave3-http-contracts-security.test.ts: 3/4 -> 4/4 pass)",
+        "Capture and restore full parser checkpoint on speculative conditional-colon typed-arrow parses in tryParseArrowAfterParen() in packages/ts_parser/src/ts_parser.zig so ternary parenthesized expressions before ': () => ...' rewind cleanly without emitting TS1003 (live-verified on Vite 6.4.3 dep-Dm0c1Wj2.js 1,504,207 bytes + zig build test -Dfilter=ts_parser + ts_conformance parserArrowFunctionExpression)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home e0a9313db71322786ddc4106725bfcc9653b149f + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested Stacks TypeScript libraries (Batch A + Batch B), bringing cumulative local Darwin coverage to 82 tracked repositories.",
+    "Prior Wave 11-12 PRs (#1148, #1149, #1150) merged into home-lang/home main (5ec03e0542) while Wave 13 was in progress; Wave 13 PR #1151 is rebased directly on 5ec03e0542 (note stacksjs/ts-jpeg's sole build error Cannot resolve 'node:buffer' on e0a9313db7 is already resolved by merged PR #1149).",
+    "Full Bun-passing parity on baseline e0a9313db7: stacksjs/ts-whatsapp (100% parity: build + typecheck + src/index.ts + ./dist/index.js pass; test fails on both Bun & Home) and stacksjs/ts-inputs (100% parity: 4/4 Bun-passing checks pass across root test/typecheck and packages/ts-inputs build/typecheck). High baseline parity (66.7%): stacksjs/ts-countries, stacksjs/ts-bmp, stacksjs/ts-webp, stacksjs/action-releaser, stacksjs/vite-plugin-local (each passing 2/3 Bun checks with only tsc step budget/timeout or webp test step budget remaining).",
+    "Remaining Wave 13 gaps retained honestly: ts-aax and ts-printers bun build --compile (legitimately unsupported exit 78), ts-jpeg and ts-webp pure-TS codec test step budget exceeded, dynamodb-tooling build 1024 MiB RSS cap (121 pure JS/TS tests pass; only Docker daemon tests fail on both Bun & Home), besting missing very-happy-dom/bunfig workspace deps (fails on both Bun & Home) plus verbatimSymlinks/mockEnv/SQLite serialization gaps, and zig-js evaluation step budget / 300s timeout on tsc checks.",
+    "Local Darwin arm64 triage evidence only \u2014 separate from Linux CI qualification."
+  ]
+}
