@@ -1,0 +1,1183 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-24",
+  "scope": "local-darwin-arm64-wave14-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "5ec03e054287caaf59813bcc607f27f100edee04",
+    "suite_ref": "900eb34347842fc9b6ffb03863dea951419fabe0",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "ae3908f44744338cff59d652576ff851aaafbef2677dacdcc6e3839be4169edc",
+      "engine/zig-out/lib/libzig-js.a": "a6813996360cd7dbcef6861aef9d764d5257aa253ac987cef42b0fad40d1127f"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "chrisbbreuer/rollup-plugin-dts",
+      "sha": "798211d4ec71a90dcc18b3aaae67918bfe72cabf",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 20.0,
+      "reference_counts": {
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 0,
+      "home_gaps": 2,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "chrisbbreuer/vcs",
+      "sha": "b4dc2e1e35fdd562d808c65bf0faaa80f2cecc26",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 6,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/better-dx",
+      "sha": "036e08e86edb424cf437f94492e44d82efcc6876",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "passed": 6
+      },
+      "candidate_pass_rate": 85.7,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/buddy",
+      "sha": "c7e36b3ba577399c257916d4a8c6f4c7caf9aa93",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 5
+      },
+      "candidate_pass_rate": 22.2,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/bun-plugin-unocss",
+      "sha": "34089390518d39bcd1e5c480a2a9cc3d7623a1f2",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 2,
+        "failed": 3
+      },
+      "candidate_pass_rate": 40.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-avif",
+      "sha": "0351be3c4a5877110b04eda76371d90fa0d0b874",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 1,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 20.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/ts-css-legacy",
+      "sha": "ebe0241a4934b28503086a18636437a7c27c0ca1",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 6
+      },
+      "candidate_pass_rate": 20.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-heic",
+      "sha": "8955bdd4882ab8b6e156243a0dc20451c1608768",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 40.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-starter",
+      "sha": "a591a5f780566253fbaa847682e7ae934d47c7fa",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/ts-starter-monorepo",
+      "sha": "a3a320aa706a92aff31b4cd68d19b3c05a03e185",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 6,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 75.0,
+      "reference_counts": {
+        "passed": 5
+      },
+      "bun_passed": 5,
+      "both_passed": 3,
+      "home_gaps": 2,
+      "parity_rate": 60.0
+    },
+    {
+      "repository": "stacksjs/vite-plugin-dotenvx",
+      "sha": "b2a2d126c1211a72c87a26e2eab953f70ac4fceb",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 2,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 40.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/vite-plugin-layouts",
+      "sha": "91970c0905e185811321c505e288977c8e5b2e49",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 5
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "failed": 3,
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    }
+  ],
+  "parity": {
+    "matched_checks": 42,
+    "bun_passed": 35,
+    "both_passed": 13,
+    "home_gaps": 22,
+    "home_gap_failed": 20,
+    "home_gap_unsupported": 2,
+    "home_gap_other": 0,
+    "both_failed": 7,
+    "home_only_passed": 0,
+    "parity_rate": 37.1,
+    "top_gap_repos": [
+      {
+        "name": "chrisbbreuer/vcs",
+        "matched": 5,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-avif",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-starter-monorepo",
+        "matched": 5,
+        "bun_passed": 5,
+        "both_passed": 3,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 60.0
+      },
+      {
+        "name": "stacksjs/buddy",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/bun-plugin-unocss",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/ts-css-legacy",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/ts-heic",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/vite-plugin-dotenvx",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "chrisbbreuer/rollup-plugin-dts",
+        "matched": 2,
+        "bun_passed": 2,
+        "both_passed": 0,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/better-dx",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/vite-plugin-layouts",
+        "matched": 6,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 3,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 8,
+      "repos": 7,
+      "bun_passing_checks": 6,
+      "sample_repos": [
+        "chrisbbreuer/vcs",
+        "stacksjs/bun-plugin-unocss",
+        "stacksjs/ts-avif",
+        "stacksjs/ts-css-legacy",
+        "stacksjs/ts-heic"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 7,
+      "repos": 5,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/buddy",
+        "stacksjs/ts-avif",
+        "stacksjs/ts-css-legacy",
+        "stacksjs/ts-heic",
+        "stacksjs/vite-plugin-dotenvx"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-avif",
+        "stacksjs/ts-css-legacy",
+        "stacksjs/ts-heic",
+        "stacksjs/ts-starter",
+        "stacksjs/vite-plugin-dotenvx"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Unexpected token",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 4,
+      "repos": 3,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/vcs",
+        "stacksjs/bun-plugin-unocss",
+        "stacksjs/vite-plugin-layouts"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/rollup-plugin-dts",
+        "stacksjs/ts-starter-monorepo",
+        "stacksjs/vite-plugin-layouts"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/bin/cli.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/vcs",
+        "stacksjs/ts-css-legacy",
+        "stacksjs/ts-starter"
+      ]
+    },
+    {
+      "signature": "missing-module:es-errors/type",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 3,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/vcs"
+      ]
+    },
+    {
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/better-dx",
+        "stacksjs/ts-starter-monorepo"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/src/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/vcs",
+        "stacksjs/buddy"
+      ]
+    },
+    {
+      "signature": "missing-module:bun-plugin-dtsx",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-starter"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/bin/stacks.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/buddy"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Cannot declare a const variable twice: 'require'.",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/bun-plugin-unocss"
+      ]
+    },
+    {
+      "signature": "TypeError: Yargs is not a function. (In 'Yargs([])', 'Yargs' is an instance of O\u2026",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "chrisbbreuer/rollup-plugin-dts"
+      ]
+    },
+    {
+      "signature": "missing-module:virtual:generated-layouts",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/vite-plugin-layouts"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/bin/entry.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/buddy"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 20,
+      "repos": 8,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/rollup-plugin-dts",
+        "chrisbbreuer/vcs",
+        "stacksjs/buddy",
+        "stacksjs/ts-avif",
+        "stacksjs/ts-css-legacy"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 13,
+      "repos": 8,
+      "bun_passing_checks": 9,
+      "sample_repos": [
+        "chrisbbreuer/rollup-plugin-dts",
+        "chrisbbreuer/vcs",
+        "stacksjs/bun-plugin-unocss",
+        "stacksjs/ts-avif",
+        "stacksjs/ts-css-legacy"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 7,
+      "repos": 5,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/buddy",
+        "stacksjs/ts-avif",
+        "stacksjs/ts-css-legacy",
+        "stacksjs/ts-heic",
+        "stacksjs/vite-plugin-dotenvx"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 5,
+      "repos": 3,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/vcs",
+        "stacksjs/bun-plugin-unocss",
+        "stacksjs/vite-plugin-layouts"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 4,
+      "repos": 3,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/better-dx",
+        "stacksjs/ts-starter",
+        "stacksjs/ts-starter-monorepo"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/rollup-plugin-dts",
+        "stacksjs/ts-starter-monorepo",
+        "stacksjs/vite-plugin-layouts"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/browser",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 6,
+    "controlled_improvements": 12,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "chrisbbreuer/rollup-plugin-dts",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/better-dx",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/better-dx",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-plugin-unocss",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bun-plugin-unocss",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-avif",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-css-legacy",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-css-legacy",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-heic",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: CLI ts-starter-monorepo --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: module initialization ./dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/vite-plugin-dotenvx",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-dotenvx",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: module initialization dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "regressed": [],
+    "newly_executed": [
+      {
+        "repository": "chrisbbreuer/vcs",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "chrisbbreuer/vcs",
+        "label": "packages/vcs: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/better-dx",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/better-dx",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bun-plugin-unocss",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bun-plugin-unocss",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-avif",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-css-legacy",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-heic",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: CLI ts-starter-monorepo --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: module initialization ./dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/vite-plugin-dotenvx",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: module initialization dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-layouts",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/better-dx",
+        "label": ".: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-starter-monorepo",
+        "label": "packages/my-project: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 37.1
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1152,
+      "commit": "821406052836b6c040c6e4e92a303f12cd6a3d60",
+      "url": "https://github.com/home-lang/home/pull/1152",
+      "files_changed": 5,
+      "fixes": [
+        "Ignore missing tsconfig.json extends inside node_modules/ in packages/runtime/src/jsc/tool_paths.zig while preserving strict InvalidRuntimeConfig rejection for user-project tsconfig files (unblocks @ljharb/* packages like typed-array-buffer/es-errors; live-verified on chrisbbreuer/vcs: packages/vcs/src/index.ts and home test flip from InvalidRuntimeConfig crash to 26/26 pass)",
+        "Unwrap Node 22+ require(esm) 'module.exports' named exports in tool_modules.js load() (both fresh and cached) and tool_bundler.js __makeReq() while preserving full ESM namespace on import (live-verified on chrisbbreuer/rollup-plugin-dts: c8@12 / yargs@18 --version and --help pass instead of TypeError: Yargs is not a function)",
+        "Wrap Bun.build bundled ESM module factories in an inner arrow scope in tool_bundler.js emitModuleFactory() so top-level `const require = createRequire(import.meta.url)` does not collide with factory parameters (live-verified on stacksjs/bun-plugin-unocss: build.ts + ./dist/index.js flip from SyntaxError: Cannot declare a const variable twice: 'require' to pass)",
+        "Skip optional `run` token after `--workspaces` / `--filter` in tool_runner.zig workspace driver (live-verified on stacksjs/ts-starter-monorepo: `home run --workspaces run test` flips from `script \"run\" not found` to pass)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home 5ec03e054287caaf59813bcc607f27f100edee04 (incorporating merged Wave 11-12 PRs #1148, #1149, #1150) + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested tracked repositories (Batch A + Batch B), bringing cumulative local Darwin coverage to 94 tracked repositories.",
+    "Zero regressions across all 12 repositories (+22 improved checks, 12 controlled at same SHA; +20 newly executed checks; Bun-passing parity 10.4% -> 37.1%).",
+    "Full Bun-passing parity on 5ec03e0542: stacksjs/ts-starter (100% parity: 1/1; test passes, build/typecheck fail on both Bun & Home). High parity (60-66.7%): stacksjs/better-dx (2/3: test + typecheck + all 4 dist/src module init checks pass; only bun run compile is unsupported), stacksjs/vite-plugin-layouts (2/3: root build + test + all 3 module init checks pass), stacksjs/ts-starter-monorepo (3/5: root test + typecheck + workspace test + module init + CLI pass; root `bun --workspaces run build` fixed by PR #1152).",
+    "Two Wave 14 parser failures on 5ec03e0542 \u2014 chrisbbreuer/rollup-plugin-dts (`rollup@4.67.4/dist/bin/rollup:79707: TS1005`) and stacksjs/vite-plugin-layouts (`ansis@3.17.0/index.js:1430: TS1003`) \u2014 are caused by the exact ternary parenthesized-expression arrow lookahead bug already fixed in open PR #1151.",
+    "Remaining Wave 14 gaps retained honestly: @unocss/extractor-arbitrary-variants regex literal rejected by pinned zig-js@v0.2.5 (`bun-plugin-unocss` test), ts-avif/ts-heic/vite-plugin-dotenvx/buddy/ts-css-legacy 1024 MiB local RSS cap on builds/large tests, ts-heic pure-TS HEVC test step budget, and zig-js evaluation step budget on tsc checks.",
+    "Local Darwin arm64 triage evidence only \u2014 separate from Linux CI qualification."
+  ]
+}
