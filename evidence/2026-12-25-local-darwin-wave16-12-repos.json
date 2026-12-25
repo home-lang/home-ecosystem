@@ -1,0 +1,4890 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-25",
+  "scope": "local-darwin-arm64-wave16-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "06655455c4337a37b59f954f50ece843d1259b6b",
+    "suite_ref": "f219a8903013cb98cb01599570d6a2aa5f1dfe59",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "3ac050aa4e5434c76613a8d6b2ac29c4b3b89688a837c89f2fc25db891fc9418",
+      "engine/zig-out/lib/libzig-js.a": "fc3e69d7dde2613aaaf4c31d8f20ab1341d1c2f1df6c6135727e53ccf7d5506a"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "chrisbbreuer/tsup",
+      "sha": "8b122592d58ab82e390a570d7d47188d2946bcf4",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "unsupported": 3
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 2
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/date-picker",
+      "sha": "ba4fff12d1bdb972ff62520540b031e72b525181",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "timed-out": 2,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/stamped",
+      "sha": "21a72c0832daed0286f10c248d5c476d881d37f1",
+      "scopes": 92,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 167,
+        "unsupported": 174,
+        "passed": 64,
+        "timed-out": 1,
+        "not-run": 224
+      },
+      "candidate_pass_rate": 10.2,
+      "reference_counts": {
+        "not-run": 246
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/ts-charts",
+      "sha": "d0b8009e6944e1540d97683887a45974c58ab9b1",
+      "scopes": 36,
+      "failed": true,
+      "candidate_counts": {
+        "timed-out": 2,
+        "failed": 11,
+        "passed": 149,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 91.4,
+      "reference_counts": {
+        "passed": 68,
+        "failed": 5
+      },
+      "bun_passed": 68,
+      "both_passed": 60,
+      "home_gaps": 8,
+      "parity_rate": 88.2
+    },
+    {
+      "repository": "stacksjs/ts-cli",
+      "sha": "1c78ebc7a5cb4911352aa1786a8f2c240a5bbab4",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 7,
+        "failed": 2
+      },
+      "candidate_pass_rate": 77.8,
+      "reference_counts": {
+        "passed": 6
+      },
+      "bun_passed": 6,
+      "both_passed": 4,
+      "home_gaps": 2,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-faker",
+      "sha": "b6e7f84db76fc4cccbb43a3f1912733e029d1471",
+      "scopes": 52,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 55,
+        "passed": 155,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 73.1,
+      "reference_counts": {
+        "passed": 55,
+        "failed": 49
+      },
+      "bun_passed": 55,
+      "both_passed": 49,
+      "home_gaps": 6,
+      "parity_rate": 89.1
+    },
+    {
+      "repository": "stacksjs/ts-logs",
+      "sha": "ea65f34a235ecc330db6d402337ba81445251c51",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "failed": 1,
+        "passed": 5
+      },
+      "candidate_pass_rate": 71.4,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/ts-presentation",
+      "sha": "8e64c8eaec84d348c14726527714c85155b78e19",
+      "scopes": 10,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 32,
+        "failed": 6,
+        "timed-out": 1,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 78.0,
+      "reference_counts": {
+        "passed": 7,
+        "failed": 3
+      },
+      "bun_passed": 7,
+      "both_passed": 4,
+      "home_gaps": 3,
+      "parity_rate": 57.1
+    },
+    {
+      "repository": "stacksjs/ts-remote-desk",
+      "sha": "99dc83c7f41c274fae252508881ac3e676cc3fe6",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 6,
+        "failed": 1
+      },
+      "candidate_pass_rate": 85.7,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-vpn",
+      "sha": "a39302908d2a104d384b47b9d30e54c66f753d68",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 8,
+        "failed": 1
+      },
+      "candidate_pass_rate": 88.9,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/ts-wysiwyg",
+      "sha": "6d822ed78dc335ab57aee976e53e14e468267820",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 1,
+        "unsupported": 7
+      },
+      "candidate_pass_rate": 9.1,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/vite-plugin-tauri",
+      "sha": "1dfbd1f3e26545d1ddffa36c06de063447df4a19",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 8,
+        "unsupported": 1,
+        "passed": 1
+      },
+      "candidate_pass_rate": 10.0,
+      "reference_counts": {
+        "failed": 7,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    }
+  ],
+  "parity": {
+    "matched_checks": 464,
+    "bun_passed": 150,
+    "both_passed": 123,
+    "home_gaps": 27,
+    "home_gap_failed": 21,
+    "home_gap_unsupported": 3,
+    "home_gap_other": 3,
+    "both_failed": 293,
+    "home_only_passed": 21,
+    "parity_rate": 82.0,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/ts-charts",
+        "matched": 73,
+        "bun_passed": 68,
+        "both_passed": 60,
+        "home_gaps": 8,
+        "both_failed": 5,
+        "home_only_passed": 0,
+        "parity_rate": 88.2
+      },
+      {
+        "name": "stacksjs/ts-faker",
+        "matched": 104,
+        "bun_passed": 55,
+        "both_passed": 49,
+        "home_gaps": 6,
+        "both_failed": 49,
+        "home_only_passed": 0,
+        "parity_rate": 89.1
+      },
+      {
+        "name": "stacksjs/ts-presentation",
+        "matched": 10,
+        "bun_passed": 7,
+        "both_passed": 4,
+        "home_gaps": 3,
+        "both_failed": 3,
+        "home_only_passed": 0,
+        "parity_rate": 57.1
+      },
+      {
+        "name": "stacksjs/ts-wysiwyg",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-cli",
+        "matched": 6,
+        "bun_passed": 6,
+        "both_passed": 4,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-logs",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/ts-remote-desk",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/ts-vpn",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "stacksjs/date-picker",
+        "matched": 3,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 2,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "not-run",
+      "category": "unexecuted",
+      "label": "Not executed (budget or abort)",
+      "checks": 224,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/storage",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 109,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 99,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/tsup",
+        "stacksjs/stamped",
+        "stacksjs/ts-charts",
+        "stacksjs/ts-faker",
+        "stacksjs/ts-wysiwyg"
+      ]
+    },
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 49,
+      "repos": 4,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/ts-faker",
+        "stacksjs/ts-wysiwyg",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "signature": "tsc:TS6059",
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 49,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-faker"
+      ]
+    },
+    {
+      "signature": "missing-bin:./storage/framework/core/buddy/src/cli.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 10,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 8,
+      "repos": 4,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/ts-charts",
+        "stacksjs/ts-faker",
+        "stacksjs/ts-presentation",
+        "stacksjs/ts-wysiwyg"
+      ]
+    },
+    {
+      "signature": "timeout",
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 6,
+      "repos": 4,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "stacksjs/date-picker",
+        "stacksjs/stamped",
+        "stacksjs/ts-charts",
+        "stacksjs/ts-presentation"
+      ]
+    },
+    {
+      "signature": "SyntaxError: invalid regular expression",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 5,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/cli.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 5,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    },
+    {
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "stacksjs/ts-faker",
+        "stacksjs/ts-logs",
+        "stacksjs/ts-presentation"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "signature": "test-failed",
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "signature": "ReferenceError: Can't find variable: document",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-charts",
+        "stacksjs/ts-presentation"
+      ]
+    },
+    {
+      "signature": "Error: Snapshot \"prompts (isCI = true) text renders cancelled value if one s\u2026",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/ts-cli"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unexecuted",
+      "label": "Not executed (budget or abort)",
+      "checks": 224,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 187,
+      "repos": 12,
+      "bun_passing_checks": 13,
+      "sample_repos": [
+        "chrisbbreuer/tsup",
+        "stacksjs/date-picker",
+        "stacksjs/stamped",
+        "stacksjs/ts-charts",
+        "stacksjs/ts-cli"
+      ]
+    },
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 175,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/tsup",
+        "stacksjs/date-picker",
+        "stacksjs/stamped",
+        "stacksjs/ts-charts",
+        "stacksjs/ts-faker"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 49,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/ts-faker"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 14,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 8,
+      "repos": 4,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "stacksjs/ts-charts",
+        "stacksjs/ts-faker",
+        "stacksjs/ts-presentation",
+        "stacksjs/ts-wysiwyg"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 7,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 6,
+      "repos": 4,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "stacksjs/date-picker",
+        "stacksjs/stamped",
+        "stacksjs/ts-charts",
+        "stacksjs/ts-presentation"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 4,
+      "repos": 3,
+      "bun_passing_checks": 4,
+      "sample_repos": [
+        "stacksjs/ts-faker",
+        "stacksjs/ts-logs",
+        "stacksjs/ts-presentation"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped",
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/date-picker"
+      ]
+    },
+    {
+      "category": "native-addon",
+      "label": "Native addon (.node) unsupported",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/vite-plugin-tauri"
+      ]
+    },
+    {
+      "category": "zero-invocations",
+      "label": "Exited 0 without invoking Home",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/stamped"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 6,
+    "added_repositories": [
+      "stacksjs/ts-cli",
+      "stacksjs/ts-logs",
+      "stacksjs/ts-presentation",
+      "stacksjs/ts-remote-desk",
+      "stacksjs/ts-vpn",
+      "stacksjs/ts-wysiwyg"
+    ],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 2,
+    "controlled_improvements": 27,
+    "controlled_regressions": 20,
+    "improved": [
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ai: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/analytics: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/api: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cache: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/charts: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/charts: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/charts: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/chat: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/collections: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/composables: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/config: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/config: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cron: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/desktop: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/development: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/docs: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/docs: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/docs: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/enums: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/env: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/faker: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/git: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/github: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/health: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/http: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/lint: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/array/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/axis/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/graph/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/scale/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/time-format/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/time/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: module initialization ./packages/ts-charts/src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/array: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/array: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/array: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/array: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/axis: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/axis: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/axis: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/axis: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/brush: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/brush: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/brush: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/brush: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/chord: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/chord: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/chord: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/color: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/color: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/color: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/contour: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/contour: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/contour: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunator: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunator: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunator: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunay: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunay: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunay: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunay: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dispatch: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dispatch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dispatch: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/drag: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/drag: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/drag: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dsv: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dsv: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dsv: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ease: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ease: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ease: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/fetch: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/fetch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/fetch: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/force: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/force: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/force: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/format: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/format: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/format: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/geo: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/geo: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/geo: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/geo: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: module initialization ./dist/layered.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/hierarchy: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/hierarchy: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/hierarchy: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/hierarchy: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/internmap: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/internmap: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/internmap: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/interpolate: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/interpolate: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/interpolate: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/path: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/path: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/path: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/polygon: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/polygon: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/polygon: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/quadtree: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/quadtree: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/quadtree: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/random: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/random: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/random: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale-chromatic: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale-chromatic: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale-chromatic: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/selection: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/selection: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/selection: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/shape: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/shape: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/shape: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time-format: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time-format: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time-format: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/timer: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/timer: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/timer: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/transition: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/transition: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/transition: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ts-charts: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/zoom: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/zoom: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/zoom: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: CLI @stacksjs/ts-faker --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: CLI mock --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: module initialization ./packages/core/dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/af-za: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/af-za: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/af: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/af: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ar: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ar: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/az: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/az: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI fake --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI faker --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI mock --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI ts-faker --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: module initialization ./dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/cs: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/da: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/da: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de-at: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de-at: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de-ch: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de-ch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ca: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ca: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-gb: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-gb: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-gh: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-gh: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-hk: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-hk: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ie: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ie: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-in: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-in: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ng: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ng: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-us: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-us: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-za: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-za: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/eo: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/eo: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/es-mx: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/es-mx: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/es: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fa: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fa: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fi: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fi: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-be: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-be: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-ca: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-ca: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-ch: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-ch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-lu: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-lu: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-sn: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-sn: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/he: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/he: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/hi: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/hi: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/it: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/it: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ja: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ja: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ko: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ko: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/nl: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/nl: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pl: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pl: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pt-mz: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pt-mz: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pt: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pt: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/sv: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/sv: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/tl: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/tl: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/tr: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/tr: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/uk: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/uk: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh-cn: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh-cn: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh-tw: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh-tw: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zu-za: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zu-za: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zu: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zu: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/vite-plugin-tauri",
+        "label": "packages/vite-plugin-tauri: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/path: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/path: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/registry: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/registry: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/repl: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/repl: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/shell: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/shell: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/skills: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/skills: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slugs: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slugs: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/sms: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/sms: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/strings: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/strings: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tinker: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tinker: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tunnel: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tunnel: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      }
+    ],
+    "newly_executed": [
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/actions: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ai: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/alias: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/analytics: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/api: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/arrays: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/auth: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/browser: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/buddy: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/build: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cache: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/calendar-api: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/charts: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/chat: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cli: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cloud: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cms: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/collections: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/commerce: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/composables: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/config: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/cron: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/database: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/datetime: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/deploy: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/desktop: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/development: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/dns: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/docs: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/email: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/enums: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/env: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/error-handling: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/faker: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/git: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/github: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/health: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/http: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/i18n: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/lint: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/logging: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/notifications: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/objects: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/orm: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "timed-out",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/array: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/array: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/axis: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/axis: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/brush: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/brush: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/chord: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/chord: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/color: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/color: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/contour: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/contour: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunator: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunator: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunay: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/delaunay: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dispatch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dispatch: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/drag: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/drag: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dsv: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/dsv: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ease: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ease: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/fetch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/fetch: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/force: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/force: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/format: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/format: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/geo: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/geo: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: module initialization ./dist/layered.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/graph: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/hierarchy: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/hierarchy: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/internmap: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/internmap: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/interpolate: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/interpolate: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/path: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/path: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/polygon: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/polygon: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/quadtree: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/quadtree: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/random: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/random: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale-chromatic: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale-chromatic: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/scale: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/selection: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/selection: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/shape: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/shape: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time-format: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time-format: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/time: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/timer: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/timer: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/transition: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/transition: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/ts-charts: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/zoom: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-charts",
+        "label": "packages/zoom: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: CLI @stacksjs/ts-faker --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: CLI mock --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: module initialization ./packages/core/dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/af-za: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/af: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ar: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/az: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI fake --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI faker --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI mock --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: CLI ts-faker --help",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: module initialization ./dist/src/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/cs: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/da: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de-at: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de-ch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/de: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ca: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-gb: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-gh: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-hk: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ie: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-in: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-ng: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-us: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en-za: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/en: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/eo: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/es-mx: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/es: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fa: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fi: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-be: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-ca: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-ch: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-lu: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr-sn: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/fr: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/he: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/hi: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/it: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ja: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/ko: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/nl: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pl: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pt-mz: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/pt: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/sv: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/tl: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/tr: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/uk: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh-cn: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh-tw: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zh: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zu-za: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/zu: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/vite-plugin-tauri",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-tauri",
+        "label": "packages/vite-plugin-tauri: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/vite-plugin-tauri",
+        "label": "packages/vite-plugin-tauri: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/path: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/path: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/payments: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/payments: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/payments: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/payments: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/push: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/push: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/push: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/push: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/query-builder: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/query-builder: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/query-builder: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/query-builder: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/queue: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/queue: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/queue: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/queue: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/realtime: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/realtime: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/realtime: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/realtime: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/registry: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/registry: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/registry: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/registry: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/repl: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/repl: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/repl: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/repl: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/router: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/router: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/router: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/router: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/scheduler: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/scheduler: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/scheduler: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/scheduler: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/search-engine: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/search-engine: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/search-engine: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/search-engine: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/security: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/security: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/security: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/security: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/server: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/server: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/server: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/server: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/shell: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/shell: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/shell: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/shell: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/skills: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/skills: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/skills: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/skills: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slug: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slug: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slug: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slug: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slugs: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slugs: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slugs: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/slugs: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/sms: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/sms: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/sms: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/sms: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/socials: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/socials: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/socials: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/socials: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/storage: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/storage: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/storage: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/strings: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/strings: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/strings: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/strings: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/testing: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/testing: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/testing: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/testing: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tinker: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tinker: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tinker: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tinker: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tunnel: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tunnel: module initialization ./src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tunnel: module initialization src/index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/tunnel: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/types: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/types: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/types: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/types: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ui: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ui: module initialization ./src/components.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ui: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ui: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/ui: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/utils: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/utils: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/utils: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/utils: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/validation: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/validation: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/validation: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/validation: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/whois: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/whois: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/whois: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/core/whois: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/docs: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/libs/functions: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/orm: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/orm: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/server: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stamped",
+        "label": "storage/framework/server: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/ts-faker",
+        "label": "packages/core: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": false
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 82.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1156,
+      "commits": [
+        "17b09d419c2a056e3d7ce01a04ec7eb8a71f8a90",
+        "cc3e372cb281f52fc7d6ab10f030f6726ed57438"
+      ],
+      "url": "https://github.com/home-lang/home/pull/1156",
+      "files_changed": 7,
+      "commits_breakdown": [
+        "17b09d419 (4 files): Bun.spawn ReadableStream pipes in packages/runtime/src/jsc/tool_app_host.js + WebSocket default binaryType='nodebuffer' and globalThis.navigator in packages/runtime/src/jsc/tool_node_compat_ext.js + ESM-first Home.resolveModule in packages/runtime/src/jsc/tool_modules.js + runtime regression test",
+        "cc3e372cb (3 files): externally overwritten spyOn re-install with stale-restore guard in packages/runtime/src/jsc/tool_function_mocks.js + Bun-formatted toMatchInlineSnapshot and parent-directory bunfig.toml preload discovery in packages/runtime/src/jsc/tool_bun_test.js + runtime regression test"
+      ],
+      "fixes": [
+        "Wrap Bun.spawn stdout/stderr pipes (and Bun.stdin.stream()) in genuine globalThis.ReadableStream instances backed by the native pipe reader while retaining underlying pipe refs for child exit tracking (packages/runtime/src/jsc/tool_app_host.js) so third-party Response implementations like happy-dom (FetchBodyUtility.js checks body instanceof ReadableStream) drain child pipes instead of stringifying EventEmitter to '[object Object]' (stacksjs/ts-logs test/console-streams.test.ts)",
+        "Default WebSocket.binaryType to 'nodebuffer' (matching Bun, plus 'uint8array' support) and expose standard configurable globalThis.navigator (packages/runtime/src/jsc/tool_node_compat_ext.js); live-verified on stacksjs/ts-remote-desk (full test suite 23/23 pass: desk.test.ts 9/9, manager.test.ts 5/5, near-features.test.ts 9/9 up from 8/9)",
+        "Try ESM (importMode=true) before CJS fallback in Home.resolveModule (packages/runtime/src/jsc/tool_modules.js) and walk up parent directories in discoverBunfigPreloads resolving relative preloads against path.dirname(bunfigPath) (packages/runtime/src/jsc/tool_bun_test.js); live-verified on stacksjs/ts-charts packages/contour (17/17 pass) and packages/drag (5/5 pass), both previously failing before test execution with 'cannot resolve module very-happy-dom from '",
+        "Retire stale spy entries in spyOn when external code directly overwrote target[key] and prevent stale mockRestore() calls from clobbering newer spies (packages/runtime/src/jsc/tool_function_mocks.js); live-verified on stacksjs/ts-logs test/formatter.test.ts (32/32 pass, plus bun_function_mocks.mjs 30/30 pass)",
+        "Format toMatchInlineSnapshot values with formatBunSnapshot and support optional property matchers (packages/runtime/src/jsc/tool_bun_test.js); live-verified on stacksjs/ts-presentation packages/parser (all 3 test files pass: timesplit.test.ts 1/1, timestring.test.ts 2/2, utils.test.ts 4/4)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home 06655455c4337a37b59f954f50ece843d1259b6b + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested tracked repositories (Batch A + Batch B), bringing cumulative local Darwin coverage to 118 tracked repositories.",
+    "Combined Bun-passing parity reached 123/150 (82.0%) \u2014 up from 10.4% baseline (+244 improved checks, 27 controlled at same SHA; +176 newly executed checks). All 20 baseline diff regressions are solely stacksjs/stamped (a 99-scope full Stacks app) exhausting its per-repo 30-minute wall-clock budget (passed -> not-run); zero functional regressions occurred across all 12 repositories.",
+    "Top Bun-passing parity on 06655455c4: stacksjs/vite-plugin-tauri (100.0%: 1/1), stacksjs/ts-faker (89.1%: 49/55), stacksjs/ts-charts (88.2%: 60/68), stacksjs/ts-cli (66.7%: 4/6), stacksjs/ts-vpn (66.7%: 2/3), stacksjs/ts-remote-desk (66.7%: 2/3), and stacksjs/ts-presentation (57.1%: 4/7).",
+    "Five Wave 16 runtime/test blockers across stacksjs/ts-remote-desk, stacksjs/ts-presentation (packages/parser), stacksjs/ts-charts (packages/contour, packages/drag, packages/zoom), and stacksjs/ts-logs (console-streams & formatter) are fixed and live-verified in open home-lang/home PR #1156.",
+    "Remaining Wave 16 gaps retained honestly: stacksjs/ts-vpn geo-cache.test.ts hits RegExp backtracking limit in pinned zig-js@v0.2.5 (already addressed in open PR zig-utils/zig-js#1284); stacksjs/ts-presentation packages/client tests call new Bun.WebView (absent host API); stacksjs/ts-cli prompt snapshots miss trailing cursor block/underscore; stacksjs/ts-charts packages/scale hits circular default export in packages/interpolate/dist/index.js and SI prefix formatting; stacksjs/ts-faker locale-loader tests fail resolving @mock-locale/*; stacksjs/ts-faker/ts-logs/ts-presentation bun build --compile / bun build --target node remain explicit unsupported (exit 78); stacksjs/ts-wysiwyg and large builds hit the 1024 MiB local RSS cap or step budget; stacksjs/date-picker vue-tsc and stacksjs/stamped exhausted command/repo time budgets.",
+    "Local Darwin arm64 triage evidence only \u2014 separate from Linux CI qualification."
+  ]
+}
