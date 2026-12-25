@@ -1,0 +1,1044 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-25",
+  "scope": "local-darwin-arm64-wave15-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "60c0849f99509e630aa11837c3d212ba7b2ad5ba",
+    "suite_ref": "f4b2367c1e15508cdd5860edb5e4b103a43adb62",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "2a029385a23e15a1f16cb96cfc2308078eadfcf8478bec4b9d19f87b502b96ea",
+      "engine/zig-out/lib/libzig-js.a": "0e1c4239ad9c3229662e762ce01a38c12401b74ec3548f48c3eeb7fbac41cefa"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "chrisbbreuer/very-good-adblock",
+      "sha": "a581b371b19216e466d440e5a590ab48c11895dd",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "unsupported": 3,
+        "passed": 2
+      },
+      "candidate_pass_rate": 25.0,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 4
+      },
+      "bun_passed": 2,
+      "both_passed": 1,
+      "home_gaps": 1,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/barista",
+      "sha": "f6a3a707510c870d229958a72680a85b429f5b2d",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 1,
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 1,
+      "home_gaps": 1,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/calendar",
+      "sha": "1c02d801fed5c605d4d037818fb6fab60fe1a787",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 3
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/hush",
+      "sha": "c1e37228093d5d3527e994a56c3ae9c256fc8852",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 2
+      },
+      "candidate_pass_rate": 66.7,
+      "reference_counts": {
+        "failed": 1,
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/image-optimization",
+      "sha": "f98c2d6d707c277247398406585cb426db0a0908",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 1,
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 1,
+      "home_gaps": 1,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/launchpad",
+      "sha": "742adfdbf7883842757b5a65402ffcd02ce22c71",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "bun_passed": 2,
+      "both_passed": 0,
+      "home_gaps": 2,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/pomodoro",
+      "sha": "58fa82401e47e585da42d218ae2be76c6ab9ed78",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/raycast",
+      "sha": "802da99a7c1a4c72782c88999704382b4f8eb1ae",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 25.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/redline",
+      "sha": "95f8bcff2d5a62467f4a3c70e5d2ca2fb4be6f7d",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 4
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/stackblitz",
+      "sha": "c96b2282ed2621183c27e04b9319b194feff95e9",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "passed": 2
+      },
+      "candidate_pass_rate": 66.7,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/table",
+      "sha": "4083816ebf2966cd138d13d79361a1e2b490e525",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 3
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/vite-plugin-routes",
+      "sha": "42a7c083610d9fc145753b4f86d795275417f2b5",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 1,
+        "unsupported": 11
+      },
+      "candidate_pass_rate": 6.7,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    }
+  ],
+  "parity": {
+    "matched_checks": 37,
+    "bun_passed": 25,
+    "both_passed": 14,
+    "home_gaps": 11,
+    "home_gap_failed": 10,
+    "home_gap_unsupported": 1,
+    "home_gap_other": 0,
+    "both_failed": 12,
+    "home_only_passed": 0,
+    "parity_rate": 56.0,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/redline",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/raycast",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/launchpad",
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 0,
+        "home_gaps": 2,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/stackblitz",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "chrisbbreuer/very-good-adblock",
+        "matched": 6,
+        "bun_passed": 2,
+        "both_passed": 1,
+        "home_gaps": 1,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/barista",
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 1,
+        "home_gaps": 1,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/image-optimization",
+        "matched": 3,
+        "bun_passed": 2,
+        "both_passed": 1,
+        "home_gaps": 1,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 4,
+      "repos": 4,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/hush",
+        "stacksjs/image-optimization",
+        "stacksjs/raycast",
+        "stacksjs/vite-plugin-routes"
+      ]
+    },
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/raycast",
+        "stacksjs/redline",
+        "stacksjs/vite-plugin-routes"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 3,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/raycast",
+        "stacksjs/vite-plugin-routes"
+      ]
+    },
+    {
+      "signature": "crash:SIGABRT",
+      "category": "crash",
+      "label": "Runtime crash or signal",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock",
+        "stacksjs/launchpad"
+      ]
+    },
+    {
+      "signature": "test-failed",
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/barista",
+        "stacksjs/launchpad"
+      ]
+    },
+    {
+      "signature": "Error: Craft packaging requires a native executable, received: <work>",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/barista"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Unexpected token",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/redline"
+      ]
+    },
+    {
+      "signature": "SyntaxError: invalid regular expression",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/image-optimization"
+      ]
+    },
+    {
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/stackblitz"
+      ]
+    },
+    {
+      "signature": "missing-bin:build.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock"
+      ]
+    },
+    {
+      "signature": "missing-module:<work>",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock"
+      ]
+    },
+    {
+      "signature": "missing-module:@rollup/rollup-darwin-arm64.",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/redline"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/stx/native",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/pomodoro"
+      ]
+    },
+    {
+      "signature": "missing-module:node:process",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/pomodoro"
+      ]
+    },
+    {
+      "signature": "missing-module:virtual:generated-layouts",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/redline"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 13,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock",
+        "stacksjs/raycast",
+        "stacksjs/vite-plugin-routes"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 8,
+      "repos": 6,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock",
+        "stacksjs/barista",
+        "stacksjs/pomodoro",
+        "stacksjs/raycast",
+        "stacksjs/redline"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 4,
+      "repos": 4,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/hush",
+        "stacksjs/image-optimization",
+        "stacksjs/raycast",
+        "stacksjs/vite-plugin-routes"
+      ]
+    },
+    {
+      "category": "crash",
+      "label": "Runtime crash or signal",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock",
+        "stacksjs/launchpad"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/pomodoro",
+        "stacksjs/stackblitz"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/image-optimization",
+        "stacksjs/redline"
+      ]
+    },
+    {
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/barista",
+        "stacksjs/launchpad"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock",
+        "stacksjs/launchpad"
+      ]
+    },
+    {
+      "category": "missing-test-runner",
+      "label": "Unsupported test runner or flag",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/very-good-adblock"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/vite-plugin-routes"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 6,
+    "controlled_improvements": 8,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "stacksjs/barista",
+        "label": ".: typecheck",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/calendar",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/calendar",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/calendar",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/hush",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/pomodoro",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/raycast",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stackblitz",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/table",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/table",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/table",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "regressed": [],
+    "newly_executed": [
+      {
+        "repository": "stacksjs/barista",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/calendar",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/calendar",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/hush",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/hush",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/image-optimization",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/image-optimization",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/launchpad",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/launchpad",
+        "label": ".: typecheck",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/pomodoro",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/raycast",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/stackblitz",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/table",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/table",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "lost_execution": [],
+    "parity_before": 10.4,
+    "parity_after": 56.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1155,
+      "commits": [
+        "337a37117fa07980ac2f34d3badbd4b8b99fa352",
+        "56d059ac960af746387957b6e47be94b7a38d71d"
+      ],
+      "url": "https://github.com/home-lang/home/pull/1155",
+      "files_changed": 7,
+      "commits_breakdown": [
+        "337a37117 (3 files): TSX lexical sanitizer JSX/template/comment/regex/generic-arrow state machine in packages/ts_driver/src/ts_driver.zig + qualified type-name keyword members (TokenKind.isKeyword()) in packages/ts_parser/src/ts_parser.zig + runtime regression test",
+        "56d059ac9 (4 files): top-level --preload/-r/--require routing & execution in src/main.zig and packages/runtime/src/jsc/tool_runner.zig + file:// URL normalization and safe ESM/CJS fallback in Home.mockModule (packages/runtime/src/jsc/tool_modules.js) + runtime regression test"
+      ],
+      "fixes": [
+        "Track explicit JSX depth and nested code/expression/tag/template frames in sanitizeTsxLexSource (packages/ts_driver/src/ts_driver.zig), skipping JS comments, strings, templates, regexes, and generic arrow params (<T,>, <T extends ...>) so backslashes are only neutralized inside JSX attribute strings and genuine JSX text (live-verified on stacksjs/raycast: build.ts flips from src/components/DetailsView.tsx:451 TS1005 to PASS; 240/240 ts_driver tests and full JSX ts_conformance pass)",
+        "Accept TokenKind.isKeyword() on the RHS of qualified type references in parseTypeReferenceWithOptionalChainDiagnostic (packages/ts_parser/src/ts_parser.zig), matching parseImportType and typeof qualified names (live-verified on stacksjs/vite-plugin-routes: src/core/treeNodeValue.ts:5229 TreeNodeType.static and all src/*.ts files transpile cleanly with zero errors)",
+        "Route top-level --preload, -r, and --require flags to tool_runner.runUnifiedCli (src/main.zig), execute preloads before direct scripts, run, eval, and test (packages/runtime/src/jsc/tool_runner.zig), and normalize file:// URLs from import.meta.resolve(...) with safe ESM/CJS fallback in Home.mockModule (packages/runtime/src/jsc/tool_modules.js) (live-verified on stacksjs/barista: test/store-submission.test.ts flips from 0 pass / 4 fail to 4/4 PASS)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home 60c0849f99509e630aa11837c3d212ba7b2ad5ba (incorporating merged Wave 13-14 PRs #1151 and #1152) + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested tracked repositories (Batch A + Batch B), bringing cumulative local Darwin coverage to 106 tracked repositories.",
+    "Zero regressions across all 12 repositories (+11 improved checks, 8 controlled at same SHA; +14 newly executed checks; 0 lost execution; Bun-passing parity 10.4% -> 56.0%).",
+    "Five repositories reached 100.0% Bun-passing parity on 60c0849f99: stacksjs/calendar (2/2 parity, 3/3 candidate), stacksjs/table (2/2 parity, 3/3 candidate), stacksjs/hush (2/2: test + typecheck), stacksjs/pomodoro (1/1: test), and stacksjs/vite-plugin-routes (1/1: vitest run). stacksjs/stackblitz reached 66.7% (2/3: test + typecheck pass).",
+    "Three Wave 15 consumer failures on 60c0849f99 (stacksjs/raycast build.ts DetailsView.tsx TS1005, stacksjs/vite-plugin-routes src/core/treeNodeValue.ts TreeNodeType.static TS0, and stacksjs/barista test/store-submission.test.ts --preload + file:// mock.module) are fixed and live-verified in open home-lang/home PR #1155.",
+    "Remaining Wave 15 gaps retained honestly: chrisbbreuer/very-good-adblock build and stacksjs/launchpad build hit the pinned zig-js@v0.2.5 / zig-regex UTF-8 boundary panic (StringCell: truncated WTF-8 sequence) already tracked in open PR zig-utils/zig-js#1285; stacksjs/redline vite-ssg build now clears Vite 6 and ansis (via merged PR #1151) and reaches native Rollup addon @rollup/rollup-darwin-arm64; stacksjs/image-optimization hits invalid regex syntax in pinned zig-js@v0.2.5; stacksjs/vite-plugin-routes runtime import of mlly hits a zig-js@v0.2.5 SyntaxError; stacksjs/barista test/update-route.test.ts requires non-JS .stx/.pdf asset loading; stacksjs/barista build, stacksjs/stackblitz build, and tsc checks hit the 1024 MiB local RSS cap or zig-js evaluation step budget.",
+    "Local Darwin arm64 triage evidence only \u2014 separate from Linux CI qualification."
+  ]
+}
