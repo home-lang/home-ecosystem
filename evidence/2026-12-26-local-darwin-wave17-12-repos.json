@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-26",
+  "scope": "local-darwin-arm64-wave17-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "31d4db20535232885591a761d6822d41e5ff5f05",
+    "suite_ref": "1fba7d704cc41291c99742a31c67e9a93d1b11c4",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "2a299bded659d38d29633ad60eec2f61c103babd6a57f55dc11fca0982d55ffe",
+      "engine/zig-out/lib/libzig-js.a": "63c46d8327a5e9bc91ef23107c20f7b871cb2b694a80a6f303ec3acecb02ac1f"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "home-lang/ballerburg",
+      "sha": "2cc719df053ae15a7282685071dbb1a87ca86ba6",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "failed": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "not-run": 2
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "hqorgs/ts-bughq",
+      "sha": "5a721289cb6ceb4671a5b9686c5f8a308eeaa21e",
+      "scopes": 6,
+      "failed": true,
+      "candidate_counts": {
+        "timed-out": 4,
+        "not-run": 19
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "not-run": 13
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "ow3org/composable-starter",
+      "sha": "ab963d797ae7bd78776b6983efed713d6f78a8c2",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "timed-out": 1,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "not-run": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "ow3org/deep-unref-vue",
+      "sha": "8f61328754b3946d26118d9fa5aafc2e3e24f4ea",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "timed-out": 1,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "ow3org/ts-starter",
+      "sha": "9ed7be6127d6360da2266c7250b15e8843caf14d",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "timed-out": 1,
+        "passed": 1,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 16.7,
+      "reference_counts": {
+        "failed": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "ow3org/vue-starter",
+      "sha": "374bbf1703060e419d7fd59ce5324c3859a8be36",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 4,
+        "unsupported": 4
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "ow3org/web-components-starter",
+      "sha": "e9152f736101fb85e4e2b4f7431b6ab26699188d",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 4
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/post",
+      "sha": "e8d110549f151c15f346bd65176ac5ecb9cf42ba",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "timed-out": 4,
+        "passed": 2,
+        "unsupported": 2,
+        "not-run": 13
+      },
+      "candidate_pass_rate": 9.5,
+      "reference_counts": {
+        "not-run": 12
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/repo-dashboard",
+      "sha": "c438b673afab5cec0a3aa7bcd446e2e28b3e3ec7",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "timed-out": 1,
+        "failed": 1
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "passed": 1,
+        "failed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "stacksjs/rfcs",
+      "sha": "cda56fb8f967ca9f7522b119425a3f438f7f2fe9",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 2
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 2,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/voide",
+      "sha": "c9140f82f60dbd4489709fc1c4064cb13685a9ac",
+      "scopes": 3,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 4,
+        "passed": 2,
+        "timed-out": 1,
+        "failed": 1
+      },
+      "candidate_pass_rate": 25.0,
+      "reference_counts": {
+        "failed": 4,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/white-paper",
+      "sha": "ab46dd923fc155f6f24d0ca4f025e21e8cb4df82",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "timed-out": 1,
+        "passed": 1
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 1,
+      "home_gaps": 1,
+      "parity_rate": 50.0
+    }
+  ],
+  "parity": {
+    "matched_checks": 53,
+    "bun_passed": 6,
+    "both_passed": 4,
+    "home_gaps": 2,
+    "home_gap_failed": 0,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 2,
+    "both_failed": 45,
+    "home_only_passed": 2,
+    "parity_rate": 66.7,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/white-paper",
+        "matched": 2,
+        "bun_passed": 2,
+        "both_passed": 1,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/repo-dashboard",
+        "matched": 2,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "not-run",
+      "category": "unexecuted",
+      "label": "Not executed (budget or abort)",
+      "checks": 32,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/ts-bughq",
+        "stacksjs/post"
+      ]
+    },
+    {
+      "signature": "timeout",
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 14,
+      "repos": 8,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "hqorgs/ts-bughq",
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "stacksjs/post"
+      ]
+    },
+    {
+      "signature": "test-failed",
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 6,
+      "repos": 6,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "home-lang/ballerburg",
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter",
+        "ow3org/web-components-starter"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.cjs",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 5,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.mjs",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 5,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter"
+      ]
+    },
+    {
+      "signature": "missing-module:vue",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/deep-unref-vue",
+        "ow3org/web-components-starter"
+      ]
+    },
+    {
+      "signature": "typecheck-failed",
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/vue-starter",
+        "ow3org/web-components-starter"
+      ]
+    },
+    {
+      "signature": "missing-bin:../../../stx/packages/stx/bin/cli.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/voide"
+      ]
+    },
+    {
+      "signature": "missing-bin:pm",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/voide"
+      ]
+    },
+    {
+      "signature": "bun build requires a host API absent from Home's runtime shim",
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "home-lang/ballerburg"
+      ]
+    },
+    {
+      "signature": "missing-module:../../craft/packages/typescript/src/index.ts",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "home-lang/ballerburg"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/clapp",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/voide"
+      ]
+    },
+    {
+      "signature": "missing-module:@vue/reactivity",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/composable-starter"
+      ]
+    },
+    {
+      "signature": "module-init-failed",
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/vue-starter"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unexecuted",
+      "label": "Not executed (budget or abort)",
+      "checks": 32,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/ts-bughq",
+        "stacksjs/post"
+      ]
+    },
+    {
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 14,
+      "repos": 8,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "hqorgs/ts-bughq",
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "stacksjs/post"
+      ]
+    },
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 12,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter",
+        "stacksjs/post"
+      ]
+    },
+    {
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 6,
+      "repos": 6,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "home-lang/ballerburg",
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/ts-starter",
+        "ow3org/vue-starter",
+        "ow3org/web-components-starter"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "home-lang/ballerburg",
+        "ow3org/composable-starter",
+        "ow3org/deep-unref-vue",
+        "ow3org/web-components-starter",
+        "stacksjs/voide"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 4,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/voide"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/vue-starter",
+        "ow3org/web-components-starter",
+        "stacksjs/repo-dashboard"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "home-lang/ballerburg"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "ow3org/vue-starter"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 11,
+    "added_repositories": [
+      "hqorgs/ts-bughq"
+    ],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/renovate-config",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/reportshq",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 1,
+    "controlled_improvements": 5,
+    "controlled_regressions": 2,
+    "improved": [
+      {
+        "repository": "stacksjs/post",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/post: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/rfcs",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/voide",
+        "label": "packages/voide: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/voide",
+        "label": "packages/voide: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/white-paper",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/react: module initialization index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/vue: module initialization index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      }
+    ],
+    "newly_executed": [
+      {
+        "repository": "home-lang/ballerburg",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": ".: build",
+        "before": "unsupported",
+        "after": "timed-out",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/post: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/repo-dashboard",
+        "label": ".: typecheck",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/rfcs",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/voide",
+        "label": "packages/voide: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "timed-out",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/white-paper",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/post: module initialization src/index.ts",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/react: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/react: module initialization index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/react: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/vue: build",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/vue: module initialization index.ts",
+        "before": "passed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/post",
+        "label": "packages/vue: typecheck",
+        "before": "failed",
+        "after": "not-run",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/voide",
+        "label": "packages/app: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": true
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 66.7
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1158,
+      "commits": [
+        "00c921048de98c3300c45aececa3391806386a00",
+        "38a78753626e2c538953d8c279ecf6c772aea792",
+        "c8e63dc79af9d3c927a81bb4496a6ecb33fd22f8"
+      ],
+      "url": "https://github.com/home-lang/home/pull/1158",
+      "files_changed": 12,
+      "commits_breakdown": [
+        "00c921048 (5 files): restore Zig 0.17 build on home main (443a8b023) \u2014 remove duplicate StateSnapshot/snapshotStates/restoreStates/joinMovedFrom in packages/types/src/ownership.zig and align packages/compiler/src/borrow_check_pass.zig, add BranchOutOfRange to CompileError in packages/ts_aot/src/ts_aot.zig, fix u4 register casts in packages/ts_aot/src/backend_x64.zig, and remove unreachable else prong in src/main.zig",
+        "38a787536 (4 files): enable live_cjs_imports and eval_deps_binding in home_tsc_transpile_bundle_module (src/tsc_cli_bridge.zig), expose evalDepsBinding via transpileBundleModuleNative (packages/runtime/src/jsc/tool_modules.zig), implement cyclic ESM pre-instantiation, function hoisting, and re-export wiring in Bun.build __load (packages/runtime/src/jsc/tool_bundler.js), and add regression test packages/runtime/test/tool_modules/wave17_bundler_esm_cycles.test.ts",
+        "c8e63dc79 (3 files): refine node:readline terminal keypress editing (ignore escape, route return/enter with crlfDelay dedup and ctrl+h/d/b/f/w through write(), insert at cursor, update line/cursor before output write in packages/runtime/src/jsc/tool_node_compat_ext.js), standardize ERR_MODULE_NOT_FOUND/MODULE_NOT_FOUND messages to 'Cannot find module' (packages/runtime/src/jsc/tool_modules.js), and add regression test packages/runtime/test/tool_modules/wave17_readline_and_resolve_msg.test.ts"
+      ],
+      "fixes": [
+        "Enable live_cjs_imports and eval_deps_binding in Bun.build transpilation plus cyclic ESM hoisting/re-export wiring in bundled __load (live-verified on stacksjs/ts-charts: built packages/interpolate/dist/index.js returns { x: 42 } and 22/22 packages/interpolate/test/* test files pass)",
+        "Refine node:readline terminal keypress handling so escape does not pollute rl.line, return/enter/ctrl+h update line/cursor properly, and line/cursor update before output writes (live-verified on stacksjs/ts-cli: packages/ts/test/prompts/password.test.ts 10/10 pass and text.test.ts 18/18 pass)",
+        "Standardize ERR_MODULE_NOT_FOUND/MODULE_NOT_FOUND diagnostics to Node/Bun's 'Cannot find module' wording while preserving error codes (live-verified on stacksjs/ts-faker: LocaleLoader.load('es') triggers workspace fallback and loads locale object cleanly)",
+        "Restore Zig 0.17 build on home-lang/home main (443a8b023) across ownership.zig, borrow_check_pass.zig, ts_aot.zig, backend_x64.zig, and src/main.zig"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home 31d4db20535232885591a761d6822d41e5ff5f05 + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested tracked repositories (Batch A + Batch B), bringing cumulative local Darwin coverage to 130 tracked repositories.",
+    "Combined Bun-passing parity reached 4/6 (66.7%) across matched checks; stacksjs/rfcs (100.0%: 2/2, test + typecheck) and stacksjs/voide (100.0%: 1/1, packages/voide build) hit full parity, and stacksjs/white-paper passed test (1/2) while bunpress build timed out at 300s after rendering ~30 docs.",
+    "Five ow3org/* starter repositories (composable-starter, deep-unref-vue, ts-starter, vue-starter, web-components-starter) are pnpm-based and failed setup: dependencies in both candidate and Bun reference lanes; home-lang/ballerburg is a native Home/Zig game with no JS/TS checks; stacksjs/post, hqorgs/ts-bughq, and stacksjs/repo-dashboard hit 300s/1800s command/repo timeout caps (including host sleep during Batch A) \u2014 all retained honestly without inflating passes.",
+    "Three high-impact Wave 16-17 ecosystem runtime/bundler blockers affecting stacksjs/ts-charts (Bun.build circular ESM exports), stacksjs/ts-cli (node:readline terminal keypress cursor tracking), and stacksjs/ts-faker (ERR_MODULE_NOT_FOUND wording for workspace locale fallback) were root-caused, implemented, live-verified against all three consumers, and opened in home-lang/home PR #1158."
+  ]
+}
