@@ -1,0 +1,1513 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-28",
+  "scope": "local-darwin-arm64-wave18-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "4746d13666170a5902a71a083be185c944b930c4",
+    "home_branch": "fix/wave18-sourcemap-tsconfig-bundler-perf (on top of main d0c1a71d7)",
+    "suite_ref": "5b67c81a5fe418c919e8950a102979dc356d4c33",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.1857+3c46da14d",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "9dc6b0044ad915f621ebb6471fe135f24c34b6551fa7c60521bfc82de9fc7097",
+      "engine/zig-out/lib/libzig-js.a": "c457b72924b2abf22a0a56acf09ce695c23d153b720df9df41a0207f1a403631"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "chrisbbreuer/erbamarkets",
+      "sha": "2f202411c87d19ceb05d5e9a62703e050ff93b66",
+      "scopes": 10,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 11,
+        "unsupported": 18,
+        "passed": 2
+      },
+      "candidate_pass_rate": 6.5,
+      "reference_counts": {
+        "passed": 5,
+        "failed": 9
+      },
+      "bun_passed": 5,
+      "both_passed": 1,
+      "home_gaps": 4,
+      "parity_rate": 20.0
+    },
+    {
+      "repository": "stacksjs/bench-review",
+      "sha": "cec376b4bafa82cc560991af87813b67de0db4c4",
+      "scopes": 10,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 7,
+        "passed": 4,
+        "unsupported": 18
+      },
+      "candidate_pass_rate": 13.8,
+      "reference_counts": {
+        "passed": 3,
+        "failed": 9
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "stacksjs/browser",
+      "sha": "1c9ba33ccc2f7cfdba3b27f1eace65502ae82b13",
+      "scopes": 7,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 9,
+        "passed": 4,
+        "unsupported": 8
+      },
+      "candidate_pass_rate": 19.0,
+      "reference_counts": {
+        "failed": 6,
+        "passed": 4
+      },
+      "bun_passed": 4,
+      "both_passed": 3,
+      "home_gaps": 1,
+      "parity_rate": 75.0
+    },
+    {
+      "repository": "stacksjs/buddy-wheels",
+      "sha": "5392695a7fbf22db75fc5763e390b522ae76fd4f",
+      "scopes": 7,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 8,
+        "passed": 4,
+        "unsupported": 8,
+        "timed-out": 1
+      },
+      "candidate_pass_rate": 19.0,
+      "reference_counts": {
+        "failed": 7,
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 3,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/devtools",
+      "sha": "d03ec3eb701f779f95fc8b80b54c872d055ecf83",
+      "scopes": 6,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1,
+        "passed": 3,
+        "failed": 7
+      },
+      "candidate_pass_rate": 27.3,
+      "reference_counts": {
+        "passed": 3,
+        "failed": 5
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "stacksjs/dtsx.org",
+      "sha": "2224236b07e8aa2905ff12923c734a90c1c8f273",
+      "scopes": 6,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 8,
+        "passed": 4,
+        "unsupported": 6
+      },
+      "candidate_pass_rate": 22.2,
+      "reference_counts": {
+        "failed": 4,
+        "passed": 5
+      },
+      "bun_passed": 5,
+      "both_passed": 3,
+      "home_gaps": 2,
+      "parity_rate": 60.0
+    },
+    {
+      "repository": "stacksjs/protocol",
+      "sha": "7cd65bbfdcabbf40f382a1578fa6c9015f40b9c6",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "stacksjs/rappid",
+      "sha": "0aace1c31a20f2da85566a6325a45ed718087348",
+      "scopes": 11,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 11,
+        "passed": 4,
+        "unsupported": 20
+      },
+      "candidate_pass_rate": 11.4,
+      "reference_counts": {
+        "passed": 6,
+        "failed": 11
+      },
+      "bun_passed": 6,
+      "both_passed": 3,
+      "home_gaps": 3,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/reportshq",
+      "sha": "9d7d58a243d776228c43aa41bdf427548bb65859",
+      "scopes": 13,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 13,
+        "passed": 5,
+        "unsupported": 35
+      },
+      "candidate_pass_rate": 9.4,
+      "reference_counts": {
+        "failed": 16,
+        "passed": 4
+      },
+      "bun_passed": 4,
+      "both_passed": 2,
+      "home_gaps": 2,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "stacksjs/system-cleaner",
+      "sha": "740463c7998930ba571a4ad2799f962df5efe6fe",
+      "scopes": 8,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 5,
+        "passed": 23,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 76.7,
+      "reference_counts": {
+        "passed": 11,
+        "failed": 5
+      },
+      "bun_passed": 11,
+      "both_passed": 10,
+      "home_gaps": 1,
+      "parity_rate": 90.9
+    },
+    {
+      "repository": "zig-utils/zig-garmin",
+      "sha": "3b73ccce208b07d3fda00d0b7bf0800a17ff14e9",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 2,
+        "failed": 1
+      },
+      "candidate_pass_rate": 66.7,
+      "reference_counts": {
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 1,
+      "home_gaps": 1,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "zig-utils/zig-oura",
+      "sha": "5523d1ccaabcb2224a62b1f337f31727b0789b6d",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 3,
+        "failed": 1
+      },
+      "candidate_pass_rate": 75.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    }
+  ],
+  "parity": {
+    "matched_checks": 123,
+    "bun_passed": 50,
+    "both_passed": 32,
+    "home_gaps": 18,
+    "home_gap_failed": 16,
+    "home_gap_unsupported": 2,
+    "home_gap_other": 0,
+    "both_failed": 65,
+    "home_only_passed": 8,
+    "parity_rate": 64.0,
+    "top_gap_repos": [
+      {
+        "name": "chrisbbreuer/erbamarkets",
+        "matched": 14,
+        "bun_passed": 5,
+        "both_passed": 1,
+        "home_gaps": 4,
+        "both_failed": 8,
+        "home_only_passed": 1,
+        "parity_rate": 20.0
+      },
+      {
+        "name": "stacksjs/rappid",
+        "matched": 17,
+        "bun_passed": 6,
+        "both_passed": 3,
+        "home_gaps": 3,
+        "both_failed": 10,
+        "home_only_passed": 1,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/dtsx.org",
+        "matched": 9,
+        "bun_passed": 5,
+        "both_passed": 3,
+        "home_gaps": 2,
+        "both_failed": 3,
+        "home_only_passed": 1,
+        "parity_rate": 60.0
+      },
+      {
+        "name": "stacksjs/reportshq",
+        "matched": 20,
+        "bun_passed": 4,
+        "both_passed": 2,
+        "home_gaps": 2,
+        "both_failed": 14,
+        "home_only_passed": 2,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "stacksjs/devtools",
+        "matched": 8,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 5,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "stacksjs/system-cleaner",
+        "matched": 16,
+        "bun_passed": 11,
+        "both_passed": 10,
+        "home_gaps": 1,
+        "both_failed": 5,
+        "home_only_passed": 0,
+        "parity_rate": 90.9
+      },
+      {
+        "name": "stacksjs/browser",
+        "matched": 10,
+        "bun_passed": 4,
+        "both_passed": 3,
+        "home_gaps": 1,
+        "both_failed": 5,
+        "home_only_passed": 1,
+        "parity_rate": 75.0
+      },
+      {
+        "name": "stacksjs/bench-review",
+        "matched": 12,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 8,
+        "home_only_passed": 1,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "zig-utils/zig-oura",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "zig-utils/zig-garmin",
+        "matched": 2,
+        "bun_passed": 2,
+        "both_passed": 1,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 67,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.cjs",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 15,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 12,
+      "repos": 7,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/devtools",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "signature": "missing-bin:build.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 10,
+      "repos": 8,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 9,
+      "repos": 6,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org",
+        "stacksjs/rappid"
+      ]
+    },
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 8,
+      "repos": 4,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/buddy-wheels",
+        "stacksjs/devtools",
+        "stacksjs/dtsx.org",
+        "stacksjs/reportshq"
+      ]
+    },
+    {
+      "signature": "missing-bin:vite",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 8,
+      "repos": 4,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/rappid",
+        "stacksjs/reportshq"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Unexpected token",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 6,
+      "repos": 6,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org",
+        "stacksjs/rappid"
+      ]
+    },
+    {
+      "signature": "missing-module:../core/build/src",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 6,
+      "repos": 6,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/rappid"
+      ]
+    },
+    {
+      "signature": "TypeError: undefined is not an object (evaluating 'module.log.error')",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 6,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "signature": "test-failed",
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/rappid",
+        "stacksjs/reportshq",
+        "zig-utils/zig-garmin"
+      ]
+    },
+    {
+      "signature": "Error: Glob: FileNotFound",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/bench-review",
+        "stacksjs/rappid",
+        "stacksjs/reportshq"
+      ]
+    },
+    {
+      "signature": "missing-module:<work>",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/rappid",
+        "stacksjs/reportshq",
+        "stacksjs/system-cleaner"
+      ]
+    },
+    {
+      "signature": "module-init-failed",
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/devtools",
+        "stacksjs/rappid",
+        "stacksjs/reportshq"
+      ]
+    },
+    {
+      "signature": "tsc:TS5058",
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/rappid",
+        "stacksjs/reportshq",
+        "stacksjs/system-cleaner"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 96,
+      "repos": 8,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 39,
+      "repos": 11,
+      "bun_passing_checks": 5,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/devtools"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 18,
+      "repos": 8,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 12,
+      "repos": 7,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/devtools",
+        "stacksjs/dtsx.org"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 9,
+      "repos": 6,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org",
+        "stacksjs/rappid"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 9,
+      "repos": 6,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/bench-review",
+        "stacksjs/browser",
+        "stacksjs/buddy-wheels",
+        "stacksjs/dtsx.org",
+        "stacksjs/rappid"
+      ]
+    },
+    {
+      "category": "test-failure",
+      "label": "Test suite failed (see log)",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 3,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/bench-review",
+        "stacksjs/rappid",
+        "stacksjs/reportshq",
+        "zig-utils/zig-garmin"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 5,
+      "repos": 4,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/erbamarkets",
+        "stacksjs/rappid",
+        "stacksjs/reportshq",
+        "stacksjs/system-cleaner"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 3,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/devtools",
+        "stacksjs/rappid",
+        "stacksjs/reportshq"
+      ]
+    },
+    {
+      "category": "missing-host-api",
+      "label": "Missing Home/Node/Bun API",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "stacksjs/devtools",
+        "stacksjs/reportshq"
+      ]
+    },
+    {
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/buddy-wheels"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/buddy",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 7,
+    "controlled_improvements": 7,
+    "controlled_regressions": 2,
+    "improved": [
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bench-review",
+        "label": "storage/framework/orm: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bench-review",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/browser",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/browser",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy-wheels",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy-wheels",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/devtools",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/devtools",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rappid",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rappid",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": ".: test",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "packages/stacks: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/clean: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/clean: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/clean: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/cli: CLI system-cleaner --help",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/cli: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/cli: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/cli: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/core: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/core: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/disk: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/disk: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/disk: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/monitor: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/monitor: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/uninstall: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/uninstall: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "zig-utils/zig-garmin",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "zig-utils/zig-garmin",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "zig-utils/zig-oura",
+        "label": ".: build",
+        "before": "failed",
+        "after": "passed",
+        "controlled": true
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": ".: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": "storage/framework/orm: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": true
+      }
+    ],
+    "newly_executed": [
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "chrisbbreuer/erbamarkets",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/bench-review",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/bench-review",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/browser",
+        "label": "storage/framework/server: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/browser",
+        "label": "storage/framework/server: module initialization dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/browser",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/browser",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy-wheels",
+        "label": "storage/framework/server: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy-wheels",
+        "label": "storage/framework/server: module initialization dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy-wheels",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/buddy-wheels",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/devtools",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/devtools",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "benchmarks: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "storage/framework/server: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "storage/framework/server: module initialization dist/index.js",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/dtsx.org",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/protocol",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      },
+      {
+        "repository": "stacksjs/rappid",
+        "label": "storage/framework/defaults/ide/vscode: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rappid",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rappid",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/rappid",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "packages/stacks: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/reportshq",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/clean: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/cli: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/core: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "packages/disk: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/system-cleaner",
+        "label": "storage/framework/defaults/ide/vscode: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "zig-utils/zig-garmin",
+        "label": ".: module initialization ./dist/index.js",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": true
+      },
+      {
+        "repository": "zig-utils/zig-garmin",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": true
+      }
+    ],
+    "lost_execution": [
+      {
+        "repository": "stacksjs/devtools",
+        "label": ".: build",
+        "before": "failed",
+        "after": "unsupported",
+        "controlled": true
+      }
+    ],
+    "parity_before": 10.4,
+    "parity_after": 64.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1159,
+      "commits": [
+        "85ca149482413d58b600fafc9e58a274c2c158f5",
+        "4746d13666170a5902a71a083be185c944b930c4"
+      ],
+      "url": "https://github.com/home-lang/home/pull/1159",
+      "files_changed": 6,
+      "commits_breakdown": [
+        "85ca14948 (3 files): O(1) source-map lookup via pure-ASCII line-start subtraction and 1024-byte UTF-16 checkpoints in packages/ts_emit/src/source_map.zig, incremental shiftGeneratedCursor across temp-scope splices in packages/ts_emit/src/js_emit.zig, and Zig 0.17.0-dev compat length check in packages/ts_checker/src/check.zig",
+        "4746d1366 (3 files): missing tsconfig.json extends fallback matching Bun 1.4.4 in packages/runtime/src/jsc/tool_paths.zig, indexOf-accelerated scanStaticRequires in packages/runtime/src/jsc/tool_bundler.js, and regression test packages/runtime/test/tool_modules/wave18_sourcemap_and_tsconfig_extends.test.ts"
+      ],
+      "fixes": [
+        "Eliminate O(N^2) source-map rescanning on large single-line minified bundles in packages/ts_emit/src/source_map.zig and packages/ts_emit/src/js_emit.zig (live-verified on stacksjs/dtsx.org: @stacksjs/buddy/dist/cli.js --version dropped from 300s timeout to 0.19s; >1,500x speedup)",
+        "Tolerate missing tsconfig.json extends targets at runtime in packages/runtime/src/jsc/tool_paths.zig while still honoring local compilerOptions.paths/baseUrl and rejecting malformed JSONC/cycles (eliminated TS5083/InvalidRuntimeConfig across all Stacks subpackages; storage/framework/server test flipped to PASS in 0.92s)",
+        "Accelerate scanStaticRequires in packages/runtime/src/jsc/tool_bundler.js via native indexOf jumps to avoid burning VM evaluation step budget on large bundled modules"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home 4746d13666170a5902a71a083be185c944b930c4 (PR #1159 on top of main d0c1a71d7) + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested tracked repositories (Batch A + Batch B), bringing cumulative local Darwin coverage to 142 tracked repositories.",
+    "Combined Bun-passing parity reached 32/50 (64.0%) \u2014 up from 10.4% baseline (+37 improved checks, 7 controlled at same SHA; +37 newly executed checks).",
+    "Profiling initial Wave 18 300s ./buddy timeouts on c8e63dc79a exposed an O(N^2) source-map scan (86% CPU in SourceMap.advanceTextPosition) and TS5083 missing tsconfig.json extends aborts across Stacks storage/framework/server subpackages; both were fixed in home-lang/home PR #1159 before running the unified 12-repo Wave 18 measurement on 4746d13666.",
+    "Remaining Wave 18 gaps retained honestly: zig-utils/zig-garmin and zig-utils/zig-oura hit WebAssembly bulk-memory disabled in pinned zig-js@v0.2.5; @stacksjs/stx and @stacksjs/database (acorn) hit pinned zig-js@v0.2.5 regex SyntaxError; stacksjs/devtools bun build --compile is explicit unsupported exit 78; large app builds/tsc hit 1024 MiB local RSS cap or zig-js evaluation step budget."
+  ]
+}
