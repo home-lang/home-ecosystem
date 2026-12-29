@@ -598,6 +598,30 @@ class ResultTests(unittest.TestCase):
                 self.assertEqual(result["status"], "passed" if code == 0 else "failed")
                 self.assertNotIn("reason", result)
 
+    def test_execute_reaps_orphan_process_group_survivor_after_passing_command(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            child = ("import os,time; from pathlib import Path; "
+                     "Path('survivor.pid').write_text(str(os.getpid())); time.sleep(60)")
+            parent = ("import subprocess,sys,time; from pathlib import Path; "
+                      "subprocess.Popen([sys.executable,'-c',sys.argv[1]]); "
+                      "deadline=time.monotonic()+5\n"
+                      "while not Path('survivor.pid').is_file() and time.monotonic()<deadline: time.sleep(0.02)\n"
+                      "raise SystemExit(0)")
+            result = run.execute([sys.executable, "-c", parent, child], root, os.environ.copy(),
+                                 root / "survivor.log", 10, memory_limit_mb=128)
+            self.assertEqual(result["status"], "passed")
+            self.assertEqual(result["exit_code"], 0)
+            survivor_pid = int((root / "survivor.pid").read_text())
+            state = subprocess.run(["ps", "-o", "stat=", "-p", str(survivor_pid)],
+                                   capture_output=True, text=True).stdout.strip()
+            self.assertTrue(not state or state.startswith("Z"), state)
+
+    def test_memory_guard_uses_max_of_rss_and_darwin_phys_footprint(self):
+        with patch.object(run.subprocess, "check_output", return_value="100 1 100 500\n101 100 100 300\n"), \
+                patch.object(run, "_darwin_phys_footprint_kib", side_effect=lambda pid: 2048 if pid == 100 else 100):
+            self.assertEqual(run.process_tree_rss_kib(100), 2048 + 300)
+
     def test_memory_guard_waits_for_delayed_group_member_exit(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

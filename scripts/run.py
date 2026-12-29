@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Run each discovered consumer against Home, retaining command logs and honest coverage."""
 import argparse
+import ctypes
 import datetime as dt
 import json
 import os
@@ -18,21 +19,52 @@ from discover import REPOSITORY, ROOT, SHA
 SCRIPT_NAMES = ("build", "test", "smoke", "typecheck")
 EXCLUDED_PARTS = {"node_modules", ".git", "vendor", "vendored", "fixtures", "__fixtures__", "test-fixtures"}
 TEST_FILE = re.compile(r"(?:^|/)(?:[^/]+\.(?:test|spec)\.[cm]?[jt]sx?)$")
+_DARWIN_PROC_PID_RUSAGE = None
+_RUSAGE_INFO_V0 = 0
+_RUSAGE_INFO_V0_PHYS_FOOTPRINT_U64_INDEX = 9  # offsetof(struct rusage_info_v0, ri_phys_footprint) == 72
+
+
+def _darwin_phys_footprint_kib(pid):
+    """Return macOS physical memory footprint (including compressed/swapped pages) in KiB."""
+    global _DARWIN_PROC_PID_RUSAGE
+    if sys.platform != "darwin":
+        return 0
+    if _DARWIN_PROC_PID_RUSAGE is None:
+        try:
+            lib = ctypes.CDLL("/usr/lib/libSystem.B.dylib")
+            fn = lib.proc_pid_rusage
+            fn.argtypes = [ctypes.c_int, ctypes.c_int, ctypes.c_void_p]
+            fn.restype = ctypes.c_int
+            _DARWIN_PROC_PID_RUSAGE = fn
+        except OSError:
+            _DARWIN_PROC_PID_RUSAGE = False
+    if not _DARWIN_PROC_PID_RUSAGE:
+        return 0
+    buf = (ctypes.c_uint64 * 16)()
+    if _DARWIN_PROC_PID_RUSAGE(int(pid), _RUSAGE_INFO_V0, ctypes.byref(buf)) != 0:
+        return 0
+    return int(buf[_RUSAGE_INFO_V0_PHYS_FOOTPRINT_U64_INDEX]) // 1024
 
 
 def process_tree_rss_kib(pid):
-    # Sample descendants too: package managers and build scripts spawn workers.
-    # This is a sampled guard, not a kernel-enforced allocation limit.
-    rows = subprocess.check_output(["ps", "-axo", "pid=,ppid=,rss="], text=True)
+    # Sample descendants and same-group members too: package managers and build
+    # scripts spawn workers (and detached sub-workers that stay in the session).
+    # On macOS, also count phys_footprint so compressed/swapped memory cannot
+    # slip past the sampled memory guard.
+    rows = subprocess.check_output(["ps", "-axo", "pid=,ppid=,pgid=,rss="], text=True)
     processes = [tuple(map(int, line.split())) for line in rows.splitlines() if line.strip()]
-    descendants = {pid}
+    descendants = {pid} | {child for child, _, group, _ in processes if group == pid}
     while True:
-        children = {child for child, parent, _ in processes if parent in descendants}
+        children = {child for child, parent, _, _ in processes if parent in descendants}
         added = children - descendants
         if not added:
             break
         descendants.update(added)
-    return sum(rss for child, _, rss in processes if child in descendants)
+    total = 0
+    for child, _, _, rss in processes:
+        if child in descendants:
+            total += max(rss, _darwin_phys_footprint_kib(child))
+    return total
 
 
 def terminate_process_group(process):
@@ -113,8 +145,10 @@ def execute(argv, cwd, env, log, timeout, memory_limit_mb=3072):
                 except subprocess.TimeoutExpired:
                     pass
         finally:
-            # Reap on limits AND monitoring errors; never leave a live command
-            # behind if ps fails. run_and_save records the orchestration error.
+            # Reap on limits, monitoring errors, AND normal exit (so tests that
+            # spawn background servers in the command's process group never leak
+            # orphans onto the host). Wait for the root's real exit code first
+            # when it already exited normally, then sweep the process group.
             if reason is not None or process.poll() is None:
                 try:
                     terminate_process_group(process)
@@ -125,7 +159,16 @@ def execute(argv, cwd, env, log, timeout, memory_limit_mb=3072):
                     stream.write("ECOSYSTEM CLEANUP SNAPSHOT: " + json.dumps(snapshot) + "\n")
                     stream.flush()
                     raise
-            code = process.wait()
+                code = process.wait()
+            else:
+                code = process.wait()
+                try:
+                    terminate_process_group(process)
+                except Exception:
+                    snapshot = process_group_snapshot(process.pid)
+                    stream.write("ECOSYSTEM CLEANUP SNAPSHOT: " + json.dumps(snapshot) + "\n")
+                    stream.flush()
+                    raise
         status = "passed" if code == 0 else "failed"
         if reason == "command time budget exhausted":
             code, status = 124, "timed-out"
