@@ -1,0 +1,950 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-29",
+  "scope": "local-darwin-arm64-wave20-12-repo-triage (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "a4508d7201c16489be3569537a30c6ceb3da4d46",
+    "home_branch": "fix/wave19-lexer-checker-exports-memory (PR #1160 on top of main 14c6b7e7b)",
+    "suite_ref": "4d02bf9d5f69588eb3f0cdb7d83c8274b704415f",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "8bb5132e2531378c02bc440b08415b9389cc156c",
+    "zig_version": "0.17.0-dev.1857+3c46da14d",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "9f6805e7fc13cae2b083aa01b57f5f9cd112587fde9c47f83da6468d8ad7f2ea",
+      "engine/zig-out/lib/libzig-js.a": "382d0e764756f5031b3526f2426669dbe0b5212c499e6c78438660638ce63200"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "hqorgs/analyticshq",
+      "sha": "08a47d1e4d9a6ac513a63a921d210451b755687e",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "hqorgs/bughq",
+      "sha": "54f757ad17f71ecd11aaebd95f95ebef3a8f9b37",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 2
+      },
+      "candidate_pass_rate": 66.7,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0
+    },
+    {
+      "repository": "hqorgs/loghq",
+      "sha": "bfe6b1ccca38b5e0e7e3989e0adab531165508a0",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 4
+      },
+      "candidate_pass_rate": 57.1,
+      "reference_counts": {
+        "passed": 4,
+        "failed": 1
+      },
+      "bun_passed": 4,
+      "both_passed": 2,
+      "home_gaps": 2,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "hqorgs/mapshq",
+      "sha": "9f8e15efbcb0de57dabc7eb679bdd422ecdad3f1",
+      "scopes": 11,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 14,
+        "passed": 4,
+        "unsupported": 10
+      },
+      "candidate_pass_rate": 14.3,
+      "reference_counts": {
+        "failed": 9,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "hqorgs/projectshq",
+      "sha": "65ccd6113f533851fe37e9e2ccdbe1f08ad02878",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 2
+      },
+      "candidate_pass_rate": 66.7,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 2,
+      "home_gaps": 1,
+      "parity_rate": 66.7
+    },
+    {
+      "repository": "hqorgs/hq.support",
+      "sha": "16695b9f93de0bd4b4635ec1285df1ac36d4c328",
+      "scopes": 7,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 11,
+        "unsupported": 10
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 8,
+        "passed": 2
+      },
+      "bun_passed": 2,
+      "both_passed": 0,
+      "home_gaps": 2,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "hqorgs/hqorgs.com",
+      "sha": "9fa2c94987c264d2f85c22b8c542ef0f078d7d5d",
+      "scopes": 7,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 10,
+        "passed": 1,
+        "unsupported": 10
+      },
+      "candidate_pass_rate": 4.8,
+      "reference_counts": {
+        "passed": 4,
+        "failed": 6
+      },
+      "bun_passed": 4,
+      "both_passed": 1,
+      "home_gaps": 3,
+      "parity_rate": 25.0
+    },
+    {
+      "repository": "hqorgs/commshq",
+      "sha": "fedf8c9774393cd2af8c2c74aa55ae75cc8752e8",
+      "scopes": 11,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 11,
+        "passed": 4,
+        "unsupported": 20
+      },
+      "candidate_pass_rate": 11.4,
+      "reference_counts": {
+        "passed": 3,
+        "failed": 14
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "hqorgs/statushq",
+      "sha": "fa3c0e50972fa58744fb5f7f8d8a2dcef4d470f0",
+      "scopes": 12,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 16,
+        "passed": 6,
+        "unsupported": 20
+      },
+      "candidate_pass_rate": 14.3,
+      "reference_counts": {
+        "failed": 15,
+        "passed": 4
+      },
+      "bun_passed": 4,
+      "both_passed": 2,
+      "home_gaps": 2,
+      "parity_rate": 50.0
+    },
+    {
+      "repository": "mail-os/mail-app",
+      "sha": "4f1a5fbc1e00459022cc026ee91ea1d1eada8115",
+      "scopes": 7,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 11,
+        "unsupported": 10
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 9,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0
+    },
+    {
+      "repository": "chrisbbreuer/votescape",
+      "sha": "8617d87d80ade875fb6ba52a0d3ef3269d01efaf",
+      "scopes": 7,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 10,
+        "passed": 2,
+        "unsupported": 10
+      },
+      "candidate_pass_rate": 9.1,
+      "reference_counts": {
+        "passed": 6,
+        "failed": 5
+      },
+      "bun_passed": 6,
+      "both_passed": 2,
+      "home_gaps": 4,
+      "parity_rate": 33.3
+    },
+    {
+      "repository": "national-park-service/fonts",
+      "sha": "f9bd508ee9c9d57b5344355bda06854ac9782125",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    }
+  ],
+  "parity": {
+    "matched_checks": 104,
+    "bun_passed": 30,
+    "both_passed": 12,
+    "home_gaps": 18,
+    "home_gap_failed": 18,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 0,
+    "both_failed": 70,
+    "home_only_passed": 4,
+    "parity_rate": 40.0,
+    "top_gap_repos": [
+      {
+        "name": "chrisbbreuer/votescape",
+        "matched": 11,
+        "bun_passed": 6,
+        "both_passed": 2,
+        "home_gaps": 4,
+        "both_failed": 5,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "hqorgs/hqorgs.com",
+        "matched": 10,
+        "bun_passed": 4,
+        "both_passed": 1,
+        "home_gaps": 3,
+        "both_failed": 6,
+        "home_only_passed": 0,
+        "parity_rate": 25.0
+      },
+      {
+        "name": "hqorgs/loghq",
+        "matched": 5,
+        "bun_passed": 4,
+        "both_passed": 2,
+        "home_gaps": 2,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "hqorgs/statushq",
+        "matched": 19,
+        "bun_passed": 4,
+        "both_passed": 2,
+        "home_gaps": 2,
+        "both_failed": 14,
+        "home_only_passed": 1,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "hqorgs/commshq",
+        "matched": 17,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 12,
+        "home_only_passed": 2,
+        "parity_rate": 33.3
+      },
+      {
+        "name": "hqorgs/hq.support",
+        "matched": 10,
+        "bun_passed": 2,
+        "both_passed": 0,
+        "home_gaps": 2,
+        "both_failed": 8,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "hqorgs/projectshq",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 2,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 66.7
+      },
+      {
+        "name": "hqorgs/mapshq",
+        "matched": 10,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 9,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "mail-os/mail-app",
+        "matched": 10,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 9,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 64,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 27,
+      "repos": 11,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/analyticshq",
+        "hqorgs/bughq",
+        "hqorgs/commshq",
+        "hqorgs/hq.support"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.cjs",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 11,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/cli",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 10,
+      "repos": 5,
+      "bun_passing_checks": 6,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq",
+        "mail-os/mail-app"
+      ]
+    },
+    {
+      "signature": "missing-bin:build.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 9,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "signature": "missing-module:../core/build/src",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 7,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/build",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 7,
+      "repos": 7,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "signature": "SyntaxError: Unexpected token",
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 6,
+      "repos": 6,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "signature": "missing-module:../../../core/actions/src/build/component-library",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq",
+        "mail-os/mail-app"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/logging/runtime",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 5,
+      "repos": 5,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq",
+        "mail-os/mail-app"
+      ]
+    },
+    {
+      "signature": "RangeError: evaluation step budget exceeded",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 4,
+      "repos": 2,
+      "bun_passing_checks": 2,
+      "sample_repos": [
+        "hqorgs/statushq",
+        "national-park-service/fonts"
+      ]
+    },
+    {
+      "signature": "missing-bin:vite",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 4,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/commshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "signature": "Error: Glob: FileNotFound",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/commshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/commshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "signature": "missing-module:<work>",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/commshq",
+        "hqorgs/statushq"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 77,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 50,
+      "repos": 9,
+      "bun_passing_checks": 11,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/loghq"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 27,
+      "repos": 11,
+      "bun_passing_checks": 7,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/analyticshq",
+        "hqorgs/bughq",
+        "hqorgs/commshq",
+        "hqorgs/hq.support"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 13,
+      "repos": 7,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/commshq",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq"
+      ]
+    },
+    {
+      "category": "syntax-parse",
+      "label": "Syntax / parser / emitter error",
+      "checks": 7,
+      "repos": 6,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "chrisbbreuer/votescape",
+        "hqorgs/hq.support",
+        "hqorgs/hqorgs.com",
+        "hqorgs/mapshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 4,
+      "repos": 3,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/commshq",
+        "hqorgs/hqorgs.com",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/commshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "category": "other-failure",
+      "label": "Other runtime failure (see log)",
+      "checks": 2,
+      "repos": 2,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/mapshq",
+        "hqorgs/statushq"
+      ]
+    },
+    {
+      "category": "module-init-failure",
+      "label": "Module init failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "hqorgs/statushq"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 1,
+    "added_repositories": [
+      "chrisbbreuer/votescape",
+      "hqorgs/analyticshq",
+      "hqorgs/bughq",
+      "hqorgs/commshq",
+      "hqorgs/hq.support",
+      "hqorgs/hqorgs.com",
+      "hqorgs/loghq",
+      "hqorgs/mapshq",
+      "hqorgs/projectshq",
+      "hqorgs/statushq",
+      "mail-os/mail-app"
+    ],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/harness",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 1,
+    "controlled_improvements": 0,
+    "controlled_regressions": 0,
+    "improved": [],
+    "regressed": [],
+    "newly_executed": [
+      {
+        "repository": "national-park-service/fonts",
+        "label": ".: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [],
+    "parity_before": 10.4,
+    "parity_after": 40.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1161,
+      "commits": [
+        "6c74c38ab52dc6f314262aa6810d504493dc424f"
+      ],
+      "url": "https://github.com/home-lang/home/pull/1161",
+      "files_changed": 4,
+      "commits_breakdown": [
+        "6c74c38ab (4 files): capture realTimers.setTimeout/clearTimeout/Date.now() inside invokeWithTimeout and runAllTests in packages/runtime/src/jsc/tool_bun_test.js, isolate multi-file `home test` suites into sequential per-file child processes with Bun-compatible case-insensitive substring path filters in packages/runtime/src/jsc/tool_runner.zig, lazy-load tool_bundler.js (54.4 KB) on first Bun.build call in packages/runtime/src/jsc/tool_modules.zig, and add packages/runtime/test/tool_modules/wave20_test_runner_and_bundler.test.ts (5/5 pass)"
+      ],
+      "fixes": [
+        "Fix false `Error: Test timed out after 10000ms` in tool_bun_test.js invokeWithTimeout when tests monkey-patch globalThis.setTimeout or enable jest.useFakeTimers() (live-verified on hqorgs/loghq packages/stacks: client.test.ts 63/69 -> 69/69 pass; all 5 test files 179/179 pass)",
+        "Isolate multi-file `home test` suites into sequential per-file child processes in tool_runner.zig so macOS/Linux reclaim MALLOC_LARGE (empty) memory and reset cwd/env/FDs after every file (60-file process-tree peak memory footprint 812.3 MiB / 14.89s -> 114.1 MiB / 9.45s: 7.1x lower peak memory and 36.5% faster; live-verified on hqorgs/commshq storage/framework/defaults/functions 15 files at 220.5 MiB peak vs previous 1,109 MiB OOM kill)",
+        "Add Bun-compatible substring path filters to `home test <filter>` in tool_runner.zig with clean unmatched failure instead of booting JS to throw Cannot find module (live-verified `home test client` on hqorgs/loghq packages/stacks: 69/69 pass)",
+        "Lazy-load tool_bundler.js (54.4 KB) on first Bun.build() invocation in tool_modules.zig without leaking internal __home_tool_* globals (22/22 runtime/bundler/test-runner regression tests pass)"
+      ]
+    }
+  ],
+  "notes": [
+    "Measured at home-lang/home a4508d7201c16489be3569537a30c6ceb3da4d46 (PR #1160 on top of main 14c6b7e7b) + zig-js@8bb5132e2531378c02bc440b08415b9389cc156c under 1024 MiB local RSS cap across 12 previously untested tracked repositories (Batch A: hqorgs/analyticshq, hqorgs/bughq, hqorgs/loghq, hqorgs/mapshq, hqorgs/projectshq, hqorgs/hq.support; Batch B: hqorgs/hqorgs.com, hqorgs/commshq, hqorgs/statushq, mail-os/mail-app, chrisbbreuer/votescape, national-park-service/fonts), bringing cumulative local Darwin coverage to 166 tracked repositories.",
+    "Combined Bun-passing parity reached 12/30 (40.0%) across the 12 repos (Batch A: 6/12 = 50.0%; Batch B: 6/18 = 33.3%; 11 newly added repos vs. baseline bootstrap, 1 shared repo, +1 newly executed check, 0 regressions, 0 lost execution). Of the 18 Bun-passing gaps, 8 are InvalidRuntimeConfig TS5083 missing tsconfig extends already fixed in open PR #1159 (not yet merged onto PR #1160's base main), 7 are 1024 MiB RSS limits (with multi-file `home test` retention fixed 7.1x in PR #1161), 1 is the fake-timer `invokeWithTimeout` bug fixed in PR #1161 (`hqorgs/loghq` packages/stacks: test), and 2 are pinned zig-js@v0.2.5 evaluation step budget limits when running `bunx --bun tsc` (JS typescript/bin/tsc on `hqorgs/statushq` packages/agent).",
+    "Pinned zig-js@v0.2.5 limits retained honestly: `acorn@8.19.2/dist/acorn.mjs:268` skipWhitespace regex `/(?:...(:?-->.*)?|...|\\/\\*[^]*?\\*\\/)*/g` (minimal repro `/(?:(x)|a*)*/g`) is rejected as invalid regular expression across 6 Stacks ORM `src/index.ts` checks (already resolved upstream in zig-js v0.2.6 / zig-regex 0.5.5), and `RangeError: evaluation step budget exceeded` on JS `typescript/bin/tsc` (`ZJSContextSetStepBudget` added in zig-js v0.2.6)."
+  ]
+}
