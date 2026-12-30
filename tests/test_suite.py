@@ -366,7 +366,8 @@ class RuntimeRoutingTests(unittest.TestCase):
             self.assertEqual(json.loads(res.stdout), ["--version"])
 
             res = subprocess.run([str(root / "shims/home"), "tsc", "--noEmit", "-p", "tsconfig.json"],
-                                 cwd=root, env=home_env, capture_output=True, text=True)
+                                 cwd=root, env={**home_env, "ECOSYSTEM_HOME_BIN": str(fake_home), "HOME_BIN": str(root / "shims/home")},
+                                 capture_output=True, text=True)
             self.assertEqual(res.returncode, 0, res.stderr)
             self.assertEqual(json.loads(res.stdout), ["tsc", "--noEmit", "-p", "tsconfig.json"])
 

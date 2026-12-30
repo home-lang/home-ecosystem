@@ -43,7 +43,7 @@ UNSUPPORTED_TEST_FLAGS = {
 
 
 def home_executable():
-    return os.environ.get("HOME_BIN") or os.environ["HOME_TOOL"]
+    return os.environ.get("ECOSYSTEM_HOME_BIN") or os.environ.get("HOME_BIN") or os.environ["HOME_TOOL"]
 
 
 def event(kind, **details):

@@ -1,0 +1,820 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-30",
+  "scope": "local-darwin-arm64-buddy-harness-deep-probe (separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "f029375ae01a29579dbfd95602e1a52788d7181c",
+    "home_branch": "main",
+    "suite_ref": "2a444c2528a163aa29b4d550bcd428c1f0471fab",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "02ad67ab643f975a905f53aaed035d3ee621bc27",
+    "zig_js_version": "0.2.7",
+    "zig_tls_version": "0.2.0",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "f5d41f45a3960c0c5f566a2330dadccb757626f2f82972c0fb4b748d2ae0ac99",
+      "engine/zig-out/lib/libzig-js.a": "731a8428c5ab6b94c7d5032a16838abe95f03dfc69f6ab472e3516011ede299f"
+    }
+  },
+  "repositories": [
+    {
+      "repository": "stacksjs/harness",
+      "sha": "37488eaab5f189f100d30be9421094680d0be6a1",
+      "scopes": 17,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 12,
+        "passed": 24,
+        "timed-out": 1,
+        "unsupported": 20
+      },
+      "candidate_pass_rate": 42.1,
+      "reference_counts": {
+        "failed": 2,
+        "passed": 6,
+        "timed-out": 1,
+        "not-run": 14
+      },
+      "bun_passed": 6,
+      "both_passed": 5,
+      "home_gaps": 1,
+      "parity_rate": 83.3
+    }
+  ],
+  "parity": {
+    "matched_checks": 23,
+    "bun_passed": 6,
+    "both_passed": 5,
+    "home_gaps": 1,
+    "home_gap_failed": 1,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 0,
+    "both_failed": 15,
+    "home_only_passed": 2,
+    "parity_rate": 83.3,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/harness",
+        "matched": 23,
+        "bun_passed": 6,
+        "both_passed": 5,
+        "home_gaps": 1,
+        "both_failed": 15,
+        "home_only_passed": 2,
+        "parity_rate": 83.3
+      }
+    ]
+  },
+  "top_signatures": [
+    {
+      "signature": "unbuilt-dist:dist/index.js",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 12,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "rss-limit:1024 MiB",
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 3,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "unbuilt-dist:dist/index.cjs",
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 3,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "missing-bin:build.ts",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "missing-bin:vite",
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 2,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "Error: Action 'build/desktop' not found in app/Actions, storage/framework/co\u2026",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "Error: Glob: FileNotFound",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "Error: Pi did not answer ordered in time.",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "build-failed",
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "missing-module:../core/build/src",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "missing-module:<work>",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/build",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "missing-module:@stacksjs/logging",
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "timeout",
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "signature": "tsc:TS5058",
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category": "unbuilt-dist",
+      "label": "Missing build output (dist/)",
+      "checks": 16,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "category": "runtime-error",
+      "label": "JavaScript/TypeScript runtime error",
+      "checks": 7,
+      "repos": 1,
+      "bun_passing_checks": 1,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "category": "missing-tool-bin",
+      "label": "Missing tool or package binary",
+      "checks": 4,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "category": "rss-limit",
+      "label": "Memory limit exceeded (RSS)",
+      "checks": 3,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "category": "build-failure",
+      "label": "Package build failed (see log)",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "category": "timeout",
+      "label": "Command time budget exhausted",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    },
+    {
+      "category": "typecheck-error",
+      "label": "TypeScript typecheck error",
+      "checks": 1,
+      "repos": 1,
+      "bun_passing_checks": 0,
+      "sample_repos": [
+        "stacksjs/harness"
+      ]
+    }
+  ],
+  "diff_vs_baseline": {
+    "shared_repositories": 1,
+    "added_repositories": [],
+    "removed_repositories": [
+      "ReviewOS/app",
+      "ReviewOS/reviewos.org",
+      "chrisbbreuer/.github",
+      "chrisbbreuer/dotfiles",
+      "chrisbbreuer/erbamarkets",
+      "chrisbbreuer/fsevents",
+      "chrisbbreuer/marioadrion",
+      "chrisbbreuer/predicthq",
+      "chrisbbreuer/rolldown-plugin-dts",
+      "chrisbbreuer/rollup-plugin-dts",
+      "chrisbbreuer/site",
+      "chrisbbreuer/tsup",
+      "chrisbbreuer/vcs",
+      "chrisbbreuer/very-good-adblock",
+      "chrisbbreuer/vue-bun-issue",
+      "craft-native/craft",
+      "den-shell/den",
+      "home-lang/.github",
+      "home-lang/ballerburg",
+      "home-lang/flappy-bird",
+      "home-lang/generals",
+      "home-lang/home-os",
+      "mail-os/mail",
+      "national-park-service/fonts",
+      "ow3org/.github",
+      "ow3org/composable-starter",
+      "ow3org/deep-unref-vue",
+      "ow3org/renovate-config",
+      "ow3org/ts-starter",
+      "ow3org/vue-starter",
+      "ow3org/web-components-starter",
+      "pantry-pm/pantry",
+      "pickier/pickier",
+      "stacksjs/.github",
+      "stacksjs/GitHarbor",
+      "stacksjs/WebKit",
+      "stacksjs/action-releaser",
+      "stacksjs/barista",
+      "stacksjs/bench-review",
+      "stacksjs/besting",
+      "stacksjs/better-dx",
+      "stacksjs/browser",
+      "stacksjs/buddy",
+      "stacksjs/buddy-wheels",
+      "stacksjs/bumpx",
+      "stacksjs/bun-git-hooks",
+      "stacksjs/bun-plugin-auto-imports",
+      "stacksjs/bun-plugin-dotenvx",
+      "stacksjs/bun-plugin-dtsx",
+      "stacksjs/bun-plugin-markdown",
+      "stacksjs/bun-plugin-unocss",
+      "stacksjs/bun-query-builder",
+      "stacksjs/bun-queue",
+      "stacksjs/bun-router",
+      "stacksjs/bun-unocss",
+      "stacksjs/bun-unocss-issue",
+      "stacksjs/bunfig",
+      "stacksjs/bunpress",
+      "stacksjs/calendar",
+      "stacksjs/candle-commerce",
+      "stacksjs/car-rental",
+      "stacksjs/clapp",
+      "stacksjs/date-picker",
+      "stacksjs/devtools",
+      "stacksjs/drone",
+      "stacksjs/dtsx",
+      "stacksjs/dtsx.org",
+      "stacksjs/dynamodb-client",
+      "stacksjs/dynamodb-tooling",
+      "stacksjs/everything",
+      "stacksjs/fonts",
+      "stacksjs/food-market",
+      "stacksjs/gitit",
+      "stacksjs/gitlint",
+      "stacksjs/homebrew-tap",
+      "stacksjs/hoodies",
+      "stacksjs/hush",
+      "stacksjs/image-optimization",
+      "stacksjs/launchpad",
+      "stacksjs/library",
+      "stacksjs/localtunnels",
+      "stacksjs/logsmith",
+      "stacksjs/mediax",
+      "stacksjs/paweldregan",
+      "stacksjs/pet-store",
+      "stacksjs/php-spreadsheets",
+      "stacksjs/pomodoro",
+      "stacksjs/post",
+      "stacksjs/postline",
+      "stacksjs/projects",
+      "stacksjs/protocol",
+      "stacksjs/rappid",
+      "stacksjs/raycast",
+      "stacksjs/redline",
+      "stacksjs/repo-dashboard",
+      "stacksjs/reportshq",
+      "stacksjs/rfcs",
+      "stacksjs/rpx",
+      "stacksjs/sponsors",
+      "stacksjs/stackblitz",
+      "stacksjs/stacks",
+      "stacksjs/stamped",
+      "stacksjs/stx",
+      "stacksjs/system-cleaner",
+      "stacksjs/table",
+      "stacksjs/the-settlers-iii-remake",
+      "stacksjs/tlsx",
+      "stacksjs/token-marketplace",
+      "stacksjs/trifitla",
+      "stacksjs/ts-aax",
+      "stacksjs/ts-analytics",
+      "stacksjs/ts-audio",
+      "stacksjs/ts-auth",
+      "stacksjs/ts-avif",
+      "stacksjs/ts-backups",
+      "stacksjs/ts-bmp",
+      "stacksjs/ts-broadcasting",
+      "stacksjs/ts-cache",
+      "stacksjs/ts-charts",
+      "stacksjs/ts-clone",
+      "stacksjs/ts-cloud",
+      "stacksjs/ts-collect",
+      "stacksjs/ts-countries",
+      "stacksjs/ts-css",
+      "stacksjs/ts-css-legacy",
+      "stacksjs/ts-datetime",
+      "stacksjs/ts-dns",
+      "stacksjs/ts-error-handling",
+      "stacksjs/ts-faker",
+      "stacksjs/ts-fonts",
+      "stacksjs/ts-gif",
+      "stacksjs/ts-git-lfs",
+      "stacksjs/ts-health",
+      "stacksjs/ts-heic",
+      "stacksjs/ts-http",
+      "stacksjs/ts-i18n",
+      "stacksjs/ts-images",
+      "stacksjs/ts-inputs",
+      "stacksjs/ts-jpeg",
+      "stacksjs/ts-maps",
+      "stacksjs/ts-md",
+      "stacksjs/ts-ndarray",
+      "stacksjs/ts-numbers",
+      "stacksjs/ts-open-api",
+      "stacksjs/ts-png",
+      "stacksjs/ts-printers",
+      "stacksjs/ts-punycode",
+      "stacksjs/ts-qr-codes",
+      "stacksjs/ts-rate-limiter",
+      "stacksjs/ts-security",
+      "stacksjs/ts-sftp",
+      "stacksjs/ts-slug",
+      "stacksjs/ts-spell-check",
+      "stacksjs/ts-spreadsheets",
+      "stacksjs/ts-ssh",
+      "stacksjs/ts-starter",
+      "stacksjs/ts-starter-monorepo",
+      "stacksjs/ts-svg",
+      "stacksjs/ts-syntax-highlighter",
+      "stacksjs/ts-tokens",
+      "stacksjs/ts-validation",
+      "stacksjs/ts-vat",
+      "stacksjs/ts-video-player",
+      "stacksjs/ts-videos",
+      "stacksjs/ts-watches",
+      "stacksjs/ts-web-scraper",
+      "stacksjs/ts-webp",
+      "stacksjs/ts-whatsapp",
+      "stacksjs/ts-xml",
+      "stacksjs/tuf-js",
+      "stacksjs/uplink",
+      "stacksjs/very-happy-dom",
+      "stacksjs/vite-plugin-dotenvx",
+      "stacksjs/vite-plugin-layouts",
+      "stacksjs/vite-plugin-local",
+      "stacksjs/vite-plugin-routes",
+      "stacksjs/vite-plugin-tauri",
+      "stacksjs/voide",
+      "stacksjs/white-paper",
+      "stacksjs/wildloop",
+      "theopenfarm/openfarm.ing",
+      "zig-utils/.github",
+      "zig-utils/zig-benchmarks",
+      "zig-utils/zig-bump",
+      "zig-utils/zig-camera",
+      "zig-utils/zig-changelog",
+      "zig-utils/zig-cli",
+      "zig-utils/zig-config",
+      "zig-utils/zig-css",
+      "zig-utils/zig-error-handling",
+      "zig-utils/zig-faker",
+      "zig-utils/zig-garmin",
+      "zig-utils/zig-gc",
+      "zig-utils/zig-injection",
+      "zig-utils/zig-oura",
+      "zig-utils/zig-regex",
+      "zig-utils/zig-search-engine",
+      "zig-utils/zig-sftp",
+      "zig-utils/zig-starter",
+      "zig-utils/zig-test-framework",
+      "zig-utils/zig-tls",
+      "zig-utils/zig-waf",
+      "zig-utils/zig-xml"
+    ],
+    "source_changed_repositories": 1,
+    "controlled_improvements": 0,
+    "controlled_regressions": 0,
+    "improved": [
+      {
+        "repository": "stacksjs/harness",
+        "label": ".: test",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/ansi: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/ansi: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/ansi: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/client: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/client: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/client: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/contract: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/drivers: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/drivers: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/engine: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/engine: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/engine: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/server: module initialization ./src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/server: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework/orm: module initialization src/index.ts",
+        "before": "failed",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      }
+    ],
+    "regressed": [
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework/orm: typecheck",
+        "before": "passed",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "newly_executed": [
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/ansi: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/client: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/contract: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/drivers: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/engine: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "packages/server: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework/server: test",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework: build",
+        "before": "unsupported",
+        "after": "passed",
+        "controlled": false
+      },
+      {
+        "repository": "stacksjs/harness",
+        "label": "storage/framework: test",
+        "before": "unsupported",
+        "after": "failed",
+        "controlled": false
+      }
+    ],
+    "lost_execution": [],
+    "parity_before": 10.4,
+    "parity_after": 83.3
+  },
+  "deep_probe_summary": {
+    "root_buddy_test": "passed (2.45s on Home vs 5.54s on Bun)",
+    "root_tests_unit": "100% pass (44+ files, 0 failures)",
+    "packages_ansi": "100% pass (test + module init)",
+    "packages_client": "100% pass (test + module init)",
+    "packages_contract": "100% pass (test + module init)",
+    "packages_engine": "100% pass (test + module init)",
+    "packages_drivers": "24/24 files pass with per-file isolation (23/24 in-process; pi-discovery.test.ts passes 2/2 standalone)",
+    "packages_server_118_files": {
+      "passed_files": 114,
+      "shared_upstream_bun_failure": [
+        "test/diff.test.ts (34/35 on both Home and Bun)"
+      ],
+      "runtime_test_describes_passed": "23/26 before PR #1163; 3 worktree layout tests in 'a session can have a checkout of its own' fixed and live-verified PASS by PR #1163",
+      "server_test_describes_passed": "17/22 (4 HTTP/render blocks hit slow 736 KB harness.stx render; 1 intermittent GitHub issue creation post-restart check)",
+      "views_test": "non-harness.stx tests pass (3.04s) and HTMLRewriter.transform(string) matches Bun; full 736 KB harness.stx renderHarnessView takes ~118s on ReleaseSafe zig-js interpreter vs ~0.2s on Bun JIT"
+    }
+  },
+  "prioritized_gaps": [
+    {
+      "priority": "P0-in-flight",
+      "status": "already fixed in open home-lang/home PR #1160",
+      "area": "home tsc --noEmit (tsconfig.json, tsconfig.tests.json) & ./buddy build",
+      "detail": "appendProgramClassInheritedMembers SIGABRT in ts_checker and %40 percent-encoding in fileURL() breaking @stacksjs/actions lookup"
+    },
+    {
+      "priority": "P0-in-flight",
+      "status": "already fixed in open home-lang/home PR #1161",
+      "area": "packages/server: test, storage/framework: test, packages/drivers/test/pi-discovery.test.ts",
+      "detail": "Multi-file home test per-file process isolation eliminates 1024 MiB RSS accumulation across 118 server test files and 858 MiB parent pressure during pi-discovery child spawn"
+    },
+    {
+      "priority": "P0-in-flight",
+      "status": "already fixed in open home-lang/home PR #1159",
+      "area": "storage/framework/server build & module init",
+      "detail": "TS5083 missing storage/framework/core/tsconfig.json extends fallback"
+    },
+    {
+      "priority": "P1-fixed-today",
+      "status": "fixed and live-verified in home-lang/home PR #1163 (3c8d5e704)",
+      "area": "packages/server/test/runtime.test.ts (worktree-layout.ts detached spawn)",
+      "detail": "spawn(..., { detached: true, stdio: 'ignore' }) previously used double-fork spawnDetachedNative and skipped activeChildren, dropping exit/close events and fabricating Bun.spawn exitCode=0; now uses single-fork setsid() spawnAsyncNative"
+    },
+    {
+      "priority": "P1-fixed-today",
+      "status": "fixed and tested in home-lang/home PR #1163 (3c8d5e704)",
+      "area": "packages/server/test/server.test.ts keep-alive HTTP ServerResponse",
+      "detail": "Removed stale ServerResponse _onSockDrain listener on detachSocket/end/destroy, eliminating MaxListenersExceededWarning (11 drain listeners on NetSocket)"
+    },
+    {
+      "priority": "P2-open-perf",
+      "status": "open (zig-js interpreter + ReleaseSafe debugAssertWtf8 + Bun.build minify)",
+      "area": "views.test.ts, 4 server.test.ts HTTP/render describes, companion-app.test.ts (78.2s vs 1.5s Bun)",
+      "detail": "Rendering 736 KB resources/views/harness.stx through @stacksjs/stx loops/regexes takes ~118s on ReleaseSafe zig-js@0.2.7 interpreter (hot in strcell.debugAssertWtf8, vm.genResume, regexpReplace) vs ~0.2s on Bun JIT; Bun.build({ minify: true }) also emits 830 KB vs 472 KB"
+    },
+    {
+      "priority": "P2-open-minor",
+      "status": "open",
+      "area": "server.test.ts GitHub issue creation post-restart & 2 slow runtime.test.ts blocks",
+      "detail": "Intermittent missing data-issue-text-editor on /issues?editText=body immediately after harness.stop() + serve() on same port; conversation and file rewind and host settings belong to the host exceeded 30s per-describe cap"
+    },
+    {
+      "priority": "P3-upstream-or-host",
+      "status": "fails identically on Bun",
+      "area": "packages/server/test/diff.test.ts (34/35), ./buddy build (CRAFT_BIN), storage/framework/docs: build",
+      "detail": "diff.test.ts whitespace assertion fails identically on Bun; ./buddy build requires a compiled native Craft binary; bunpress docs build hits ENOENT Glob: FileNotFound"
+    }
+  ],
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1163,
+      "commits": [
+        "3c8d5e7048e246e5b17b155117e886897932f63f"
+      ],
+      "url": "https://github.com/home-lang/home/pull/1163",
+      "files_changed": 3,
+      "commits_breakdown": [
+        "3c8d5e704 (3 files): route detached:true spawns through single-fork setsid() spawnAsyncNative in packages/runtime/src/jsc/tool_app_host.js so exit/close events, process.kill(-pid, sig), unref(), and Bun.spawn().exited match Node.js/Bun; clean up ServerResponse _onSockDrain listener in detachSocket/end/destroy in packages/runtime/src/jsc/tool_http_wire.js; add packages/runtime/test/tool_modules/buddy_detached_spawn_and_keepalive_drain.test.ts (5/5 pass on both Home and Bun)"
+      ],
+      "fixes": [
+        "Fix detached:true + stdio:'ignore' child_process.spawn and Bun.spawn lifecycle in tool_app_host.js (live-verified all 3 Buddy worktree layout tests in stacksjs/harness packages/server/test/runtime.test.ts flip to PASS, plus 4/4 official Node detached tests and 5/5 regression tests on both Home and Bun)",
+        "Fix keep-alive HTTP ServerResponse socket 'drain' listener leak in tool_http_wire.js (eliminates MaxListenersExceededWarning: 11 drain listeners added to [NetSocket])"
+      ]
+    }
+  ],
+  "notes": [
+    "Initial official local_run.py probe exposed a HOME_BIN shell-variable collision between stacksjs/harness/scripts/home-exec.sh and scripts/runtime.py (home-exec.sh assigns HOME_BIN=$(resolve_home), mutating the exported HOME_BIN env var to shims/home). Fixed in scripts/run.py and scripts/runtime.py via ECOSYSTEM_HOME_BIN precedence with a unit test.",
+    "Open home-lang/home PRs #1158 through #1162 were audited before writing PR #1163 so zero fixes overlap or duplicate in-flight work."
+  ]
+}

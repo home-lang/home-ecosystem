@@ -450,6 +450,7 @@ def run_repository(repo, args, config, result=None):
     shims = work / "shims"
     make_shims(shims)
     candidate_env = {**env, "PATH": str(shims) + os.pathsep + env["PATH"],
+                     "ECOSYSTEM_HOME_BIN": str(home_bin),
                      "HOME_BIN": str(home_bin), "HOME_TOOL": str(home_bin),
                      "BUN": str(shims / "bun"), "NODE": str(shims / "node")}
     if scopes:
