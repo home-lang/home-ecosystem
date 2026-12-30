@@ -258,7 +258,7 @@ def package_plan(checkout, files):
 def make_shims(directory):
     directory.mkdir(parents=True, exist_ok=True)
     script = ROOT / "scripts" / "runtime.py"
-    for name in ("bun", "bunx", "node", "nodejs", "npm", "npx", "pnpm", "yarn"):
+    for name in ("home", "bun", "bunx", "node", "nodejs", "npm", "npx", "pnpm", "yarn"):
         target = directory / name
         target.write_text(f"#!{sys.executable}\nimport runpy, sys\n"
                           f"module = runpy.run_path({str(script)!r})\n"

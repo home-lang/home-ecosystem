@@ -27,7 +27,8 @@
   "priority_repositories": [
     "stacksjs/stacks",
     "stacksjs/stx",
-    "pantry-pm/pantry"
+    "pantry-pm/pantry",
+    "stacksjs/harness"
   ],
   "home_repository": "home-lang/home",
   "zig_js_repository": "zig-utils/zig-js",

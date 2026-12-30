@@ -355,6 +355,34 @@ class RuntimeRoutingTests(unittest.TestCase):
             self.assertEqual(res.returncode, 0, res.stderr)
             self.assertEqual(json.loads(res.stdout), ["--version"])
 
+            # `home` shim routes home --version, home tsc, home test, and home run <file>
+            script = root / "check.ts"
+            script.write_text("console.log('ok')\n")
+            home_events = root / "home-events.jsonl"
+            home_env = {**os.environ, "HOME_BIN": str(fake_home), "ECOSYSTEM_EVENTS": str(home_events)}
+
+            res = subprocess.run([str(root / "shims/home"), "--version"], cwd=root, env=home_env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), ["--version"])
+
+            res = subprocess.run([str(root / "shims/home"), "tsc", "--noEmit", "-p", "tsconfig.json"],
+                                 cwd=root, env=home_env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), ["tsc", "--noEmit", "-p", "tsconfig.json"])
+
+            res = subprocess.run([str(root / "shims/home"), "run", "check.ts", "--flag"],
+                                 cwd=root, env=home_env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), [str(script.resolve()), "--flag"])
+
+            res = subprocess.run([str(root / "shims/home"), "test", "foo.test.ts"],
+                                 cwd=root, env=home_env, capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertEqual(json.loads(res.stdout), ["test", "foo.test.ts"])
+
+            parsed_home_events = [json.loads(line) for line in home_events.read_text().splitlines()]
+            self.assertEqual([e["kind"] for e in parsed_home_events], ["home-meta", "home", "home", "home"])
+
             # `bun run --cwd sub build` chdirs into sub before running script
             sub = root / "subpkg"
             sub.mkdir()
@@ -781,6 +809,8 @@ class ResultTests(unittest.TestCase):
         inventory = json.loads((root / "inventory.json").read_text())
         self.assertGreater(len(inventory["selected"]), 0)
         self.assertTrue(any(r["full_name"] == "stacksjs/stacks" for r in inventory["selected"]))
+        self.assertTrue(any(r["full_name"] == "stacksjs/harness" for r in inventory["selected"]))
+        self.assertIn("stacksjs/harness", config["priority_repositories"])
         self.assertFalse(any(r["full_name"] == "home-lang/home" for r in inventory["selected"]))
         self.assertFalse(any(r["full_name"] == "home-lang/home-ecosystem" for r in inventory["selected"]))
         self.assertTrue(any(r["full_name"] == "pantry-pm/pantry" for r in inventory["selected"]))

@@ -943,11 +943,11 @@
     {
       "full_name": "stacksjs/harness",
       "default_branch": "main",
-      "pushed_at": "2026-12-10T05:53:52Z",
+      "pushed_at": "2026-12-29T06:17:28Z",
       "language": "HTML",
       "fork": false,
       "html_url": "https://github.com/stacksjs/harness",
-      "sha": "ff8bed3fbc50b41c13495596e68cc9a06b9dbda0"
+      "sha": "37488eaab5f189f100d30be9421094680d0be6a1"
     },
     {
       "full_name": "stacksjs/homebrew-tap",

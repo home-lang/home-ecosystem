@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 START_MARKER = "<!-- ECOSYSTEM_STATUS:START -->"
 END_MARKER = "<!-- ECOSYSTEM_STATUS:END -->"
 DASHBOARD_URL = "https://home-lang.github.io/home-ecosystem"
-DEFAULT_PRIORITIES = ("stacksjs/stacks", "stacksjs/stx", "pantry-pm/pantry")
+DEFAULT_PRIORITIES = ("stacksjs/stacks", "stacksjs/stx", "pantry-pm/pantry", "stacksjs/harness")
 
 
 def _safe(value):

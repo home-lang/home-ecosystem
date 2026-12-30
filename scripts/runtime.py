@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Route package JS/TS commands to Home; unsupported host commands fail closed.
 
-Installed as bun/node/npm/pnpm/yarn/npx/bunx in a private PATH directory.
+Installed as home/bun/node/npm/pnpm/yarn/npx/bunx in a private PATH directory.
 Dependency installation uses a separately captured Bun path before these shims.
 """
 import json
@@ -343,7 +343,7 @@ def main(argv=None, program=None):
         if flag in ("--bun", "--silent"):
             argv.pop(0)
         elif flag == "--conditions" or flag.startswith("--conditions="):
-            if program not in ("bun", "node", "nodejs"):
+            if program not in ("home", "bun", "node", "nodejs"):
                 return blocked(f"Unsupported runtime flag: {program} --conditions")
             argv.pop(0)
             if flag == "--conditions":
@@ -353,11 +353,11 @@ def main(argv=None, program=None):
             else:
                 conditions.append(flag.split("=", 1)[1])
         elif flag in FORWARDED_RUNTIME_FLAGS:
-            if program not in ("bun", "node", "nodejs"):
+            if program not in ("home", "bun", "node", "nodejs"):
                 return blocked(f"Unsupported runtime flag: {program} {flag}")
             runtime_flags.append(argv.pop(0))
         elif flag == "--max-old-space-size" or flag.startswith("--max-old-space-size="):
-            if program not in ("bun", "node", "nodejs"):
+            if program not in ("home", "bun", "node", "nodejs"):
                 return blocked(f"Unsupported runtime flag: {program} --max-old-space-size")
             argv.pop(0)
             if flag == "--max-old-space-size":
@@ -401,20 +401,27 @@ def main(argv=None, program=None):
         if args[0] == "tsc":
             return run_home_tsc(args[1:], conditions, runtime_flags)
         return blocked(f"Package binary not installed: {args[0]}")
-    if command in ("--version", "-v") and not rest and program in ("bun", "node", "nodejs"):
+    if command in ("--version", "-v") and not rest and program in ("home", "bun", "node", "nodejs"):
         # Does not count as JS execution on its own (kind != "home").
         event("home-meta", flag=command)
         exe = home_executable()
         os.execv(exe, [exe, "--version"])
+    if program == "home" and command == "tsc":
+        return run_home_tsc(rest, conditions, runtime_flags)
+    if program == "home" and command == "eval":
+        if not rest:
+            return blocked("Missing code argument for eval")
+        print_flag = "--print" in rest[1:] or "-p" in rest[1:]
+        return run_eval(rest[0], print_result=print_flag, conditions=conditions, runtime_flags=runtime_flags)
     if command in ("-e", "--eval", "-p", "--print"):
         if not rest:
             return blocked(f"Missing code argument for {command}")
         return run_eval(rest[0], print_result=command in ("-p", "--print"),
                         conditions=conditions, runtime_flags=runtime_flags)
-    if program == "bun" and (command in ("--filter", "-F", "--workspaces") or command.startswith("--filter=")):
+    if program in ("home", "bun") and (command in ("--filter", "-F", "--workspaces") or command.startswith("--filter=")):
         return run_workspace_filter([command, *rest], conditions, runtime_flags)
     if command == "run" and rest:
-        if program == "bun" and has_workspace_filter_flag(rest):
+        if program in ("home", "bun") and has_workspace_filter_flag(rest):
             return run_workspace_filter(rest, conditions, runtime_flags)
         while rest:
             flag = rest[0]
@@ -439,10 +446,10 @@ def main(argv=None, program=None):
                 break
         if not rest:
             return blocked("Missing script name for run")
-        if program == "bun" and has_workspace_filter_flag(rest):
+        if program in ("home", "bun") and has_workspace_filter_flag(rest):
             return run_workspace_filter(rest, conditions, runtime_flags)
         return run_script(rest[0], rest[1:], cwd, conditions, runtime_flags)
-    if (command == "test" and program == "bun") or (command == "--test" and program in ("node", "nodejs")):
+    if (command == "test" and program in ("home", "bun")) or (command == "--test" and program in ("node", "nodejs")):
         return run_home_test(rest, conditions, runtime_flags)
     if command in ("build", "install", "i", "add", "update", "exec", "create"):
         return blocked(f"{program} {command} requires a host API absent from Home's runtime shim")
