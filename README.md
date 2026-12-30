@@ -44,6 +44,7 @@ Every **Home version release** (`v*` tag push) and manual dispatch runs the pinn
 | [stacksjs/stacks](https://github.com/stacksjs/stacks) | TypeScript | 🟡 Partial | **9%** | 55/625 | 24/275 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--stacks/) |
 | [stacksjs/stx](https://github.com/stacksjs/stx) | TypeScript | 🟡 Partial | **2%** | 14/747 | 247/255 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--stx/) |
 | [pantry-pm/pantry](https://github.com/pantry-pm/pantry) | TypeScript | 🟡 Partial | **8%** | 3/36 | 15/21 | [Report](https://home-lang.github.io/home-ecosystem/repos/pantry-pm--pantry/) |
+| [stacksjs/harness](https://github.com/stacksjs/harness) | HTML | 🟡 Partial | **6%** | 3/49 | 10/20 | [Report](https://home-lang.github.io/home-ecosystem/repos/stacksjs--harness/) |
 
 ### By Organization
 
