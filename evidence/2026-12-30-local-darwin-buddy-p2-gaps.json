@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-30",
+  "scope": "local-darwin-arm64-buddy-p2-gaps",
+  "caveat": "Local Darwin arm64 triage and live verification evidence only; separate from Linux CI qualification.",
+  "repository": "stacksjs/harness",
+  "repository_sha": "37488eaab5f189f100d30be9421094680d0be6a1",
+  "runtime_under_test": {
+    "home_base_sha": "89f30b6f93",
+    "home_pr": "https://github.com/home-lang/home/pull/1164",
+    "home_pr_commit": "d7ac43ba0d5a8872f3e7a154de3fdacdb14be3a2",
+    "home_pr_files": [
+      "packages/runtime/src/jsc/tool_app_host.zig",
+      "packages/runtime/src/jsc/tool_js_minify.zig",
+      "packages/runtime/test/tool_modules/buddy_p2_minify_and_pipe_handles.test.ts"
+    ],
+    "home_pr_overlap_with_1155_to_1163": "none",
+    "zig_js_base": "0.2.7 (live-linked in home) / main 1ba67dfe06 (upstream PR base)",
+    "zig_js_pr": "https://github.com/zig-utils/zig-js/pull/1303",
+    "zig_js_pr_commit": "7f2769f312ec9d3e64c03be25ce43e1e52014e44",
+    "zig_js_pr_files": [
+      "src/strcell.zig",
+      "src/gc.zig",
+      "src/value.zig",
+      "src/interpreter.zig"
+    ],
+    "optimize": "ReleaseSafe",
+    "cpu": "baseline",
+    "zig_home": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_compiler": "0.18.0-dev.146+35accc06e",
+    "reference_bun": "1.4.3-canary.1 (29d9638da)"
+  },
+  "gaps_diagnosed_and_fixed": {
+    "gap_a_bun_build_minify": {
+      "root_cause": "tool_bundler.js minifyWhitespace only stripped leading indentation and comments, leaving ~87 KB of inline spaces/newlines and ~255 KB of unminified local identifiers plus ~16 KB of syntax literals in Threads.stx (830,078 bytes vs 472,147 bytes on Bun).",
+      "fix": "Added pure-Zig ASI-safe JS minifier (packages/runtime/src/jsc/tool_js_minify.zig) wired via packages/runtime/src/jsc/tool_app_host.zig supporting minify: true and granular { whitespace, syntax, identifiers } options with shorthand property/destructuring expansion, inner-scope shadowing avoidance, and direct eval/with bailout.",
+      "before": {
+        "threads_stx_bytes": 830078,
+        "threads_stx_lines": 22068,
+        "threads_stx_ms": 4124
+      },
+      "after": {
+        "threads_stx_bytes": 535509,
+        "threads_stx_lines": 4379,
+        "threads_stx_ms": 3787,
+        "size_reduction_percent": 35.5
+      },
+      "bun_reference": {
+        "threads_stx_bytes": 472147,
+        "threads_stx_lines": 8,
+        "threads_stx_ms": 241
+      },
+      "verification": {
+        "tool_js_minify_zig_tests": "6/6 pass",
+        "buddy_p2_test_bun": "4/4 pass (43 expect calls)",
+        "buddy_p2_test_home": "4/4 pass",
+        "existing_home_bundler_tests": "cipher_pipeline_bundler_browser.test.ts 2/2 pass; wave14_tsconfig_require_esm_bundler_ws.test.ts 4/4 pass",
+        "buddy_companion_app_test": "17/17 pass (115.63s; mounts and runs all 5 minified screens)"
+      }
+    },
+    "gap_b_harness_stx_render_speed": {
+      "root_cause": [
+        "strcell.debugAssertWtf8 checked !std.debug.runtime_safety instead of builtin.mode != .debug, running an O(N) WTF-8 byte scan on every string allocation in ReleaseSafe (3,507 / 7,570 self-time samples = 46.3% of CPU).",
+        "Binary string concatenation allocated and copied the full string on every += append, turning @stacksjs/stx char-by-char scanners (stripJsLineComments, client-barrel-resolver, expressions) into O(N^2) on the 540 KB <script> block in resources/views/harness.stx."
+      ],
+      "fix": "Gated debugAssertWtf8 to builtin.mode == .debug and added amortized O(1) AppendBacking (.append_buf) with atomic committed_len tail claims, lazy hashing, Utf16Index compatibility, and GC finalization accounting in zig-utils/zig-js#1303.",
+      "benchmarks": {
+        "simple_concat_100k_ms": { "before": 6607, "after": 796, "bun": 1 },
+        "simple_concat_540k_ms": { "after": 2025 },
+        "stripJsLineComments_50k_ms": { "before": 1699, "after": 262, "bun": 2 },
+        "stripJsLineComments_100k_ms": { "before": 7018, "after": 824, "bun": 3 },
+        "stripJsLineComments_540k_ms": { "before_extrapolated_ms": 200000, "after": 4674 },
+        "renderHarnessView_736kb": {
+          "debugAssertWtf8_samples_before": 3507,
+          "debugAssertWtf8_samples_after": 0,
+          "cold_before_ms": 118000,
+          "cold_cached_bundle_after_ms": 42727,
+          "warm_after_ms": 7461,
+          "bun_cold_ms": 1522
+        }
+      },
+      "verification": {
+        "zig_js_strcell_direct": "80/80 pass (0 leaked)",
+        "zig_js_filter_strcell": "32/32 pass (0 leaked)",
+        "zig_js_filter_bound_name": "1/1 pass (0 leaked)",
+        "zig_js_filter_concat": "8/8 pass (0 leaked, including moving-nursery and recovery GC)",
+        "buddy_views_test": "42/42 pass (84.51s; previously timed out)",
+        "buddy_runtime_host_settings": "8/8 pass (109.86s; previously terminated abnormally after 163.51s)"
+      }
+    },
+    "gap_c_github_issue_creation_and_runtime_blocks": {
+      "root_cause": "In Bun.spawn({ stdin: new Blob(...) }), pumpBytes called fdClose(stdinFd) directly on EOF while createWritablePipe kept closed=false. On child exit, stdinStream.destroy() closed the same OS FD number a second time after the kernel had reassigned it to a concurrent child's stdoutFd, causing HarnessIssueMetadataAuthority to return exitCode=0 with outLen=0 and omitting data-issue-text-editor.",
+      "fix": "Wrapped async spawn pipe FDs in monotonic opaque handles (PIPE_HANDLE_BASE = 0x1000_0000) in packages/runtime/src/jsc/tool_app_host.zig so closing an already-closed handle is an idempotent no-op.",
+      "verification": {
+        "buddy_github_issue_creation_standalone": "2/2 consecutive runs PASS (12.59s, 11.40s; previously deterministic FAIL)",
+        "buddy_runtime_rewind": "11/11 pass (110.66s; slow due to 11 multi-repo git worktree scenarios, not broken)",
+        "buddy_runtime_host_settings": "8/8 pass (109.86s; unblocked by Gap B)",
+        "buddy_server_test_full_127": "117/127 pass (10 remaining failures retained honestly below)"
+      }
+    }
+  },
+  "remaining_buddy_gaps_honestly_retained": [
+    "Open home-lang/home PRs #1159-#1163 still need merge into main (PR #1163 fixes the 3 worktree layout detached-spawn tests in runtime.test.ts and the NetSocket drain MaxListenersExceededWarning seen in server.test.ts; PR #1161 isolates multi-file home test RSS; PR #1160 fixes home tsc SIGABRT and %40 fileURL; PR #1159 fixes O(N^2) SourceMap and TS5083 extends).",
+    "In full sequential packages/server/test/server.test.ts (117/127 pass), 10 tests still fail or time out: 4 test-level 15s-60s timeouts from bytecode-interpreter cold parse/render speed (GitHub issue workspace 45s timeout also cascaded stale fixture PATH into the following GitHub issue creation test, which passes 2/2 standalone), 4 GitHub PR ranking/publish/merge fixture checks, 1 workspace file preview check on special path 'notes & tests/[draft] #1.txt', and 1 terminal socket timeout.",
+    "Upstream/host failures shared with Bun remain retained (diff.test.ts 34/35 on both Home and Bun, ./buddy build missing native CRAFT_BIN, storage/framework/docs: build Glob FileNotFound)."
+  ]
+}
