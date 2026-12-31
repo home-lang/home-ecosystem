@@ -336,7 +336,7 @@ Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 *
 
 ## Local Darwin Triage Progress (Separate from Linux CI)
 
-Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys_footprint`/RSS cap, recorded separately from Linux CI qualification in [`TRIAGE.md`](TRIAGE.md)) have covered **214 / 246** tracked repositories through Wave 24:
+Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys_footprint`/RSS cap, recorded separately from Linux CI qualification in [`TRIAGE.md`](TRIAGE.md)) have covered **226 / 246** tracked repositories through Wave 25 (completing 100% of `zig-utils/*` and JS/TS-labeled repositories):
 
 | Wave | Date | Scope (12 Repos / Focus) | Cumulative Repos | Bun-Passing Parity (Baseline Run) | Upstream PRs & Highlights |
 | --- | --- | --- | ---: | ---: | --- |
@@ -345,6 +345,7 @@ Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys
 | Wave 22 | 2026-12-30 | Final 12 untested TypeScript `package.json` repos | 190 / 246 | 46.2% (6/13) | [`home#1165`](https://github.com/home-lang/home/pull/1165) (`home tsc --noEmit` peak memory `-70.6%`, `2.13x` faster) |
 | Wave 23 | 2026-12-31 | Final 11 non-`zig-utils` JS/TS/Vue/CSS/hybrid repos + `zig-cli` | 202 / 246 | 40.0% (2/5) | [`home#1166`](https://github.com/home-lang/home/pull/1166) (multi-chunk `zlib._processChunk` + `node-gyp` `process.config`; `fsevents` builds cleanly) |
 | Wave 24 | 2026-12-31 | 12 hybrid `package.json` + `build.zig` `zig-utils` core packages | 214 / 246 | 60.0% (3/5) | [`zig-js#1304`](https://github.com/zig-utils/zig-js/pull/1304) (eval parser scratch release + compact debug locations; `@stacksjs/stx` peak footprint `-24.1%`, `zig-waf` `45/45` tests pass -> `5/5` parity) |
+| Wave 25 | 2026-12-31 | Final 10 `zig-utils` repos + `stacksjs/.github` & `stacksjs/homebrew-tap` | 226 / 246 | 100.0% (1/1) | [`home#1167`](https://github.com/home-lang/home/pull/1167) (kernel-polled async `Bun.file(fd).stream()`; `zig-anti-virus` FFI suite `14/20` hang -> `19/20` pass in `0.79s`, FSEvents watch passes) |
 
 ---
 

@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-31",
+  "scope": "local-darwin-arm64-wave25-12-repo-triage (final 10 untested zig-utils packages plus stacksjs/.github and stacksjs/homebrew-tap; 226 cumulative repos triaged, completing 100% of zig-utils/* and JS/TS-labeled repos; separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "e121050104162cb93f0b811017918b20ba8d1f77",
+    "suite_ref": "c532dc0b27edd84a50e224736d9fd8fde261cdb7",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "02ad67ab643f975a905f53aaed035d3ee621bc27",
+    "zig_js_version": "0.2.7",
+    "zig_tls_repository": "zig-utils/zig-tls",
+    "zig_tls_ref": "b393acc518da217ff16fee8115b678f54d346fff",
+    "zig_tls_version": "0.2.0",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "9f88df814a9d24406721f8fdffa0c7560878b832a4f4521a4e1e6a9ebb474b58",
+      "engine/zig-out/lib/libzig-js.a": "e5287716e1fd1d3e1ddfbe036037eeb16250acaa1609588bfea625136a85f8a7"
+    }
+  },
+  "memory_limit_mb": 1024,
+  "repositories": [
+    {
+      "repository": "zig-utils/zig-anti-virus",
+      "sha": "254865ce93f855dc457d2eb1e3d3fb9252e4f161",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 3,
+        "failed": 1
+      },
+      "candidate_pass_rate": 75.0,
+      "reference_counts": {
+        "failed": 1
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "notes": "bench/ci_gate.test.ts (4/4) and bench/fetch.test.ts (10/10) plus 3/3 module initializations passed on Home; ts/index.test.ts failed on both Home and Bun in a clean checkout because zig-out/bin/zav is not prebuilt. Follow-up probe with native zav and libzav.dylib built uncovered an infinite hang in Bun.file(notifyFd).stream() fixed in home-lang/home#1167."
+    },
+    {
+      "repository": "zig-utils/zig-camera",
+      "sha": "1b4b860c905995817b63a33451c29e9b68e89fb9",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 1,
+        "failed": 3
+      },
+      "candidate_pass_rate": 25.0,
+      "reference_counts": {
+        "passed": 1,
+        "failed": 2
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0,
+      "native_zig_counts": {
+        "failed": 2
+      },
+      "notes": "typecheck passed on both Home (329 MiB, 1.88s) and Bun (340 MiB, 1.05s); test and smoke failed on both Home and Bun because zig-out/lib/libzigcamera.dylib is not prebuilt; native Zig build failed on Zig 0.18.0-dev.146 due to removed Build.args."
+    },
+    {
+      "repository": "zig-utils/zig-gc",
+      "sha": "9bdb139cb4c6cdaa37b6fa2abebcf549cfe43762",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "stacksjs/.github",
+      "sha": "76c5b4dbe0c4ae059fc45e98cf1ee78fe60c7e86",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "unsupported": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-bump",
+      "sha": "7adc8a079f79203b9caac0e9cc3615835fbae26f",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2
+      }
+    },
+    {
+      "repository": "zig-utils/zig-error-handling",
+      "sha": "891fa7eb0bfd2e28fb43c3e9919abcba28f1295b",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-faker",
+      "sha": "30f557fbdbb440e2c44d99592f3a260b3f085758",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2
+      }
+    },
+    {
+      "repository": "zig-utils/zig-injection",
+      "sha": "2e9542d20a2cabc63f1c2da43ab2743ee1f1aa41",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-search-engine",
+      "sha": "86575880e2963c3f6f1e6c26e582d519607844f2",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-sftp",
+      "sha": "63c09a86af97cbb8db3105ca2afed34558329766",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "stacksjs/homebrew-tap",
+      "sha": "b82674eb9efb11029eb6580487639b7926401ccb",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "unsupported": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-js",
+      "sha": "c10e0bbf87e50808db011aa77caf0d00c0201454",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    }
+  ],
+  "combined_parity": {
+    "matched_checks": 4,
+    "bun_passed": 1,
+    "both_passed": 1,
+    "home_gaps": 0,
+    "home_gap_failed": 0,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 0,
+    "both_failed": 3,
+    "home_only_passed": 0,
+    "parity_rate": 100.0,
+    "top_gap_repos": []
+  },
+  "diff_vs_baseline": {
+    "shared_repositories": 10,
+    "added_repositories": [
+      "zig-utils/zig-anti-virus",
+      "zig-utils/zig-js"
+    ],
+    "removed_repositories": [],
+    "source_changed_repositories": 3,
+    "improved_count": 0,
+    "controlled_improved_count": 0,
+    "regressed_count": 0,
+    "controlled_regressed_count": 0,
+    "newly_executed_count": 1,
+    "lost_execution_count": 0,
+    "parity_before": 100.0,
+    "parity_after": 100.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1167,
+      "url": "https://github.com/home-lang/home/pull/1167",
+      "branch": "fix/wave25-bun-file-fd-async-stream",
+      "commit": "8679c7fff",
+      "base_commit": "e121050104162cb93f0b811017918b20ba8d1f77",
+      "files": [
+        "packages/runtime/src/jsc/tool_net_dgram.js",
+        "packages/runtime/src/jsc/tool_node_compat_lazy.js",
+        "packages/runtime/src/jsc/tool_sockets.zig",
+        "packages/runtime/test/tool_modules/wave25_bun_file_fd_stream.test.ts"
+      ],
+      "zero_overlap_verified_against": [
+        979,
+        1155,
+        1156,
+        1158,
+        1159,
+        1160,
+        1161,
+        1162,
+        1163,
+        1164,
+        1165,
+        1166
+      ],
+      "live_verification_zig_anti_virus": {
+        "before_status": "14/20 pass (ts/index.test.ts hung indefinitely on Bun.file(notifyFd).stream() in 1,000 concurrent async queue test; FSEvents watch timed out >2s)",
+        "after_status": "19/20 pass in 0.79s (206.5 MB peak footprint, 228.0 MB max RSS); macOS FSEvents queue.watch passes and all 1,000 concurrent async scans resolve accurately (100 infected, 900 clean; lone miss is <5 ms event-loop lag timing threshold at 19.15 ms under ReleaseSafe)",
+        "parity_tests_home": "4/4 pass (wave25_bun_file_fd_stream.test.ts)",
+        "parity_tests_bun": "4/4 pass (wave25_bun_file_fd_stream.test.ts)",
+        "regression_tests_home": "45/45 pass (bun_file_url_and_toequal 5/5, bun-apis 18/18, file-stream 3/3, nodejs/core-modules 19/19)"
+      }
+    }
+  ],
+  "notes": [
+    "Zero runtime crashes (0 SIGABRT / 0 SIGSEGV) across all 12 Wave 25 repositories and 100.0% baseline Bun-passing parity (1/1 matched Bun-passing check passed, 0 Home gaps, 0 regressions, +1 newly executed check, +2 added repos vs bootstrap.json).",
+    "Completes 100% of tracked zig-utils/* repositories and 100% of TypeScript/JavaScript-labeled repositories in inventory.json (226 / 246 cumulative local Darwin coverage; only 20 pure PHP/Laravel, Rust/C, Home-OS/game, WebKit, and metadata repos remain).",
+    "Local suite tooling fix: aligned config.json zig_js_ref to Home's pinned v0.2.7 (02ad67ab643f975a905f53aaed035d3ee621bc27), added zig_tls_repository/zig_tls_ref pinned to v0.2.0 (b393acc518da217ff16fee8115b678f54d346fff), and updated scripts/local_run.py to check out zig-tls via HOME_ZIG_TLS_ROOT and resolve explicit Zig paths.",
+    "Native Zig lane summary (local Zig 0.18.0-dev.146 under 1024 MiB cap): 5/12 passed 3/3 (zig-gc, zig-error-handling, zig-injection, zig-search-engine, zig-sftp); 3/12 hit upstream Build.args removal in Zig 0.18 (zig-camera, zig-bump, zig-faker); 2/12 hit the local 1024 MiB Zig compiler RSS cap (zig-anti-virus at 1038 MiB, zig-js at 1064 MiB); 2/12 had no recognized package or build.zig entry point (stacksjs/.github, stacksjs/homebrew-tap).",
+    "Follow-up live probe on zig-utils/zig-anti-virus@59886e4f2e with native zav and libzav.dylib built (-j1) exercised bun:ffi end to end: synchronous scans, fd/path/stream/scanAll/reload, and multiplexed node:net Unix domain sockets all passed on stock home@e121050104, while both async ScanQueue tests hung/timed out because Bun.file(notifyFd).stream() synchronously looped on fs.readSync(fd). Fixed in home-lang/home#1167 with kernel-polled non-blocking fd reads."
+  ]
+}
