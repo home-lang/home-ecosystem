@@ -52,15 +52,16 @@ def find_zig(expected_version, explicit=None):
     ])
     seen = set()
     for path in candidates:
-        resolved = path.expanduser()
+        resolved = path.expanduser().resolve()
         if not resolved.exists() or str(resolved) in seen:
             continue
         seen.add(str(resolved))
         ver = zig_version_of(resolved)
         if ver == expected_version:
             return resolved, ver
-    if explicit and Path(explicit).exists():
-        return Path(explicit), zig_version_of(explicit)
+    if explicit and Path(explicit).expanduser().exists():
+        resolved = Path(explicit).expanduser().resolve()
+        return resolved, zig_version_of(resolved)
     return None, None
 
 
@@ -93,7 +94,11 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
     prov_path = runtime_dir / "provenance.json"
     if home_bin.is_file() and archive.is_file() and prov_path.is_file():
         prov = json.loads(prov_path.read_text())
-        if prov.get("home_sha") == home_sha and prov.get("zig_js_ref") == config["zig_js_ref"]:
+        if (
+            prov.get("home_sha") == home_sha
+            and prov.get("zig_js_ref") == config["zig_js_ref"]
+            and prov.get("zig_tls_ref") == config.get("zig_tls_ref")
+        ):
             print(f"Reusing verified local runtime in {runtime_dir}", flush=True)
             return home_bin, runtime_dir / "engine"
 
@@ -112,10 +117,15 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
 
     src_root = runtime_dir / "src"
     engine_src = runtime_dir.parent / f"engine-{config['zig_js_ref'][:10]}"
+    tls_ref = config.get("zig_tls_ref")
+    tls_repo = config.get("zig_tls_repository")
+    tls_src = runtime_dir.parent / f"zig-tls-{tls_ref[:10]}" if tls_ref and tls_repo else None
     home_src = src_root / "home"
     optimize = config["runtime_optimize"]
     try:
         clone_exact_sha(config["zig_js_repository"], config["zig_js_ref"], engine_src)
+        if tls_src is not None:
+            clone_exact_sha(tls_repo, tls_ref, tls_src)
         clone_exact_sha(config["home_repository"], home_sha, home_src)
 
         built_archive = engine_src / "zig-out/lib/libzig-js.a"
@@ -125,12 +135,15 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
         if not built_archive.is_file():
             raise RuntimeError(f"Expected zig-js archive missing: {built_archive}")
 
+        home_build_env = os.environ.copy()
+        if tls_src is not None:
+            home_build_env["HOME_ZIG_TLS_ROOT"] = str(tls_src.resolve())
         run_cmd([
             str(z_home), "build", "home",
             "-Dcpu=baseline", f"-Doptimize={optimize}",
             "-Denable_jsc=false", "-Dtool-js-engine=zig-js",
             f"-Dzig-js-root={engine_src.resolve()}", f"-j{jobs}",
-        ], cwd=home_src)
+        ], cwd=home_src, env=home_build_env)
         built_home = home_src / "zig-out/bin/home"
         if not built_home.is_file():
             raise RuntimeError(f"Expected Home binary missing: {built_home}")
@@ -152,6 +165,11 @@ def ensure_local_runtime(config, home_sha, runtime_dir, zig_home=None, zig_engin
             "home_repository": config["home_repository"],
             "zig_js_repository": config["zig_js_repository"],
             "zig_js_ref": config["zig_js_ref"],
+            **(
+                {"zig_tls_repository": tls_repo, "zig_tls_ref": tls_ref}
+                if tls_src is not None
+                else {}
+            ),
             "zig_version": z_home_ver,
             "zig_js_zig_version": z_engine_ver,
             "build_cpu": "baseline",

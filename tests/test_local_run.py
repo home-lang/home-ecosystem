@@ -29,8 +29,9 @@ class LocalRunTests(unittest.TestCase):
     def test_find_zig_matches_exact_pinned_version(self):
         with patch.object(Path, "exists", return_value=True), \
              patch.object(local_run, "zig_version_of", side_effect=["0.15.0", "0.17.0-dev.2163+89ff10d56"]):
-            found, ver = local_run.find_zig("0.17.0-dev.2163+89ff10d56", explicit="/fake/zig-old")
+            found, ver = local_run.find_zig("0.17.0-dev.2163+89ff10d56", explicit="relative/zig-old")
             self.assertIsNotNone(found)
+            self.assertTrue(found.is_absolute())
             self.assertEqual(ver, "0.17.0-dev.2163+89ff10d56")
 
     def test_clear_zig_caches_removes_nested_zig_cache_dirs(self):
