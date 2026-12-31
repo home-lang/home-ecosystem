@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-31",
+  "scope": "local-darwin-arm64-wave23-12-repo-triage (finishes all remaining non-zig-utils JS/TS/Vue/CSS/hybrid repos plus zig-utils/zig-cli; 202 cumulative repos triaged; separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "03b40ab0461b14560ef57c50a6f29f70033b71fa",
+    "suite_ref": "c6b892a57675d1750a804e6a76357085f5f00e69",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "02ad67ab643f975a905f53aaed035d3ee621bc27",
+    "zig_js_version": "0.2.7",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "7c4bdd0b90827b7687400d2bcf6c5e6e431ca6276f2aebc80d36cb6cb6ce161f",
+      "engine/zig-out/lib/libzig-js.a": "3e39f9c83fb668bc1e2e8b6469c0cc5990017219d7568f5f241ac6f08d1b63a8"
+    }
+  },
+  "memory_limit_mb": 1024,
+  "repositories": [
+    {
+      "repository": "craft-native/craft",
+      "sha": "929297026f7e5bf803fba68cf7bd93faa7215ae0",
+      "scopes": 27,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 69,
+        "unsupported": 34,
+        "timed-out": 1,
+        "passed": 15
+      },
+      "candidate_pass_rate": 12.6,
+      "reference_counts": {
+        "failed": 16,
+        "timed-out": 2,
+        "not-run": 23
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    },
+    {
+      "repository": "den-shell/den",
+      "sha": "667915ff21f97bcee54e234049d620bc1414718a",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 2
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    },
+    {
+      "repository": "mail-os/mail",
+      "sha": "af7752a1816f25d6f8c6025a9d9971f8dbd62b1a",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 6,
+        "passed": 4,
+        "unsupported": 4
+      },
+      "candidate_pass_rate": 28.6,
+      "reference_counts": {
+        "failed": 6,
+        "passed": 4
+      },
+      "bun_passed": 4,
+      "both_passed": 2,
+      "home_gaps": 2,
+      "parity_rate": 50.0,
+      "gap_details": [
+        {
+          "label": "packages/cloud: test",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1127985,
+          "seconds": 3.288,
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        },
+        {
+          "label": "packages/ts: test",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1098753,
+          "seconds": 15.938,
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        }
+      ]
+    },
+    {
+      "repository": "chrisbbreuer/rolldown-plugin-dts",
+      "sha": "41ac37fd631cef94519708ad8d7305d39a4f2e8f",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 4,
+        "unsupported": 5
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 3
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "chrisbbreuer/fsevents",
+      "sha": "2db891e51aa0f2975c5eaaf6aa30f13d720a830a",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "passed": 1,
+        "failed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0,
+      "gap_details": [
+        {
+          "label": ".: build",
+          "status": "failed",
+          "exit_code": 1,
+          "peak_sampled_rss_kib": 297712,
+          "seconds": 2.683,
+          "diagnostic": "gyp ERR! stack ZlibError: zlib: unexpected end of file"
+        }
+      ]
+    },
+    {
+      "repository": "chrisbbreuer/vue-bun-issue",
+      "sha": "37f1b757902922c74c3f0da9937bb2dccdd15915",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 2
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/bun-unocss",
+      "sha": "9e0d6997eb2f028b36599182b6f413a59a5e2f1d",
+      "scopes": 72,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 14,
+        "unsupported": 1,
+        "timed-out": 1,
+        "not-run": 221
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "not-run": 88
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/bun-unocss-issue",
+      "sha": "a6b62aa7b3eabb09236bdb61f6008aef0f47be75",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 1
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "ow3org/renovate-config",
+      "sha": "0e9ac953f1359a45b4d081155d5c929c0d8dad71",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "stacksjs/fonts",
+      "sha": "a9c5ca3d088e727091fd69f42d8e2ec116db5017",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 1
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "chrisbbreuer/dotfiles",
+      "sha": "3db03986f8c3c0801b9039fad08c967940c74478",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null
+    },
+    {
+      "repository": "zig-utils/zig-cli",
+      "sha": "3b7e3b6aad2a2335397b310239f42324c7d71b65",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    }
+  ],
+  "combined_parity": {
+    "matched_checks": 150,
+    "bun_passed": 5,
+    "both_passed": 2,
+    "home_gaps": 3,
+    "home_gap_failed": 3,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 0,
+    "both_failed": 143,
+    "home_only_passed": 2,
+    "parity_rate": 40.0,
+    "top_gap_repos": [
+      {
+        "name": "mail-os/mail",
+        "matched": 10,
+        "bun_passed": 4,
+        "both_passed": 2,
+        "home_gaps": 2,
+        "both_failed": 5,
+        "home_only_passed": 1,
+        "parity_rate": 50.0
+      },
+      {
+        "name": "chrisbbreuer/fsevents",
+        "matched": 2,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      }
+    ]
+  },
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [],
+    "source_changed_repositories": 4,
+    "improved_count": 10,
+    "controlled_improved_count": 0,
+    "regressed_count": 26,
+    "controlled_regressed_count": 18,
+    "newly_executed_count": 29,
+    "lost_execution_count": 112,
+    "parity_before": 25.0,
+    "parity_after": 40.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1166,
+      "url": "https://github.com/home-lang/home/pull/1166",
+      "branch": "fix/wave23-zlib-processchunk-and-node-gyp-config",
+      "commit": "3cf13bcd0",
+      "base_commit": "03b40ab0461b14560ef57c50a6f29f70033b71fa",
+      "files": [
+        "packages/runtime/src/jsc/tool_node_zlib_ext.js",
+        "packages/runtime/src/jsc/tool_node_compat_ext.js",
+        "packages/runtime/test/tool_modules/wave23_zlib_processchunk_and_process_config.test.ts"
+      ],
+      "live_verification": {
+        "wave23_unit_tests_home": "6/6 pass (0 skip, 0 todo)",
+        "wave23_unit_tests_bun": "6/6 pass (30 expect calls)",
+        "existing_zlib_and_config_tests_home": [
+          "stream_zlib_s3_os_signals.test.ts: 4/4 pass",
+          "node_gzip_contract.mjs: OK",
+          "test-process-config.js: OK"
+        ],
+        "minizlib_6_mode_matrix_home": {
+          "Gzip_Gunzip": "match=true (147 bytes)",
+          "Gzip_portable_Unzip": "match=true (147 bytes, osByte=255)",
+          "Deflate_Inflate": "match=true (135 bytes)",
+          "Deflate_Unzip": "match=true (135 bytes)",
+          "DeflateRaw_InflateRaw": "match=true (129 bytes)",
+          "Brotli": "match=true (61 bytes)"
+        },
+        "fsevents_exact_build_command": {
+          "repository": "chrisbbreuer/fsevents",
+          "sha": "2db891e51aa0f2975c5eaaf6aa30f13d720a830a",
+          "command": "node-gyp clean && rm -f fsevents.node && node-gyp rebuild && node-gyp clean",
+          "before_status": "failed (exit 1, ZlibError: zlib: unexpected end of file in minizlib/tar unpacking node-v26.3.0-headers.tar.gz)",
+          "after_status": "passed (exit 0, clean npm_config_devdir download + tar/minizlib unpack + SHASUMS256.txt gzip decode + SHA-256 verify + gyp configure + clang compile/link fsevents.node 96144 bytes)"
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Zero runtime crashes (0 SIGABRT / 0 SIGSEGV) across all 12 Wave 23 repositories.",
+    "Only 3 Bun-passing Home gaps occurred across all 12 repos: 2 in mail-os/mail (packages/cloud: test at 1127 MiB after app-updates.test.ts 3/3 pass; packages/ts: test at 1098 MiB after 101/101 tests passed across 4 files), both caused by multi-file home test memory accumulation already fixed in open PR home-lang/home#1161; and 1 in chrisbbreuer/fsevents (.: build), now fixed and live-verified in home-lang/home#1166.",
+    "zig-utils/zig-cli passed all 3 native Zig checks (native Zig build, discover native Zig test steps, native Zig tests).",
+    "ow3org/renovate-config and chrisbbreuer/dotfiles have 0 executable checks; stacksjs/fonts build failed on both Home (unsupported missing-bin:build.ts) and Bun (failed).",
+    "craft-native/craft, den-shell/den, chrisbbreuer/rolldown-plugin-dts, chrisbbreuer/vue-bun-issue, stacksjs/bun-unocss, and stacksjs/bun-unocss-issue had 0 Bun-passing checks (all failures shared with Bun or hit upstream dependency/native-addon/budget limits; 18 controlled baseline diffs in stacksjs/bun-unocss reflect local 30-minute repo wall-clock budget leaving tail checks not-run)."
+  ]
+}
