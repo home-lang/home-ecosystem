@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-31",
+  "scope": "local-darwin-arm64-wave24-12-repo-triage (12 untested hybrid package.json + build.zig zig-utils core packages; 214 cumulative repos triaged; separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "03b40ab0461b14560ef57c50a6f29f70033b71fa",
+    "suite_ref": "bde8e03e672d058c511b96d0457fd5889ceb4a3c",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "02ad67ab643f975a905f53aaed035d3ee621bc27",
+    "zig_js_version": "0.2.7",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "7823a82c756ea9d113cbc0bf47166a7449bd49fd3af76cf3a9146144ca2476c3",
+      "engine/zig-out/lib/libzig-js.a": "eac1ada6a3659f11c7e59d7767959fa35ae87c233caf48dcc1be0417ab6ef6bd"
+    }
+  },
+  "memory_limit_mb": 1024,
+  "repositories": [
+    {
+      "repository": "zig-utils/zig-tls",
+      "sha": "185f6d8a090b4d704a5a26743e308bd8ebefb339",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-regex",
+      "sha": "f3785eafe5b6272c1dcb6aba41aaf69b5221fe72",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-routing",
+      "sha": "f76ce265d506e13becb876f3971fdcaa2e2765b0",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "candidate_pass_rate": 50.0,
+      "reference_counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-config",
+      "sha": "b201301dc08b293c5ebd11235214f666dc29f519",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-css",
+      "sha": "fa00d369cf725207362a113c6ff066cfa71511ac",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-xml",
+      "sha": "f683f39fdfb845fa6dca2c776e3d03271f922a22",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-mime",
+      "sha": "60fdde0571bdb7036d3dbb62cffdf3b8b3235aaf",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-test-framework",
+      "sha": "355cdfd8c04fadb88c71b79a4a098764a2db91e6",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-benchmarks",
+      "sha": "03157c72021274345946120aae0fcacec8d7ed1d",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "passed": 2,
+        "failed": 1
+      }
+    },
+    {
+      "repository": "zig-utils/zig-changelog",
+      "sha": "0423c75da344eb82666c96ee74f4934b3f4f7d4d",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "native_zig_counts": {
+        "failed": 2
+      }
+    },
+    {
+      "repository": "zig-utils/zig-starter",
+      "sha": "9caedf97ccf5ab3ed894375d430125c76e6c6715",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 3
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0,
+      "native_zig_counts": {
+        "passed": 3
+      }
+    },
+    {
+      "repository": "zig-utils/zig-waf",
+      "sha": "f86ef24266fe0ca8dce1d3ac858fa1318870198c",
+      "scopes": 2,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 4,
+        "failed": 2
+      },
+      "candidate_pass_rate": 66.7,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 1,
+      "home_gaps": 2,
+      "parity_rate": 33.3,
+      "native_zig_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "gap_details": [
+        {
+          "label": "console: test",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1051744,
+          "seconds": 12.965,
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        },
+        {
+          "label": ".: test",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1061728,
+          "seconds": 10.353,
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        }
+      ]
+    }
+  ],
+  "combined_parity": {
+    "matched_checks": 6,
+    "bun_passed": 5,
+    "both_passed": 3,
+    "home_gaps": 2,
+    "home_gap_failed": 2,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 0,
+    "both_failed": 1,
+    "home_only_passed": 0,
+    "parity_rate": 60.0,
+    "top_gap_repos": [
+      {
+        "name": "zig-utils/zig-waf",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 33.3
+      }
+    ]
+  },
+  "diff_vs_baseline": {
+    "shared_repositories": 10,
+    "added_repositories": [
+      "zig-utils/zig-mime",
+      "zig-utils/zig-routing"
+    ],
+    "removed_repositories": [],
+    "source_changed_repositories": 9,
+    "improved_count": 0,
+    "controlled_improved_count": 0,
+    "regressed_count": 0,
+    "controlled_regressed_count": 0,
+    "newly_executed_count": 0,
+    "lost_execution_count": 0,
+    "parity_before": null,
+    "parity_after": 60.0
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "zig-utils/zig-js",
+      "pr": 1304,
+      "url": "https://github.com/zig-utils/zig-js/pull/1304",
+      "branch": "perf/eval-parser-scratch-and-compact-debug-locations",
+      "commit": "afeb3ba",
+      "base_commit": "1ba67dfe068ffbc627ac4942eb7781174a6f35c2",
+      "files": [
+        "src/builtins.zig",
+        "src/interpreter.zig",
+        "src/parser.zig"
+      ],
+      "zero_overlap_verified_against": [
+        1284,
+        1285,
+        1296,
+        1303
+      ],
+      "live_verification_zig_waf": {
+        "import_stx": {
+          "before_peak_footprint_bytes": 685737016,
+          "after_peak_footprint_bytes": 520520520,
+          "before_max_rss_bytes": 698007552,
+          "after_max_rss_bytes": 532824064,
+          "before_wall_seconds": 2.02,
+          "after_wall_seconds": 1.76
+        },
+        "console_build": {
+          "before_peak_footprint_bytes": 754140288,
+          "after_peak_footprint_bytes": 555975520,
+          "before_max_rss_bytes": 786759680,
+          "after_max_rss_bytes": 569016320,
+          "before_wall_seconds": 2.27,
+          "after_wall_seconds": 2.07
+        },
+        "console_test_full_11_files": {
+          "before_status": "oom-killed at 1027 MiB after 4/11 files",
+          "after_status": "passed (45/45 tests across 11/11 files)",
+          "after_peak_footprint_bytes": 765707296,
+          "after_max_rss_bytes": 761397248,
+          "after_wall_seconds": 22.59
+        },
+        "root_test_full_11_files": {
+          "before_status": "oom-killed at 1037 MiB after 4/11 files",
+          "after_status": "passed (45/45 tests across 11/11 files)",
+          "after_peak_footprint_bytes": 806077448,
+          "after_max_rss_bytes": 748371968,
+          "after_wall_seconds": 27.36
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Zero runtime crashes (0 SIGABRT / 0 SIGSEGV) across all 12 Wave 24 repositories.",
+    "zig-utils/zig-starter passed 100% across all lanes (3/3 candidate including root test at 934 MiB vs Bun 1018 MiB, 1/1 reference, 3/3 native Zig).",
+    "zig-utils/zig-routing achieved 100.0% Bun-passing parity (1/1: root test passed in 0.68s at 109 MiB; root build `zig build -Doptimize=ReleaseFast` hit the 1024 MiB local RSS cap on both Home and Bun).",
+    "zig-utils/zig-waf passed console: build (697 MiB) and 3/3 module init checks on stock home@03b40ab046, while console: test (1027 MiB) and .: test (1037 MiB) were the only 2 Bun-passing Home gaps in Wave 24. Profiling import('@stacksjs/stx') revealed 322.3 MiB permanently retained in OwnedCodeArena (~234 MiB parse-only token/scratch arrays from Parser.initWithScratchDiagnostic + 43.8 MiB per-statement DebugStatementLocationIndex hash maps). Fixing both in zig-utils/zig-js#1304 dropped @stacksjs/stx peak footprint by 165.2 MB (-24.1%) and zig-waf console: build by 198.2 MB (-26.3%), flipping both console: test (765.7 MB) and root .: test (806.1 MB) to 45/45 PASS in a single process under the 1024 MiB cap.",
+    "Native Zig lane summary (local Zig 0.18.0-dev.146 under 1024 MiB cap): 5/12 passed 3/3 (zig-tls, zig-config, zig-xml, zig-mime, zig-starter); 4/12 hit the local 1024 MiB Zig compiler RSS cap (zig-regex, zig-routing, zig-test-framework, zig-benchmarks build passed / tests hit 1324 MiB); 3/12 hit upstream repo/Zig-0.18 build issues (zig-css missing sibling ../zig-config/src/zig-config.zig, zig-changelog Build.args removed in Zig 0.18, zig-waf missing pantry/openldap.org/liblmdb/v0.9.35/include/lmdb.h)."
+  ]
+}

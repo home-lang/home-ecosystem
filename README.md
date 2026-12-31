@@ -334,6 +334,20 @@ Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 *
 
 ---
 
+## Local Darwin Triage Progress (Separate from Linux CI)
+
+Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys_footprint`/RSS cap, recorded separately from Linux CI qualification in [`TRIAGE.md`](TRIAGE.md)) have covered **214 / 246** tracked repositories through Wave 24:
+
+| Wave | Date | Scope (12 Repos / Focus) | Cumulative Repos | Bun-Passing Parity (Baseline Run) | Upstream PRs & Highlights |
+| --- | --- | --- | ---: | ---: | --- |
+| Wave 21 | 2026-12-29 | 12 Stacks/HQ apps (`car-rental`, `pet-store`, `texts`, `dashboard`, ...) | 178 / 246 | 84.6% (33/39) | [`home#1162`](https://github.com/home-lang/home/pull/1162) (`Bun.spawn` IPC, `expect` custom messages, `package.json` fallback) |
+| Buddy P1/P2 | 2026-12-30 | `stacksjs/harness` deep sweep (`118` server test files + unit tests) | 178 / 246 | 83.3% (5/6) | [`home#1163`](https://github.com/home-lang/home/pull/1163), [`home#1164`](https://github.com/home-lang/home/pull/1164), [`zig-js#1303`](https://github.com/zig-utils/zig-js/pull/1303) (`115/118` server files pass, `views.test.ts` 42/42) |
+| Wave 22 | 2026-12-30 | Final 12 untested TypeScript `package.json` repos | 190 / 246 | 46.2% (6/13) | [`home#1165`](https://github.com/home-lang/home/pull/1165) (`home tsc --noEmit` peak memory `-70.6%`, `2.13x` faster) |
+| Wave 23 | 2026-12-31 | Final 11 non-`zig-utils` JS/TS/Vue/CSS/hybrid repos + `zig-cli` | 202 / 246 | 40.0% (2/5) | [`home#1166`](https://github.com/home-lang/home/pull/1166) (multi-chunk `zlib._processChunk` + `node-gyp` `process.config`; `fsevents` builds cleanly) |
+| Wave 24 | 2026-12-31 | 12 hybrid `package.json` + `build.zig` `zig-utils` core packages | 214 / 246 | 60.0% (3/5) | [`zig-js#1304`](https://github.com/zig-utils/zig-js/pull/1304) (eval parser scratch release + compact debug locations; `@stacksjs/stx` peak footprint `-24.1%`, `zig-waf` `45/45` tests pass -> `5/5` parity) |
+
+---
+
 ## What Runs
 
 1. **Discover & freeze inventory:** Rediscover the profile's public organizations and active public repositories pushed within the last two years (`meemalabs` is excluded; `home-lang/home` and `home-lang/home-ecosystem` are excluded to avoid recursion). Freeze every selected default branch to its exact 40-character commit SHA.
