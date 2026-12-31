@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "date_utc": "2026-12-30",
+  "scope": "local-darwin-arm64-wave22-12-repo-triage (finishes all remaining untested TypeScript repos with package.json; separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "20c0a5fe16bb8e97a6fa31a9bc1138c3ab40b366",
+    "suite_ref": "28b973b69932be4b383820cea2be7c2bef7f9ff9",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "02ad67ab643f975a905f53aaed035d3ee621bc27",
+    "zig_js_version": "0.2.7",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "1f0eefb90661fe37c9b07d49a889fef0601878078803b9b682a6c12fdec98388",
+      "engine/zig-out/lib/libzig-js.a": "50c7150273f58d931ecdf1f48bd0f413661f1db1411fcd0b25a793fe027b89af"
+    }
+  },
+  "memory_limit_mb": 1024,
+  "repositories": [
+    {
+      "repository": "hqorgs/loghq-stacks",
+      "sha": "59901aecc1cdeb22e8951804bd44842aa49a0f28",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 2
+      },
+      "candidate_pass_rate": 40.0,
+      "reference_counts": {
+        "passed": 3
+      },
+      "bun_passed": 3,
+      "both_passed": 0,
+      "home_gaps": 3,
+      "parity_rate": 0.0,
+      "gap_details": [
+        {
+          "label": ".: build",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1056097,
+          "seconds": 15.12,
+          "failure_category": "rss-limit",
+          "failure_signature": "rss-limit:1024 MiB",
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        },
+        {
+          "label": ".: test",
+          "status": "failed",
+          "exit_code": 1,
+          "peak_sampled_rss_kib": 155696,
+          "seconds": 3.011,
+          "failure_category": "runtime-error",
+          "failure_signature": "Error: Test timed out after 10000ms",
+          "diagnostic": "Error: Test timed out after 10000ms"
+        },
+        {
+          "label": ".: typecheck",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1051137,
+          "seconds": 16.795,
+          "failure_category": "rss-limit",
+          "failure_signature": "rss-limit:1024 MiB",
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        }
+      ]
+    },
+    {
+      "repository": "ReviewOS/app",
+      "sha": "7fe92310d93cb05743f0f3c878c9f07376290d0a",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 2,
+        "passed": 1
+      },
+      "candidate_pass_rate": 33.3,
+      "reference_counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0,
+      "gap_details": [
+        {
+          "label": ".: typecheck",
+          "status": "failed",
+          "exit_code": 134,
+          "peak_sampled_rss_kib": 504960,
+          "seconds": 2.572,
+          "failure_category": "crash",
+          "failure_signature": "crash:SIGABRT",
+          "diagnostic": "Home crashed with signal SIGABRT (aborted)"
+        }
+      ]
+    },
+    {
+      "repository": "stacksjs/candle-commerce",
+      "sha": "6e7c10e82dfcb2c6efaf7b80f67582e5cf75ff02",
+      "scopes": 116,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 361,
+        "unsupported": 122,
+        "passed": 174,
+        "timed-out": 1,
+        "not-run": 1
+      },
+      "candidate_pass_rate": 26.4,
+      "reference_counts": {
+        "not-run": 267
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "gap_details": []
+    },
+    {
+      "repository": "stacksjs/everything",
+      "sha": "2da2ec0e41879a933b0f6facf3a330656344592a",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "failed": 1
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "gap_details": []
+    },
+    {
+      "repository": "stacksjs/food-market",
+      "sha": "7d80e51ff1dbe10fafe56b5e88b4498ff1b0484d",
+      "scopes": 91,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 295,
+        "unsupported": 244,
+        "passed": 83
+      },
+      "candidate_pass_rate": 13.3,
+      "reference_counts": {
+        "not-run": 242
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "gap_details": []
+    },
+    {
+      "repository": "stacksjs/GitHarbor",
+      "sha": "fd488d67930b73219e994b0bb60c73fcdd397650",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0,
+      "gap_details": [
+        {
+          "label": ".: build",
+          "status": "failed",
+          "exit_code": -9,
+          "peak_sampled_rss_kib": 1092849,
+          "seconds": 4.398,
+          "failure_category": "rss-limit",
+          "failure_signature": "rss-limit:1024 MiB",
+          "diagnostic": "ECOSYSTEM LIMIT: sampled command tree RSS exceeded 1024 MiB"
+        }
+      ]
+    },
+    {
+      "repository": "stacksjs/guardian",
+      "sha": "52bafc80bbe3a730ebf7c0900a4dbf4fedfd1f31",
+      "scopes": 9,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 7,
+        "passed": 13,
+        "unsupported": 10
+      },
+      "candidate_pass_rate": 43.3,
+      "reference_counts": {
+        "failed": 9,
+        "passed": 5
+      },
+      "bun_passed": 5,
+      "both_passed": 4,
+      "home_gaps": 1,
+      "parity_rate": 80.0,
+      "gap_details": [
+        {
+          "label": "storage/framework/server: test",
+          "status": "failed",
+          "exit_code": 1,
+          "peak_sampled_rss_kib": 73376,
+          "seconds": 0.282,
+          "failure_category": "runtime-error",
+          "failure_signature": "missing-module:@stacksjs/cli",
+          "diagnostic": "Uncaught uncaughtException: Error: Cannot resolve @stacksjs/cli from <work> InvalidRuntimeConfig"
+        }
+      ]
+    },
+    {
+      "repository": "stacksjs/hoodies",
+      "sha": "b41823f61aae1f1e6a9d71ff7700db418d79d7f0",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 1
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0,
+      "gap_details": []
+    },
+    {
+      "repository": "stacksjs/projects",
+      "sha": "2132d831ef96426a9cd4ef0a78c4a135d3a6ab77",
+      "scopes": 91,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 265,
+        "unsupported": 244,
+        "passed": 113
+      },
+      "candidate_pass_rate": 18.2,
+      "reference_counts": {
+        "not-run": 242
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "gap_details": []
+    },
+    {
+      "repository": "stacksjs/sponsors",
+      "sha": "5c2832bebf3e3f0f40d222b8cee136ac73c7c67b",
+      "scopes": 1,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 1
+      },
+      "candidate_pass_rate": 0.0,
+      "reference_counts": {
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 0,
+      "home_gaps": 1,
+      "parity_rate": 0.0,
+      "gap_details": [
+        {
+          "label": ".: build",
+          "status": "failed",
+          "exit_code": 1,
+          "peak_sampled_rss_kib": 112080,
+          "seconds": 1.075,
+          "failure_category": "build-failure",
+          "failure_signature": "build-failed",
+          "diagnostic": "ERR_DLOPEN_FAILED: dlopen(<work> native addons are not supported in this runtime"
+        }
+      ]
+    },
+    {
+      "repository": "stacksjs/token-marketplace",
+      "sha": "06abec3f26e46ddb353eca0c35b21abb282ea7f0",
+      "scopes": 118,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 122,
+        "unsupported": 169,
+        "passed": 68,
+        "timed-out": 1,
+        "not-run": 208
+      },
+      "candidate_pass_rate": 12.0,
+      "reference_counts": {
+        "not-run": 236
+      },
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "gap_details": []
+    },
+    {
+      "repository": "zig-utils/.github",
+      "sha": "9232b04045f37f8a94715e0d3fd8dbc355a85d29",
+      "scopes": 1,
+      "failed": false,
+      "candidate_counts": {
+        "passed": 1
+      },
+      "candidate_pass_rate": 100.0,
+      "reference_counts": {
+        "passed": 1
+      },
+      "bun_passed": 1,
+      "both_passed": 1,
+      "home_gaps": 0,
+      "parity_rate": 100.0,
+      "gap_details": []
+    }
+  ],
+  "parity": {
+    "matched_checks": 1011,
+    "bun_passed": 13,
+    "both_passed": 6,
+    "home_gaps": 7,
+    "home_gap_failed": 7,
+    "home_gap_unsupported": 0,
+    "home_gap_other": 0,
+    "both_failed": 855,
+    "home_only_passed": 143,
+    "parity_rate": 46.2,
+    "top_gap_repos": [
+      {
+        "name": "hqorgs/loghq-stacks",
+        "matched": 3,
+        "bun_passed": 3,
+        "both_passed": 0,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/guardian",
+        "matched": 14,
+        "bun_passed": 5,
+        "both_passed": 4,
+        "home_gaps": 1,
+        "both_failed": 6,
+        "home_only_passed": 3,
+        "parity_rate": 80.0
+      },
+      {
+        "name": "ReviewOS/app",
+        "matched": 2,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/GitHarbor",
+        "matched": 1,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/sponsors",
+        "matched": 1,
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      }
+    ]
+  },
+  "top_signatures": null,
+  "categories": null,
+  "diff_vs_baseline": {
+    "shared_repositories": 10,
+    "added_repositories": [
+      "hqorgs/loghq-stacks",
+      "stacksjs/guardian"
+    ],
+    "removed_repositories": [],
+    "improved_count": 215,
+    "controlled_improved_count": 215,
+    "regressed_count": 23,
+    "controlled_regressed_count": 23
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1165,
+      "url": "https://github.com/home-lang/home/pull/1165",
+      "branch": "perf/wave22-tsc-globalthis-and-memory",
+      "commit": "96dfcd6fd",
+      "files": [
+        "packages/ts_program/src/ts_program.zig",
+        "packages/ts_cli/src/tsc_main.zig"
+      ],
+      "zero_overlap_verified_against": [
+        1155,
+        1156,
+        1158,
+        1159,
+        1160,
+        1161,
+        1162,
+        1163,
+        1164
+      ],
+      "live_verification_loghq_stacks": {
+        "tsc_no_emit": {
+          "before_peak_footprint_bytes": 2502053152,
+          "after_peak_footprint_bytes": 736035848,
+          "before_max_rss_bytes": 1382498304,
+          "after_max_rss_bytes": 646463488,
+          "before_wall_seconds": 6.97,
+          "after_wall_seconds": 3.27,
+          "before_types_extended": 4293807,
+          "after_types_extended": 1490909,
+          "before_diagnostics_count": 30,
+          "after_diagnostics_count": 30,
+          "diagnostics_identical": true
+        },
+        "tsc_declaration_emit_pass": {
+          "before_status": "oom-killed at 1056 MiB",
+          "after_max_rss_bytes": 429375488,
+          "after_peak_footprint_bytes": 935920840,
+          "under_1024_mib_cap": true
+        }
+      }
+    }
+  ],
+  "notes": [
+    "All 71 SIGABRT crashes across ReviewOS/app (1) and stacksjs/projects (70) share the exact panic `for loop over objects with non-equal lengths` in Checker.lowerProgramExpression via appendProgramClassInheritedMembers, already fixed in open PR home-lang/home#1160 (awaiting rebase/merge).",
+    "stacksjs/guardian storage/framework/server: test failed with TS5083 missing tsconfig.json extends target, already fixed in open PR home-lang/home#1159.",
+    "hqorgs/loghq-stacks .: test passed 173/179 tests with 6 fake-timer 10000ms timeouts in 3.0s wall time, already fixed in open PR home-lang/home#1161.",
+    "stacksjs/sponsors .: build (sponsorkit) failed honestly with ERR_DLOPEN_FAILED on sharp-darwin-arm64.node (native N-API addons are unsupported in Home).",
+    "ReviewOS/app .: test (48/48 tests passed across 4 files before stx/components hit 1049 MiB) and stacksjs/GitHarbor .: build (stx build hit 1092 MiB) reflect @stacksjs/stx string/memory pressure addressed by zig-utils/zig-js#1303 and home-lang/home#1160/#1161.",
+    "stacksjs/hoodies (build) and zig-utils/.github (test) passed 100% on both Home and Bun; stacksjs/guardian passed 13 checks including root test and typecheck (where Bun exceeded 1024 MiB)."
+  ]
+}
