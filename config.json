@@ -32,7 +32,7 @@
   ],
   "home_repository": "home-lang/home",
   "zig_js_repository": "zig-utils/zig-js",
-  "zig_js_ref": "02ad67ab643f975a905f53aaed035d3ee621bc27",
+  "zig_js_ref": "993d206294ffdcea65d7f170a7d1241ec0a01048",
   "zig_tls_repository": "zig-utils/zig-tls",
   "zig_tls_ref": "b393acc518da217ff16fee8115b678f54d346fff",
   "zig_version": "0.17.0-dev.2163+89ff10d56",
