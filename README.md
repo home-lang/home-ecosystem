@@ -336,9 +336,9 @@ Status legend: ✅ **Passing** (100% of candidate checks pass on Home) · 🟡 *
 
 ## Local Darwin Triage Progress (Separate from Linux CI)
 
-Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys_footprint`/RSS cap, recorded separately from Linux CI qualification in [`TRIAGE.md`](TRIAGE.md)) have covered **226 / 246** tracked repositories through Wave 25 (completing 100% of `zig-utils/*` and JS/TS-labeled repositories):
+Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys_footprint`/RSS cap, recorded separately from Linux CI qualification in [`TRIAGE.md`](TRIAGE.md)) have covered **242 / 246** tracked repositories through Wave 26 (100% of all lightweight repos; only 4 multi-hundred-MB/multi-GB forks and asset repos remain skipped on the 16 GB Darwin host):
 
-| Wave | Date | Scope (12 Repos / Focus) | Cumulative Repos | Bun-Passing Parity (Baseline Run) | Upstream PRs & Highlights |
+| Wave | Date | Scope (Repos / Focus) | Cumulative Repos | Bun-Passing Parity (Baseline Run) | Upstream PRs & Highlights |
 | --- | --- | --- | ---: | ---: | --- |
 | Wave 21 | 2026-12-29 | 12 Stacks/HQ apps (`car-rental`, `pet-store`, `texts`, `dashboard`, ...) | 178 / 246 | 84.6% (33/39) | [`home#1162`](https://github.com/home-lang/home/pull/1162) (`Bun.spawn` IPC, `expect` custom messages, `package.json` fallback) |
 | Buddy P1/P2 | 2026-12-30 | `stacksjs/harness` deep sweep (`118` server test files + unit tests) | 178 / 246 | 83.3% (5/6) | [`home#1163`](https://github.com/home-lang/home/pull/1163), [`home#1164`](https://github.com/home-lang/home/pull/1164), [`zig-js#1303`](https://github.com/zig-utils/zig-js/pull/1303) (`115/118` server files pass, `views.test.ts` 42/42) |
@@ -346,6 +346,7 @@ Continuous local macOS arm64 triage waves (under a `1024 MiB` process-tree `phys
 | Wave 23 | 2026-12-31 | Final 11 non-`zig-utils` JS/TS/Vue/CSS/hybrid repos + `zig-cli` | 202 / 246 | 40.0% (2/5) | [`home#1166`](https://github.com/home-lang/home/pull/1166) (multi-chunk `zlib._processChunk` + `node-gyp` `process.config`; `fsevents` builds cleanly) |
 | Wave 24 | 2026-12-31 | 12 hybrid `package.json` + `build.zig` `zig-utils` core packages | 214 / 246 | 60.0% (3/5) | [`zig-js#1304`](https://github.com/zig-utils/zig-js/pull/1304) (eval parser scratch release + compact debug locations; `@stacksjs/stx` peak footprint `-24.1%`, `zig-waf` `45/45` tests pass -> `5/5` parity) |
 | Wave 25 | 2026-12-31 | Final 10 `zig-utils` repos + `stacksjs/.github` & `stacksjs/homebrew-tap` | 226 / 246 | 100.0% (1/1) | [`home#1167`](https://github.com/home-lang/home/pull/1167) (kernel-polled async `Bun.file(fd).stream()`; `zig-anti-virus` FFI suite `14/20` hang -> `19/20` pass in `0.79s`, FSEvents watch passes) |
+| Wave 26 | 2027-01-01 | Final 16 lightweight untested repos + 12 post-merge flagship/gapped JS/TS repos (`home@4cfb614b2d` + `zig-js@0.2.8`) | 242 / 246 | 61.7% (29/47) stock; 100.0% (15/15) on `#1168` targets | [`home#1168`](https://github.com/home-lang/home/pull/1168) (`minizlib` handle, `image/avif` MIME, `bunfig.toml` package boundary: `fsevents` `1/1`, `guardian` `7/7`, `bunpress` `7/7` `911/911`) & [`home#1169`](https://github.com/home-lang/home/pull/1169) (`typeof globalThis extends` + `declare global` wrapper split from `#1165`); `+472` improved checks, `0` crashes, `zig-waf` `3/3`, `GitHarbor` `1/1` |
 
 ---
 

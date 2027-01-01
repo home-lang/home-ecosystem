@@ -1,0 +1,780 @@
+{
+  "schema_version": 1,
+  "date_utc": "2027-01-01",
+  "scope": "local-darwin-arm64-wave26 (Wave 26A: final 16 lightweight untested repos bringing cumulative coverage to 242/246; Wave 26B: 12 post-merge flagship/gapped JS/TS repos on stock home@4cfb614b2d + zig-js@0.2.8; Wave 26C: home#1168 and home#1169 live verification; separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "4cfb614b2d5851334adeeef59839286b5337cfb1",
+    "suite_ref": "0a9c802afcab223863578d8f561c7cc8fb476d50",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "993d206294ffdcea65d7f170a7d1241ec0a01048",
+    "zig_js_version": "0.2.8",
+    "zig_tls_repository": "zig-utils/zig-tls",
+    "zig_tls_ref": "b393acc518da217ff16fee8115b678f54d346fff",
+    "zig_tls_version": "0.2.0",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "05a6c098b630632d857417e816c005be59eeb74e7d930ff210b2330b6cacad42",
+      "engine/zig-out/lib/libzig-js.a": "25b2c20d3a7c77523a646ede3c28d950e5572bdf31936f33712625e58768afe8"
+    }
+  },
+  "memory_limit_mb": 1024,
+  "repositories": [
+    {
+      "repository": "chrisbbreuer/.github",
+      "sha": "05694ac5c67bee8faa85fe8f76f9537737b45ce6",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "chrisbbreuer/zstd",
+      "sha": "722fb2736db0f263b2a0a1a298af3f90424a02a8",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "home-lang/.github",
+      "sha": "2492f4b848595902031c25bdd8063e38218ed95e",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "home-lang/flappy-bird",
+      "sha": "c303fe9f067144814652b84d48c9d9e6b7ac326c",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "home-lang/home-os",
+      "sha": "c1031c7a0d52668f4450f90c7dd4e36af6743488",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "unsupported": 1
+      },
+      "notes": "No recognized package.json or native build.zig entry point (Shell OS build scripts)."
+    },
+    {
+      "repository": "hqorgs/.github",
+      "sha": "7c1ddfe4a4d46ff486109a0db71166e8b01e71ee",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "ow3org/.github",
+      "sha": "0f7029262410f70a9250747c6e3d1aefcbf4929f",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "stacksjs/mediax",
+      "sha": "d0292c985a7c14d698ec17614d072da400a9f411",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "hqorgs/bughq-laravel",
+      "sha": "3c7287bb6c3e3f9284d2afe5822483ee82330c67",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "hqorgs/bughq-php",
+      "sha": "82a99143e4c07a5f8def1bbcb8e79bc24d23cc48",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "hqorgs/laravel-loghq",
+      "sha": "398de63f426b09657e2588ef76b933525daa45bf",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "hqorgs/laravel-reportshq",
+      "sha": "272ff064fa3ee3a3c54f2b892e52c58b05cbfc81",
+      "scopes": 0,
+      "failed": true,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "unsupported": 1
+      },
+      "notes": "No recognized package.json or native build.zig entry point (PHP/Laravel package)."
+    },
+    {
+      "repository": "hqorgs/php-loghq",
+      "sha": "f54ce25abe94bb397320cd3c8910d178cfbe0037",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "hqorgs/statushq-laravel",
+      "sha": "278f71b25bb606b7bfd3b482db9054186a11e473",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "stacksjs/php-spreadsheets",
+      "sha": "b539be790a126043758d315fff5d9c64766f3652",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    },
+    {
+      "repository": "stacksjs/texts-downloads",
+      "sha": "3af3a08d1c1974ec5a98709976362b8e36ed2bab",
+      "scopes": 0,
+      "failed": false,
+      "candidate_counts": {},
+      "candidate_pass_rate": null,
+      "reference_counts": {},
+      "bun_passed": 0,
+      "both_passed": 0,
+      "home_gaps": 0,
+      "parity_rate": null,
+      "coverage_counts": {
+        "not-applicable": 1
+      }
+    }
+  ],
+  "wave26a_diff_vs_baseline": {
+    "shared_repositories": 7,
+    "added_repositories": [
+      "chrisbbreuer/zstd",
+      "hqorgs/.github",
+      "hqorgs/bughq-laravel",
+      "hqorgs/bughq-php",
+      "hqorgs/laravel-loghq",
+      "hqorgs/laravel-reportshq",
+      "hqorgs/php-loghq",
+      "hqorgs/statushq-laravel",
+      "stacksjs/texts-downloads"
+    ],
+    "removed_repositories": [],
+    "source_changed_repositories": 2,
+    "improved_count": 0,
+    "controlled_improved_count": 0,
+    "regressed_count": 0,
+    "controlled_regressed_count": 0,
+    "newly_executed_count": 0,
+    "lost_execution_count": 0,
+    "parity_before": null,
+    "parity_after": null
+  },
+  "cumulative_local_darwin_coverage": {
+    "covered_repositories": 242,
+    "tracked_repositories": 246,
+    "remaining_uncovered_repositories": [
+      {
+        "repository": "stacksjs/WebKit",
+        "reason": "Multi-GB upstream browser fork (~12.1 GB); skipped from local shallow cloning on 16 GB Darwin host."
+      },
+      {
+        "repository": "home-lang/generals",
+        "reason": "Large native game/asset repository (~795 MB); skipped from local shallow cloning on 16 GB Darwin host."
+      },
+      {
+        "repository": "stacksjs/bun",
+        "reason": "Large upstream Bun fork (~616 MB); skipped from local shallow cloning on 16 GB Darwin host."
+      },
+      {
+        "repository": "chrisbbreuer/bun",
+        "reason": "Large upstream Bun fork (~612 MB); skipped from local shallow cloning on 16 GB Darwin host."
+      }
+    ]
+  },
+  "post_merge_reverification": {
+    "scope": "12 flagship and previously gapped JS/TS repositories re-verified on stock home@4cfb614b2d + zig-js@0.2.8 + zig-tls@0.2.0 under 1024 MiB cap after 11 Wave 15-25 PRs merged",
+    "runtime_crashes": 0,
+    "repositories": [
+      {
+        "repository": "ReviewOS/app",
+        "sha": "7fe92310d93cb05743f0f3c878c9f07376290d0a",
+        "scopes": 1,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 2,
+          "passed": 1
+        },
+        "candidate_pass_rate": 33.3,
+        "reference_counts": {
+          "failed": 1,
+          "passed": 1
+        },
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "parity_rate": 0.0,
+        "notes": "Previous SIGABRT crash in home tsc is fixed; .: typecheck hit 1030.0 MiB (6 MiB over 1024 MiB cap) in 7.05s."
+      },
+      {
+        "repository": "chrisbbreuer/fsevents",
+        "sha": "2db891e51aa0f2975c5eaaf6aa30f13d720a830a",
+        "scopes": 1,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 3
+        },
+        "candidate_pass_rate": 0.0,
+        "reference_counts": {
+          "passed": 1,
+          "failed": 1
+        },
+        "bun_passed": 1,
+        "both_passed": 0,
+        "home_gaps": 1,
+        "parity_rate": 0.0,
+        "notes": "Exposed regression in tool_node_zlib_ext.js ZlibBase._processChunk finally block unconditionally setting _closed = true (breaking minizlib/node-gyp tarball extraction). Fixed and live-verified to 1/1 (100% parity) in home-lang/home#1168."
+      },
+      {
+        "repository": "hqorgs/loghq-stacks",
+        "sha": "59901aecc1cdeb22e8951804bd44842aa49a0f28",
+        "scopes": 1,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 2,
+          "passed": 3
+        },
+        "candidate_pass_rate": 60.0,
+        "reference_counts": {
+          "passed": 3
+        },
+        "bun_passed": 3,
+        "both_passed": 1,
+        "home_gaps": 2,
+        "parity_rate": 33.3,
+        "notes": ".: test flipped from 6 fake-timer failures to PASS at 120.5 MiB in 2.82s (vs Bun 42.2 MiB / 2.13s). Remaining 2 gaps are .: build (1034.5 MiB) and .: typecheck (1037.0 MiB) just over the 1024 MiB cap."
+      },
+      {
+        "repository": "zig-utils/zig-waf",
+        "sha": "f86ef24266fe0ca8dce1d3ac858fa1318870198c",
+        "scopes": 2,
+        "failed": true,
+        "candidate_counts": {
+          "passed": 6
+        },
+        "candidate_pass_rate": 100.0,
+        "reference_counts": {
+          "passed": 3
+        },
+        "bun_passed": 3,
+        "both_passed": 3,
+        "home_gaps": 0,
+        "parity_rate": 100.0,
+        "native_zig_counts": {
+          "failed": 2,
+          "passed": 1
+        },
+        "notes": "100.0% JS/TS parity on stock home@4cfb614b2d + zig-js@0.2.8 (6/6 candidate checks pass, 3/3 matched Bun-passing checks: .: test 735.0 MiB, console: build 715.8 MiB, console: test 755.1 MiB; up from 33.3% in Wave 24). Repository failed flag is from separate native-zig Zig 0.18 API failures and root workspace setup."
+      },
+      {
+        "repository": "mail-os/mail",
+        "sha": "af7752a1816f25d6f8c6025a9d9971f8dbd62b1a",
+        "scopes": 4,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 5,
+          "passed": 5,
+          "unsupported": 4
+        },
+        "candidate_pass_rate": 35.7,
+        "reference_counts": {
+          "failed": 3,
+          "passed": 7
+        },
+        "bun_passed": 7,
+        "both_passed": 4,
+        "home_gaps": 3,
+        "parity_rate": 57.1,
+        "notes": "packages/ts: test flipped from 1098 MiB OOM to PASS at 246.0 MiB in 30.79s; packages/cloud: build/typecheck and packages/webmail: typecheck pass. Remaining 3 gaps hit the 1024 MiB cap (packages/cloud: test 1101.1 MiB, packages/webmail: build 1028.0 MiB, packages/webmail: test 1034.4 MiB)."
+      },
+      {
+        "repository": "stacksjs/GitHarbor",
+        "sha": "fd488d67930b73219e994b0bb60c73fcdd397650",
+        "scopes": 1,
+        "failed": false,
+        "candidate_counts": {
+          "passed": 1
+        },
+        "candidate_pass_rate": 100.0,
+        "reference_counts": {
+          "passed": 1
+        },
+        "bun_passed": 1,
+        "both_passed": 1,
+        "home_gaps": 0,
+        "parity_rate": 100.0,
+        "notes": "Flipped from 1092 MiB OOM to full PASS (1/1, 100.0% parity): .: build passed at 673.3 MiB in 5.73s."
+      },
+      {
+        "repository": "stacksjs/guardian",
+        "sha": "52bafc80bbe3a730ebf7c0900a4dbf4fedfd1f31",
+        "scopes": 9,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 12,
+          "passed": 10,
+          "unsupported": 8
+        },
+        "candidate_pass_rate": 33.3,
+        "reference_counts": {
+          "failed": 7,
+          "passed": 7
+        },
+        "bun_passed": 7,
+        "both_passed": 4,
+        "home_gaps": 3,
+        "parity_rate": 57.1,
+        "notes": "All 4 typechecks passed; all 3 subpackage test suites hit 1028-1046 MiB OOM because discoverBunfigPreloads walked up past subpackage package.json into root bunfig.toml. Fixed and live-verified to 7/7 (100% parity) in home-lang/home#1168."
+      },
+      {
+        "repository": "zig-utils/zig-anti-virus",
+        "sha": "254865ce9356bd55c29b7267ec04cd94391c906c",
+        "scopes": 1,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 1,
+          "passed": 3
+        },
+        "candidate_pass_rate": 75.0,
+        "reference_counts": {
+          "failed": 1
+        },
+        "bun_passed": 0,
+        "both_passed": 0,
+        "home_gaps": 0,
+        "parity_rate": null,
+        "native_zig_counts": {
+          "failed": 2,
+          "passed": 1
+        },
+        "notes": "3/3 module initializations pass; clean checkout .: test fails on both Home and Bun without prebuilt native zav/libzav.dylib (already verified 19/20 pass with native lib built after home#1167 merged)."
+      },
+      {
+        "repository": "pantry-pm/pantry",
+        "sha": "25741c79de21d12bccd2a6f99ed40f4441365d98",
+        "scopes": 13,
+        "failed": true,
+        "candidate_counts": {
+          "passed": 7,
+          "unsupported": 21,
+          "timed-out": 2,
+          "failed": 10
+        },
+        "candidate_pass_rate": 17.5,
+        "reference_counts": {
+          "passed": 9,
+          "failed": 4,
+          "timed-out": 1,
+          "not-run": 9
+        },
+        "bun_passed": 9,
+        "both_passed": 5,
+        "home_gaps": 4,
+        "parity_rate": 55.6,
+        "notes": "5/9 matched Bun-passing checks pass (infrastructure/rpx: test, packages/action: build, packages/inspector: build, packages/registry/app: test, packages/registry: typecheck). 3 of 4 gaps are honest unsupported shim reports (bun build host API / zero-JS echo script); 1 gap is packages/ts-pantry: build hitting 1056.8 MiB cap."
+      },
+      {
+        "repository": "stacksjs/bunpress",
+        "sha": "c7b3814336381beff26be6e58d7b371e5e2899f5",
+        "scopes": 4,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 2,
+          "passed": 11
+        },
+        "candidate_pass_rate": 84.6,
+        "reference_counts": {
+          "passed": 7
+        },
+        "bun_passed": 7,
+        "both_passed": 6,
+        "home_gaps": 1,
+        "parity_rate": 85.7,
+        "notes": "All 3 builds and all 3 typechecks pass (.: typecheck 126.3 MiB / 0.97s vs Bun 178.1 MiB / 2.49s), and 910/911 tests across 62 files pass; lone failure was missing image/avif MIME type in Bun.file().type. Fixed and live-verified to 7/7 (100% parity, 911/911 tests) in home-lang/home#1168."
+      },
+      {
+        "repository": "stacksjs/harness",
+        "sha": "37488eaab5f189f100d30be9421094680d0be6a1",
+        "scopes": 17,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 16,
+          "passed": 23,
+          "unsupported": 18
+        },
+        "candidate_pass_rate": 40.4,
+        "reference_counts": {
+          "failed": 14,
+          "passed": 8,
+          "timed-out": 1
+        },
+        "bun_passed": 8,
+        "both_passed": 5,
+        "home_gaps": 3,
+        "parity_rate": 62.5,
+        "notes": "5/8 matched Bun-passing checks + 1 Home-only pass (packages/ansi, packages/client, packages/contract, packages/engine, storage/framework/server all pass). Remaining 3 gaps hit the 1024 MiB RSS cap (.: test 1053.7 MiB, packages/drivers: test 1045.8 MiB, storage/framework: test 1059.6 MiB)."
+      },
+      {
+        "repository": "stacksjs/stx",
+        "sha": "fff36ef9e52814d9cb95e254cf9dfc07d9d7a612",
+        "scopes": 238,
+        "failed": true,
+        "candidate_counts": {
+          "failed": 25,
+          "passed": 442,
+          "unsupported": 7,
+          "timed-out": 1,
+          "not-run": 286
+        },
+        "candidate_pass_rate": 58.1,
+        "reference_counts": {
+          "not-run": 257
+        },
+        "bun_passed": 0,
+        "both_passed": 0,
+        "home_gaps": 0,
+        "parity_rate": null,
+        "notes": "442 candidate checks passed (up from 14 in bootstrap.json, including .: typecheck and iconify package builds) before the per-repository time budget stopped the remaining 286 candidate checks and reference lane (honestly retained as not-run)."
+      }
+    ],
+    "combined_parity": {
+      "matched_checks": 346,
+      "bun_passed": 47,
+      "both_passed": 29,
+      "home_gaps": 18,
+      "home_gap_failed": 15,
+      "home_gap_unsupported": 3,
+      "home_gap_other": 0,
+      "both_failed": 150,
+      "home_only_passed": 149,
+      "parity_rate": 61.7,
+      "top_gap_repos": [
+        {
+          "name": "pantry-pm/pantry",
+          "matched": 23,
+          "bun_passed": 9,
+          "both_passed": 5,
+          "home_gaps": 4,
+          "both_failed": 14,
+          "home_only_passed": 0,
+          "parity_rate": 55.6
+        },
+        {
+          "name": "stacksjs/harness",
+          "matched": 23,
+          "bun_passed": 8,
+          "both_passed": 5,
+          "home_gaps": 3,
+          "both_failed": 14,
+          "home_only_passed": 1,
+          "parity_rate": 62.5
+        },
+        {
+          "name": "mail-os/mail",
+          "matched": 10,
+          "bun_passed": 7,
+          "both_passed": 4,
+          "home_gaps": 3,
+          "both_failed": 3,
+          "home_only_passed": 0,
+          "parity_rate": 57.1
+        },
+        {
+          "name": "stacksjs/guardian",
+          "matched": 14,
+          "bun_passed": 7,
+          "both_passed": 4,
+          "home_gaps": 3,
+          "both_failed": 7,
+          "home_only_passed": 0,
+          "parity_rate": 57.1
+        },
+        {
+          "name": "hqorgs/loghq-stacks",
+          "matched": 3,
+          "bun_passed": 3,
+          "both_passed": 1,
+          "home_gaps": 2,
+          "both_failed": 0,
+          "home_only_passed": 0,
+          "parity_rate": 33.3
+        },
+        {
+          "name": "stacksjs/bunpress",
+          "matched": 7,
+          "bun_passed": 7,
+          "both_passed": 6,
+          "home_gaps": 1,
+          "both_failed": 0,
+          "home_only_passed": 0,
+          "parity_rate": 85.7
+        },
+        {
+          "name": "chrisbbreuer/fsevents",
+          "matched": 2,
+          "bun_passed": 1,
+          "both_passed": 0,
+          "home_gaps": 1,
+          "both_failed": 1,
+          "home_only_passed": 0,
+          "parity_rate": 0.0
+        },
+        {
+          "name": "ReviewOS/app",
+          "matched": 2,
+          "bun_passed": 1,
+          "both_passed": 0,
+          "home_gaps": 1,
+          "both_failed": 1,
+          "home_only_passed": 0,
+          "parity_rate": 0.0
+        }
+      ]
+    },
+    "diff_vs_baseline": {
+      "shared_repositories": 9,
+      "added_repositories": [
+        "hqorgs/loghq-stacks",
+        "stacksjs/guardian",
+        "zig-utils/zig-anti-virus"
+      ],
+      "removed_repositories": [],
+      "source_changed_repositories": 6,
+      "improved_count": 472,
+      "controlled_improved_count": 2,
+      "regressed_count": 14,
+      "controlled_regressed_count": 0,
+      "newly_executed_count": 183,
+      "lost_execution_count": 166,
+      "parity_before": 4.5,
+      "parity_after": 61.7
+    }
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "home-lang/home",
+      "pr": 1168,
+      "url": "https://github.com/home-lang/home/pull/1168",
+      "branch": "fix/wave26-zlib-avif-bunfig-package-boundary",
+      "commit": "bc9645a8de1c70110f5e530857d50cfa2b75a896",
+      "base_commit": "3692b47ae2a1ced52b1a3ac593b2198f4401bfbf",
+      "files": [
+        "packages/runtime/src/jsc/tool_node_zlib_ext.js",
+        "packages/runtime/src/jsc/tool_app_host.js",
+        "packages/runtime/src/jsc/tool_app_host_win.js",
+        "packages/runtime/src/jsc/tool_bun_test.js",
+        "packages/runtime/test/tool_modules/wave26_zlib_avif_bunfig_boundary.test.ts"
+      ],
+      "zero_overlap_verified_against": [
+        979,
+        1165,
+        1169
+      ],
+      "unit_and_regression_tests": {
+        "wave26_test_home": "4/4 pass (wave26_zlib_avif_bunfig_boundary.test.ts)",
+        "wave26_test_bun": "4/4 pass (wave26_zlib_avif_bunfig_boundary.test.ts)",
+        "regression_tests_home": "31/31 pass (wave16 3/3, wave23 6/6, wave26 4/4, bun-apis 18/18)"
+      },
+      "live_verification": {
+        "combined_parity_before": "10/15 (66.7%)",
+        "combined_parity_after": "15/15 (100.0%)",
+        "repositories": [
+          {
+            "repository": "chrisbbreuer/fsevents",
+            "sha": "2db891e51aa0f2975c5eaaf6aa30f13d720a830a",
+            "parity_before": "0/1 (0.0%)",
+            "parity_after": "1/1 (100.0%)",
+            "details": ".: build flipped from failed (ZlibError: zlib binding closed, 269.9 MiB) to passed at 807.9 MiB in 22.78s (Bun: 179.5 MiB / 2.16s)."
+          },
+          {
+            "repository": "stacksjs/guardian",
+            "sha": "52bafc80bbe3a730ebf7c0900a4dbf4fedfd1f31",
+            "parity_before": "4/7 (57.1%)",
+            "parity_after": "7/7 (100.0%)",
+            "details": "packages/cli: test flipped from 1045.9 MiB OOM to passed at 146.9 MiB (-86.0%) in 0.71s; packages/core: test flipped from 1045.6 MiB OOM to passed at 115.2 MiB (-89.0%) in 0.58s; storage/framework/server: test flipped from 1027.8 MiB OOM to passed at 429.2 MiB (-58.2%) in 1.81s."
+          },
+          {
+            "repository": "stacksjs/bunpress",
+            "sha": "c7b3814336381beff26be6e58d7b371e5e2899f5",
+            "parity_before": "6/7 (85.7%)",
+            "parity_after": "7/7 (100.0%)",
+            "details": ".: test flipped from 910/911 (image/avif MIME failure) to 911/911 passed across 62 test files at 672.0 MiB in 91.36s (Bun: 635.5 MiB / 4.47s); all 3 builds and 3 typechecks also pass."
+          }
+        ]
+      }
+    },
+    {
+      "repository": "home-lang/home",
+      "pr": 1169,
+      "url": "https://github.com/home-lang/home/pull/1169",
+      "branch": "perf/ts-program-globalthis-and-declare-global-wrappers",
+      "commit": "9a0cacda60c9beb2215b517616bcdb5dd5e9a219",
+      "base_commit": "3692b47ae2a1ced52b1a3ac593b2198f4401bfbf",
+      "files": [
+        "packages/ts_program/src/ts_program.zig"
+      ],
+      "zero_overlap_verified_against": [
+        979,
+        1168
+      ],
+      "verification": {
+        "purpose": "Splits out Chris's requested smaller follow-up from #1165 on top of current main@3692b47ae: narrows typeof globalThis extends { k1: T1, ... } checks to named keys and skips root declare global {} wrapper container symbols in collectBoundGlobals while preserving inner augmentations and main's quoted-module/type_owner_files logic.",
+        "zig_unit_tests": "Filtered ts_program tests pass with 0 leaks (typeof globalThis extends, declare global, and global filters all green under -j1)."
+      }
+    }
+  ],
+  "notes": [
+    "Aligned config.json zig_js_ref to v0.2.8 (993d206294ffdcea65d7f170a7d1241ec0a01048) matching home-lang/home@4cfb614b2d after 11 Wave 15-25 upstream PRs (#1155-#1164, #1166, #1167) merged into main.",
+    "Wave 26A swept the remaining 16 lightweight untested repositories (14 not-applicable, 2 unsupported: home-lang/home-os and hqorgs/laravel-reportshq; +9 added repos vs bootstrap.json; 0 crashes), bringing cumulative local Darwin coverage to 242 / 246 tracked repositories (leaving only the 4 multi-hundred-MB/multi-GB repos: stacksjs/WebKit, home-lang/generals, stacksjs/bun, chrisbbreuer/bun).",
+    "Wave 26B re-verified 12 flagship/previously-gapped JS/TS repositories on stock home@4cfb614b2d + zig-js@0.2.8 under the 1024 MiB cap: 0 runtime crashes (0 SIGABRT / 0 SIGSEGV), +472 improved checks vs bootstrap.json (0 controlled regressions; the 14 uncontrolled regressions are from upstream-changed repos including stx hitting the per-repo time budget on 286 checks), and Bun-passing parity jumped from 4.5% to 61.7% (29/47).",
+    "Wave 26C landed two conflict-free upstream PRs: home-lang/home#1168 (fixing minizlib _processChunk handle closure, AVIF/media MIME types, and bunfig.toml package.json boundary walk, lifting fsevents/guardian/bunpress from 10/15 to 15/15 = 100.0% parity) and home-lang/home#1169 (splitting out Chris's requested typeof globalThis extends and declare global wrapper optimization from #1165 onto main@3692b47ae)."
+  ]
+}
