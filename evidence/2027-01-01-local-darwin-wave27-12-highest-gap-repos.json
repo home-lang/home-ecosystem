@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "date_utc": "2027-01-01",
+  "scope": "local-darwin-arm64-wave27-12-highest-gap-repos (post-merge re-verification of the 12 highest-gap stacksjs repositories from Waves 8, 9, and 16 on home@3692b47ae2 + zig-js@0.2.8 + zig-tls@0.2.0 under 1024 MiB cap, plus upstream fixes zig-utils/zig-js#1305 and home-lang/home#1170; separate from Linux CI qualification)",
+  "runtime_provenance": {
+    "home_sha": "3692b47ae2a1ced52b1a3ac593b2198f4401bfbf",
+    "suite_ref": "7b96cea615f071b9262eb4d6df048a87d8f7db8f",
+    "home_repository": "home-lang/home",
+    "zig_js_repository": "zig-utils/zig-js",
+    "zig_js_ref": "993d206294ffdcea65d7f170a7d1241ec0a01048",
+    "zig_js_version": "0.2.8",
+    "zig_tls_repository": "zig-utils/zig-tls",
+    "zig_tls_ref": "b393acc518da217ff16fee8115b678f54d346fff",
+    "zig_tls_version": "0.2.0",
+    "zig_version": "0.17.0-dev.2163+89ff10d56",
+    "zig_js_zig_version": "0.18.0-dev.146+35accc06e",
+    "build_cpu": "baseline",
+    "build_optimize": "ReleaseSafe",
+    "platform": "darwin-arm64",
+    "local_run": true,
+    "sha256": {
+      "home": "ca5e2935a71a20293838a72dba56c7efe892c6d603d218aaf9f7ce68862753fd",
+      "engine/zig-out/lib/libzig-js.a": "4fc7b31b9c61afd0488afa94862c103df40e34d3c310838b6b86aa2a6175acb8"
+    }
+  },
+  "memory_limit_mb": 1024,
+  "prior_wave_baseline": {
+    "source_waves": [
+      "Wave 8 (2026-12-23)",
+      "Wave 9 (2026-12-23)",
+      "Wave 16 (2026-12-25)"
+    ],
+    "bun_passed": 224,
+    "both_passed": 113,
+    "home_gaps": 111,
+    "parity_rate": 50.4
+  },
+  "repositories": [
+    {
+      "repository": "stacksjs/ts-charts",
+      "sha": "d0b8009e6944e1540d97683887a45974c58ab9b1",
+      "scopes": 36,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 159,
+        "failed": 4
+      },
+      "candidate_pass_rate": 97.5,
+      "reference_counts": {
+        "passed": 68,
+        "failed": 5
+      },
+      "bun_passed": 68,
+      "both_passed": 68,
+      "home_gaps": 0,
+      "parity_rate": 100.0,
+      "notes": "Reached 100.0% Bun-passing parity (68/68, up from 60/68 in Wave 16; 159/163 candidate passes across 36 scopes, 0 Home gaps; all 4 failing checks fail identically on Bun)."
+    },
+    {
+      "repository": "stacksjs/ts-faker",
+      "sha": "b6e7f84db76fc4cccbb43a3f1912733e029d1471",
+      "scopes": 52,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 161,
+        "failed": 50,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 75.9,
+      "reference_counts": {
+        "passed": 55,
+        "failed": 49
+      },
+      "bun_passed": 55,
+      "both_passed": 54,
+      "home_gaps": 1,
+      "parity_rate": 98.2,
+      "notes": "Up from 49/55 in Wave 16 to 54/55 (98.2% parity); lone gap is honest unsupported bun build CLI shim on packages/core: build (0 runtime/test failures)."
+    },
+    {
+      "repository": "stacksjs/ts-audio",
+      "sha": "cc4e670c6e92cda56ab2df078d1e304781f6f59d",
+      "scopes": 9,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 3,
+        "passed": 43
+      },
+      "candidate_pass_rate": 93.5,
+      "reference_counts": {
+        "passed": 27
+      },
+      "bun_passed": 27,
+      "both_passed": 24,
+      "home_gaps": 3,
+      "parity_rate": 88.9,
+      "notes": "Up from 18/27 in Wave 9 to 24/27 (88.9%). 1 gap is .: build hitting 1025.7 MiB cap; the 2 test gaps (packages/opus: test and .: test) exposed negative BigInt >> double-decrement in zig-js (-1n >> 1n === -2n). Fixed in zig-utils/zig-js#1305 and live-verified to 8/8 Opus pass (bit-exact Infinity SNR) and 25/25 files (285/285 tests) passing across .: test -> 26/27 (96.3%)."
+    },
+    {
+      "repository": "stacksjs/ts-security",
+      "sha": "fc8eedac89f319a0bb3c3dc3122c650b9aaecabc",
+      "scopes": 14,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 53,
+        "failed": 16,
+        "unsupported": 2
+      },
+      "candidate_pass_rate": 74.6,
+      "reference_counts": {
+        "passed": 30,
+        "failed": 12
+      },
+      "bun_passed": 30,
+      "both_passed": 26,
+      "home_gaps": 4,
+      "parity_rate": 86.7,
+      "notes": "Jumped from 5/30 (16.7%) in Wave 8 to 26/30 (86.7%, +21 newly passing checks). All classical WebCrypto/PKI/PEM/PKCS/JWT/Vault suites pass; all 4 remaining gaps (.: test, packages/asn1, packages/crypto, packages/pki) are missing Post-Quantum WebCrypto algorithms (ML-KEM-768/1024, ML-DSA-44/65/87)."
+    },
+    {
+      "repository": "stacksjs/ts-maps",
+      "sha": "d3c19b0faa7917d24c84f40e9542cea298cc6018",
+      "scopes": 10,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 65,
+        "failed": 11,
+        "unsupported": 1
+      },
+      "candidate_pass_rate": 84.4,
+      "reference_counts": {
+        "passed": 25,
+        "failed": 3
+      },
+      "bun_passed": 25,
+      "both_passed": 20,
+      "home_gaps": 5,
+      "parity_rate": 80.0,
+      "notes": "Jumped from 8/25 (32.0%) in Wave 8 to 20/25 (80.0%). Remaining gaps exposed missing tsconfig.json react-jsx runtime transpilation (packages/react), missing Bun.plugin onLoad runtime hook execution (packages/solid, packages/svelte), and missing --conditions parsing after home test. Fixed in home-lang/home#1170 and live-verified: packages/react 15/15 files (48/48 tests), packages/svelte 16/16 files (52/52 tests), packages/solid 12/15 files (53 tests, 3 files hit a separate zig-js barrierValueFromManaged assertion); packages/ts-maps retains WorkerPool __home_cjs_import_5_0, Math.pow(2, 3.5) 1-ULP, Intl locale, and perf budget failures."
+    },
+    {
+      "repository": "stacksjs/rpx",
+      "sha": "7b7e244b46e57295d6d59a47ac529412d25e2603",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 5,
+        "failed": 4,
+        "passed": 14
+      },
+      "candidate_pass_rate": 60.9,
+      "reference_counts": {
+        "passed": 8,
+        "failed": 4
+      },
+      "bun_passed": 8,
+      "both_passed": 6,
+      "home_gaps": 2,
+      "parity_rate": 75.0,
+      "notes": "Up from 5/10 (50.0%) in Wave 9 to 6/8 (75.0%); both remaining gaps are honest unsupported bun build CLI shims (.: build and packages/rpx: build), with 0 runtime/test/typecheck gaps."
+    },
+    {
+      "repository": "stacksjs/ts-videos",
+      "sha": "b346b1d9054f51462eef7c02d3444e101fbb80d1",
+      "scopes": 5,
+      "failed": true,
+      "candidate_counts": {
+        "passed": 66,
+        "failed": 6
+      },
+      "candidate_pass_rate": 91.7,
+      "reference_counts": {
+        "passed": 14,
+        "failed": 1
+      },
+      "bun_passed": 14,
+      "both_passed": 9,
+      "home_gaps": 5,
+      "parity_rate": 64.3,
+      "notes": "Up from 6/14 (42.9%) in Wave 9 to 9/14 (64.3%, 66/72 candidate passes); all 9 builds and tests pass 100%, and all 5 remaining gaps are home tsc --noEmit hitting 1024.8-1043.3 MiB cap."
+    },
+    {
+      "repository": "stacksjs/ts-tokens",
+      "sha": "f630389bfd4e8e1caf9fe0b2b4464f0e68dfdd4d",
+      "scopes": 9,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 39,
+        "unsupported": 19,
+        "passed": 32
+      },
+      "candidate_pass_rate": 35.6,
+      "reference_counts": {
+        "failed": 5,
+        "passed": 15
+      },
+      "bun_passed": 15,
+      "both_passed": 9,
+      "home_gaps": 6,
+      "parity_rate": 60.0,
+      "notes": "Up from 8/15 in Wave 9 to 9/15 (60.0%). 4 gaps are unsupported bun build CLI shims; 1 gap is packages/vue: build requiring @rollup/rollup-darwin-arm64 native addon; 1 gap (packages/ts-governance: test) exposed a SIGABRT moving-GC alignment panic in zig-js captureErrorStack/appendAsyncChainFrames (unrooted current_async_promise). Fixed in zig-utils/zig-js#1305 and live-verified to 5/5 files (141/141 tests, 0 crashes)."
+    },
+    {
+      "repository": "stacksjs/ts-watches",
+      "sha": "a54554ac13aeadbf1a29250e666e1d6dffb83850",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 3,
+        "failed": 2,
+        "passed": 15
+      },
+      "candidate_pass_rate": 75.0,
+      "reference_counts": {
+        "passed": 9
+      },
+      "bun_passed": 9,
+      "both_passed": 4,
+      "home_gaps": 5,
+      "parity_rate": 44.4,
+      "notes": "Up from 3/9 in Wave 8 to 4/9 (44.4%). 3 gaps are unsupported shims (2 bun build + 1 zero-JS build); both test gaps fail only on en-CA ISO date formatting ('10/25/2026' vs '2026-10-25'), already addressed in open PR zig-utils/zig-js#1296."
+    },
+    {
+      "repository": "stacksjs/ts-qr-codes",
+      "sha": "f92aafc333f88466442a4867df9cb52da0e36584",
+      "scopes": 4,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 5,
+        "passed": 6,
+        "failed": 9
+      },
+      "candidate_pass_rate": 30.0,
+      "reference_counts": {
+        "passed": 8,
+        "failed": 4
+      },
+      "bun_passed": 8,
+      "both_passed": 2,
+      "home_gaps": 6,
+      "parity_rate": 25.0,
+      "notes": "Up from 1/8 in Wave 8 to 2/8 (25.0%); all 6 remaining gaps are 3 unsupported shims (2 bun build + 1 zero-JS vue build) and 3 home tsc typechecks hitting 1025.2-1045.7 MiB cap."
+    },
+    {
+      "repository": "stacksjs/ts-spell-check",
+      "sha": "480ba5fbf1d0477741054b24e8a00cc8868b1480",
+      "scopes": 5,
+      "failed": true,
+      "candidate_counts": {
+        "unsupported": 8,
+        "failed": 7,
+        "passed": 2
+      },
+      "candidate_pass_rate": 11.8,
+      "reference_counts": {
+        "passed": 7,
+        "failed": 4
+      },
+      "bun_passed": 7,
+      "both_passed": 0,
+      "home_gaps": 7,
+      "parity_rate": 0.0,
+      "notes": "All 7 gaps are 5 honest unsupported bun build CLI shims and 2 home tsc typechecks hitting 1036.2-1038.7 MiB cap."
+    },
+    {
+      "repository": "stacksjs/tuf-js",
+      "sha": "40a7992babc29eb99c3ee18290ef7aa438421c08",
+      "scopes": 6,
+      "failed": true,
+      "candidate_counts": {
+        "failed": 12,
+        "passed": 3,
+        "unsupported": 4
+      },
+      "candidate_pass_rate": 15.8,
+      "reference_counts": {
+        "passed": 6,
+        "failed": 4
+      },
+      "bun_passed": 6,
+      "both_passed": 0,
+      "home_gaps": 6,
+      "parity_rate": 0.0,
+      "notes": "4 gaps are home tsc builds hitting 1034.1-1047.4 MiB cap (cascading TS2307 into packages/cli: build); 1 gap is packages/canonical-json: test (jest failing to resolve jest-circus/build/runner.js)."
+    }
+  ],
+  "combined_parity": {
+    "matched_checks": 363,
+    "bun_passed": 272,
+    "both_passed": 222,
+    "home_gaps": 50,
+    "home_gap_failed": 32,
+    "home_gap_unsupported": 18,
+    "home_gap_other": 0,
+    "both_failed": 90,
+    "home_only_passed": 1,
+    "parity_rate": 81.6,
+    "top_gap_repos": [
+      {
+        "name": "stacksjs/ts-spell-check",
+        "matched": 11,
+        "bun_passed": 7,
+        "both_passed": 0,
+        "home_gaps": 7,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-tokens",
+        "matched": 20,
+        "bun_passed": 15,
+        "both_passed": 9,
+        "home_gaps": 6,
+        "both_failed": 5,
+        "home_only_passed": 0,
+        "parity_rate": 60.0
+      },
+      {
+        "name": "stacksjs/ts-qr-codes",
+        "matched": 12,
+        "bun_passed": 8,
+        "both_passed": 2,
+        "home_gaps": 6,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 25.0
+      },
+      {
+        "name": "stacksjs/tuf-js",
+        "matched": 10,
+        "bun_passed": 6,
+        "both_passed": 0,
+        "home_gaps": 6,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 0.0
+      },
+      {
+        "name": "stacksjs/ts-maps",
+        "matched": 28,
+        "bun_passed": 25,
+        "both_passed": 20,
+        "home_gaps": 5,
+        "both_failed": 3,
+        "home_only_passed": 0,
+        "parity_rate": 80.0
+      },
+      {
+        "name": "stacksjs/ts-videos",
+        "matched": 15,
+        "bun_passed": 14,
+        "both_passed": 9,
+        "home_gaps": 5,
+        "both_failed": 1,
+        "home_only_passed": 0,
+        "parity_rate": 64.3
+      },
+      {
+        "name": "stacksjs/ts-watches",
+        "matched": 9,
+        "bun_passed": 9,
+        "both_passed": 4,
+        "home_gaps": 5,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 44.4
+      },
+      {
+        "name": "stacksjs/ts-security",
+        "matched": 42,
+        "bun_passed": 30,
+        "both_passed": 26,
+        "home_gaps": 4,
+        "both_failed": 12,
+        "home_only_passed": 0,
+        "parity_rate": 86.7
+      },
+      {
+        "name": "stacksjs/ts-audio",
+        "matched": 27,
+        "bun_passed": 27,
+        "both_passed": 24,
+        "home_gaps": 3,
+        "both_failed": 0,
+        "home_only_passed": 0,
+        "parity_rate": 88.9
+      },
+      {
+        "name": "stacksjs/rpx",
+        "matched": 12,
+        "bun_passed": 8,
+        "both_passed": 6,
+        "home_gaps": 2,
+        "both_failed": 4,
+        "home_only_passed": 0,
+        "parity_rate": 75.0
+      },
+      {
+        "name": "stacksjs/ts-faker",
+        "matched": 104,
+        "bun_passed": 55,
+        "both_passed": 54,
+        "home_gaps": 1,
+        "both_failed": 49,
+        "home_only_passed": 0,
+        "parity_rate": 98.2
+      }
+    ]
+  },
+  "diff_vs_baseline": {
+    "shared_repositories": 12,
+    "added_repositories": [],
+    "removed_repositories": [],
+    "source_changed_repositories": 11,
+    "improved_count": 458,
+    "controlled_improved_count": 1,
+    "regressed_count": 3,
+    "controlled_regressed_count": 0,
+    "newly_executed_count": 330,
+    "lost_execution_count": 5,
+    "parity_before": 10.5,
+    "parity_after": 81.6
+  },
+  "upstream_prs_opened": [
+    {
+      "repository": "zig-utils/zig-js",
+      "pr": 1305,
+      "url": "https://github.com/zig-utils/zig-js/pull/1305",
+      "branch": "fix/gc-async-promise-frame-and-bigint-shr",
+      "commit": "1d7f2cd",
+      "base_commit": "083d2eaa3b",
+      "files": [
+        "src/gc.zig",
+        "src/interpreter.zig",
+        "src/vm.zig"
+      ],
+      "unit_tests": "BigInt arithmetic right shift (1/1), BigInt suite (22/22), gc.test. suite including nested 2-frame AsyncPromiseFrame relocation (38/38), async and stack suites (34/34): all pass with 0 leaks",
+      "live_verification": {
+        "stacksjs/ts-tokens": "packages/ts-governance: test flipped from SIGABRT alignment panic in captureErrorStack/appendAsyncChainFrames to 5/5 test files (141/141 tests, 0 crashes)",
+        "stacksjs/ts-audio": "packages/opus: test flipped from 5/8 (49.07 dB SNR) to 8/8 pass (bit-exact Infinity SNR on SILK voice note + both hybrid tests); root .: test flipped to 25/25 test files (285/285 tests, 1 skip, 0 failures), raising ts-audio parity from 24/27 (88.9%) to 26/27 (96.3%)"
+      }
+    },
+    {
+      "repository": "home-lang/home",
+      "pr": 1170,
+      "url": "https://github.com/home-lang/home/pull/1170",
+      "branch": "fix/wave27-tsconfig-jsx-bun-plugin-and-test-conditions",
+      "commit": "b17663763",
+      "base_commit": "3692b47ae2a1ced52b1a3ac593b2198f4401bfbf",
+      "files": [
+        "packages/runtime/src/jsc/tool_paths.zig",
+        "packages/runtime/src/jsc/tool_modules.zig",
+        "packages/runtime/src/jsc/tool_modules.js",
+        "packages/runtime/src/jsc/tool_runner.zig",
+        "src/tsc_cli_bridge.zig",
+        "packages/runtime/test/tool_modules/wave27_jsx_and_bun_plugin.test.ts"
+      ],
+      "zero_overlap_verified_against": [
+        979,
+        1165,
+        1168,
+        1169
+      ],
+      "unit_and_regression_tests": {
+        "wave27_test_home": "5/5 pass (wave27_jsx_and_bun_plugin.test.ts)",
+        "wave27_test_bun": "5/5 pass (wave27_jsx_and_bun_plugin.test.ts)",
+        "regression_tests_home": "29/29 pass (wave16 4/4 + 3/3, wave25 4/4, bun-apis 18/18)"
+      },
+      "live_verification": {
+        "stacksjs/ts-maps (packages/react)": "flipped from ReferenceError: Can't find variable: React across all files to 15/15 test files (48/48 tests, 0 failures)",
+        "stacksjs/ts-maps (packages/svelte)": "home test --conditions=browser flipped from cannot emit module .../Map.svelte across all files to 16/16 test files (52/52 tests, 0 failures)",
+        "stacksjs/ts-maps (packages/solid)": "home test --conditions=browser flipped from ReferenceError: Can't find variable: React to 12/15 test files (53 tests passing, 0 JS failures; 3 remaining files hit a separate zig-js barrierValueFromManaged assertion)"
+      }
+    }
+  ],
+  "notes": [
+    "Re-verified the 12 highest-gap stacksjs repositories from Waves 8, 9, and 16 (which previously totaled 111 Bun-passing Home gaps at 50.4% parity) on stock home@3692b47ae2 + zig-js@0.2.8 + zig-tls@0.2.0 under the 1024 MiB local cap: combined Bun-passing parity jumped to 81.6% (222/272), with +458 improved checks, +330 newly executed checks, and 0 controlled regressions (3 uncontrolled typecheck regressions on updated consumer SHAs).",
+    "Remaining 50 stock gaps break down cleanly into 18 honest unsupported shims (16 bun build CLI + 2 zero-JS build scripts), 15 local 1024 MiB RSS cap hits (mostly home tsc --noEmit on ts-videos, ts-qr-codes, ts-spell-check, tuf-js, and ts-audio .: build at 1025.7 MiB), and 17 real runtime/test gaps.",
+    "Two upstream PRs opened and live-verified: zig-utils/zig-js#1305 eliminates the SIGABRT moving-GC crash in captureErrorStack (ts-tokens governance 141/141) and fixes negative BigInt >> double-decrement (ts-audio Opus 8/8 bit-exact Infinity SNR, full .: test 285/285); home-lang/home#1170 adds tsconfig.json automatic JSX transpilation, Bun.plugin runtime onResolve/onLoad hooks, and home test --conditions parsing (ts-maps React 48/48, Svelte 52/52, Solid 12/15 files / 53 tests).",
+    "Remaining non-OOM gaps retained honestly for Wave 28+: stacksjs/ts-security PQC WebCrypto algorithms (ML-KEM-768/1024, ML-DSA-44/65/87); stacksjs/ts-maps packages/solid 3 files hitting zig-js gc.zig:6701 barrierValueFromManaged assertion; stacksjs/ts-maps packages/ts-maps WorkerPool __home_cjs_import_5_0, Math.pow(2, 3.5) 1-ULP difference, Intl locale formatting, and perf budget; stacksjs/ts-watches en-CA ISO date formatting (already open in zig-utils/zig-js#1296); stacksjs/ts-tokens @rollup/rollup-darwin-arm64 native addon; stacksjs/tuf-js jest-circus resolution."
+  ]
+}
